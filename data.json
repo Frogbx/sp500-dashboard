@@ -1,27 +1,99 @@
 {
-  "created_at": "2026-11-28T04:47:03.850660+00:00",
-  "latest_bar": "2026-11-27",
-  "fresh_count": 502,
+  "created_at": "2026-12-01T11:50:15.357208+00:00",
+  "latest_bar": "2026-11-30",
+  "fresh_count": 503,
   "reference_count": 503,
   "failures": {},
   "daily_distribution": {
-    "covered_count": 502,
-    "plus_2_to_4": 82,
-    "plus_4_to_10": 41,
-    "above_10": 1
+    "covered_count": 503,
+    "plus_2_to_4": 47,
+    "plus_4_to_10": 20,
+    "above_10": 4
   },
   "watch_top": [
     {
+      "ticker": "IDXX",
+      "company": "Idexx Laboratories",
+      "close": 709.24,
+      "trigger": 721.55,
+      "stop": 691.847,
+      "target": 771.056,
+      "rr_gross": 1.67,
+      "rvol": 1.76,
+      "rs20": 0.3169,
+      "score": 90.56,
+      "status": "WATCH_NOT_APPROVED",
+      "pending_checks": [
+        "intraday_price_volume",
+        "verified_event_calendar",
+        "independent_catalyst_review"
+      ]
+    },
+    {
       "ticker": "VRSN",
       "company": "Verisign",
-      "close": 320.2,
+      "close": 323.26,
       "trigger": 324.999,
-      "stop": 313.9,
-      "target": 343.497,
+      "stop": 313.565,
+      "target": 344.055,
       "rr_gross": 1.67,
-      "rvol": 1.41,
-      "rs20": 0.1027,
-      "score": 80.18,
+      "rvol": 2.1,
+      "rs20": 0.0852,
+      "score": 89.05,
+      "status": "WATCH_NOT_APPROVED",
+      "pending_checks": [
+        "intraday_price_volume",
+        "verified_event_calendar",
+        "independent_catalyst_review"
+      ]
+    },
+    {
+      "ticker": "WM",
+      "company": "Waste Management",
+      "close": 245.1,
+      "trigger": 250.42,
+      "stop": 243.873,
+      "target": 261.331,
+      "rr_gross": 1.67,
+      "rvol": 1.54,
+      "rs20": 0.0801,
+      "score": 85.1,
+      "status": "WATCH_NOT_APPROVED",
+      "pending_checks": [
+        "intraday_price_volume",
+        "verified_event_calendar",
+        "independent_catalyst_review"
+      ]
+    },
+    {
+      "ticker": "ESS",
+      "company": "Essex Property Trust",
+      "close": 278.07,
+      "trigger": 282.394,
+      "stop": 275.112,
+      "target": 294.529,
+      "rr_gross": 1.67,
+      "rvol": 2.33,
+      "rs20": 0.0827,
+      "score": 83.7,
+      "status": "WATCH_NOT_APPROVED",
+      "pending_checks": [
+        "intraday_price_volume",
+        "verified_event_calendar",
+        "independent_catalyst_review"
+      ]
+    },
+    {
+      "ticker": "AIZ",
+      "company": "Assurant",
+      "close": 324.03,
+      "trigger": 329.658,
+      "stop": 321.904,
+      "target": 342.581,
+      "rr_gross": 1.67,
+      "rvol": 1.14,
+      "rs20": 0.1368,
+      "score": 81.73,
       "status": "WATCH_NOT_APPROVED",
       "pending_checks": [
         "intraday_price_volume",
@@ -30,170 +102,304 @@
       ]
     }
   ],
-  "pool_checked": 92,
-  "rejected_count": 91,
+  "pool_checked": 80,
+  "rejected_count": 53,
   "rejection_summary": {
-    "low relative volume": 91,
     "insufficient volatility compression": 49,
-    "already moved >=5% in previous 5 sessions": 5
+    "low relative volume": 12,
+    "already moved >=5% in previous 5 sessions": 4
   },
   "research_top": [
     {
-      "ticker": "AIZ",
-      "company": "Assurant",
-      "close": 328.18,
-      "trigger": 328.395,
-      "stop": 320.151,
-      "target": 342.137,
-      "score": 86.46,
-      "rvol": 0.36,
-      "compression": 1.96,
+      "ticker": "MSI",
+      "company": "Motorola Solutions",
+      "close": 546.75,
+      "trigger": 549.387,
+      "stop": 532.78,
+      "target": 577.063,
+      "score": 85.51,
+      "rvol": 1.78,
+      "compression": 1.09,
       "reasons": [
-        "low relative volume"
+        "insufficient volatility compression"
       ],
       "status": "RESEARCH_NOT_APPROVED"
     },
     {
-      "ticker": "WELL",
-      "company": "Welltower",
-      "close": 249.69,
-      "trigger": 250.25,
-      "stop": 242.971,
-      "target": 262.38,
-      "score": 82.22,
-      "rvol": 0.46,
-      "compression": 1.51,
+      "ticker": "AWK",
+      "company": "American Water Works",
+      "close": 152.53,
+      "trigger": 154.368,
+      "stop": 149.379,
+      "target": 162.684,
+      "score": 81.92,
+      "rvol": 1.91,
+      "compression": 1.01,
       "reasons": [
-        "low relative volume"
+        "insufficient volatility compression"
       ],
       "status": "RESEARCH_NOT_APPROVED"
     },
     {
-      "ticker": "REGN",
-      "company": "Regeneron Pharmaceuticals",
-      "close": 992.14,
-      "trigger": 993.814,
-      "stop": 949.324,
-      "target": 1067.963,
-      "score": 81.27,
-      "rvol": 0.44,
-      "compression": 1.45,
+      "ticker": "WTW",
+      "company": "Willis Towers Watson",
+      "close": 356.16,
+      "trigger": 360.94,
+      "stop": 347.222,
+      "target": 383.805,
+      "score": 80.73,
+      "rvol": 1.85,
+      "compression": 1.0,
       "reasons": [
-        "low relative volume"
+        "insufficient volatility compression"
       ],
       "status": "RESEARCH_NOT_APPROVED"
     },
     {
-      "ticker": "WM",
-      "company": "Waste Management",
-      "close": 246.49,
-      "trigger": 250.42,
-      "stop": 243.894,
-      "target": 261.297,
-      "score": 80.82,
-      "rvol": 0.47,
-      "compression": 1.94,
+      "ticker": "EL",
+      "company": "Estée Lauder Companies (The)",
+      "close": 114.94,
+      "trigger": 115.16,
+      "stop": 109.162,
+      "target": 125.156,
+      "score": 79.81,
+      "rvol": 1.32,
+      "compression": 0.8,
       "reasons": [
-        "low relative volume"
+        "insufficient volatility compression"
       ],
       "status": "RESEARCH_NOT_APPROVED"
     },
     {
-      "ticker": "MAS",
-      "company": "Masco",
-      "close": 87.23,
-      "trigger": 87.7,
-      "stop": 84.111,
-      "target": 93.68,
-      "score": 79.38,
-      "rvol": 0.36,
-      "compression": 1.47,
+      "ticker": "ADP",
+      "company": "Automatic Data Processing",
+      "close": 315.16,
+      "trigger": 320.56,
+      "stop": 311.413,
+      "target": 335.805,
+      "score": 79.55,
+      "rvol": 1.89,
+      "compression": 1.03,
       "reasons": [
-        "low relative volume"
+        "insufficient volatility compression"
       ],
       "status": "RESEARCH_NOT_APPROVED"
     },
     {
-      "ticker": "COST",
-      "company": "Costco",
-      "close": 1097.81,
-      "trigger": 1100.196,
-      "stop": 1074.02,
-      "target": 1143.823,
-      "score": 78.87,
-      "rvol": 0.51,
-      "compression": 1.21,
+      "ticker": "DRI",
+      "company": "Darden Restaurants",
+      "close": 244.26,
+      "trigger": 244.839,
+      "stop": 235.121,
+      "target": 261.035,
+      "score": 79.4,
+      "rvol": 1.36,
+      "compression": 0.75,
       "reasons": [
-        "low relative volume"
+        "insufficient volatility compression"
       ],
       "status": "RESEARCH_NOT_APPROVED"
     },
     {
-      "ticker": "ESS",
-      "company": "Essex Property Trust",
-      "close": 280.79,
-      "trigger": 281.873,
-      "stop": 274.449,
-      "target": 294.246,
-      "score": 78.81,
-      "rvol": 0.41,
-      "compression": 1.34,
+      "ticker": "MRSH",
+      "company": "Marsh McLennan",
+      "close": 214.75,
+      "trigger": 219.428,
+      "stop": 212.666,
+      "target": 230.698,
+      "score": 78.91,
+      "rvol": 2.54,
+      "compression": 1.1,
       "reasons": [
-        "low relative volume"
+        "insufficient volatility compression"
       ],
       "status": "RESEARCH_NOT_APPROVED"
     },
     {
-      "ticker": "WRB",
-      "company": "W. R. Berkley Corporation",
-      "close": 79.31,
-      "trigger": 79.94,
-      "stop": 77.789,
-      "target": 83.523,
-      "score": 78.63,
-      "rvol": 0.33,
-      "compression": 1.53,
+      "ticker": "SPG",
+      "company": "Simon Property Group",
+      "close": 233.24,
+      "trigger": 237.745,
+      "stop": 231.711,
+      "target": 247.8,
+      "score": 77.54,
+      "rvol": 2.18,
+      "compression": 0.89,
       "reasons": [
-        "low relative volume"
+        "insufficient volatility compression"
       ],
       "status": "RESEARCH_NOT_APPROVED"
     }
   ],
+  "strategy_watch": {
+    "EARLY_MOMENTUM": [
+      {
+        "ticker": "URI",
+        "company": "United Rentals",
+        "strategy": "EARLY_MOMENTUM",
+        "reason": "Accélération relative émergente",
+        "close": 1079.76,
+        "trigger": 1085.164,
+        "stop": 1032.286,
+        "target": 1180.113,
+        "rr_gross": 1.8,
+        "rvol": 1.43,
+        "rs20": -0.0454,
+        "status": "RESEARCH_NOT_APPROVED"
+      },
+      {
+        "ticker": "PYPL",
+        "company": "PayPal",
+        "strategy": "EARLY_MOMENTUM",
+        "reason": "Accélération relative émergente",
+        "close": 59.16,
+        "trigger": 59.6,
+        "stop": 57.47,
+        "target": 62.979,
+        "rr_gross": 1.59,
+        "rvol": 1.32,
+        "rs20": 0.0679,
+        "status": "RESEARCH_NOT_APPROVED"
+      },
+      {
+        "ticker": "EMR",
+        "company": "Emerson Electric",
+        "strategy": "EARLY_MOMENTUM",
+        "reason": "Accélération relative émergente",
+        "close": 162.72,
+        "trigger": 164.534,
+        "stop": 157.256,
+        "target": 175.462,
+        "rr_gross": 1.5,
+        "rvol": 1.23,
+        "rs20": 0.0202,
+        "status": "RESEARCH_NOT_APPROVED"
+      }
+    ],
+    "PULLBACK": [
+      {
+        "ticker": "MCO",
+        "company": "Moody's Corporation",
+        "strategy": "PULLBACK",
+        "reason": "Repli en tendance haussière; confirmation au-dessus du dernier haut",
+        "close": 482.68,
+        "trigger": 489.839,
+        "stop": 467.549,
+        "target": 531.837,
+        "rr_gross": 1.88,
+        "rvol": 1.35,
+        "rs20": 0.0096,
+        "status": "RESEARCH_NOT_APPROVED"
+      }
+    ],
+    "RELATIVE_STRENGTH": [
+      {
+        "ticker": "MOS",
+        "company": "Mosaic Company (The)",
+        "strategy": "RELATIVE_STRENGTH",
+        "reason": "Surperformance récente en accélération",
+        "close": 21.03,
+        "trigger": 21.071,
+        "stop": 20.018,
+        "target": 23.095,
+        "rr_gross": 1.92,
+        "rvol": 1.0,
+        "rs20": 0.1737,
+        "status": "RESEARCH_NOT_APPROVED"
+      },
+      {
+        "ticker": "NCLH",
+        "company": "Norwegian Cruise Line Holdings",
+        "strategy": "RELATIVE_STRENGTH",
+        "reason": "Surperformance récente en accélération",
+        "close": 17.52,
+        "trigger": 17.558,
+        "stop": 16.761,
+        "target": 19.076,
+        "rr_gross": 1.91,
+        "rvol": 0.94,
+        "rs20": 0.0273,
+        "status": "RESEARCH_NOT_APPROVED"
+      },
+      {
+        "ticker": "TTWO",
+        "company": "Take-Two Interactive",
+        "strategy": "RELATIVE_STRENGTH",
+        "reason": "Surperformance récente en accélération",
+        "close": 237.61,
+        "trigger": 238.578,
+        "stop": 222.586,
+        "target": 268.627,
+        "rr_gross": 1.88,
+        "rvol": 0.98,
+        "rs20": 0.2796,
+        "status": "RESEARCH_NOT_APPROVED"
+      },
+      {
+        "ticker": "EL",
+        "company": "Estée Lauder Companies (The)",
+        "strategy": "RELATIVE_STRENGTH",
+        "reason": "Surperformance récente en accélération",
+        "close": 114.94,
+        "trigger": 115.355,
+        "stop": 110.942,
+        "target": 123.352,
+        "rr_gross": 1.81,
+        "rvol": 1.32,
+        "rs20": 0.0857,
+        "status": "RESEARCH_NOT_APPROVED"
+      },
+      {
+        "ticker": "TPR",
+        "company": "Tapestry, Inc.",
+        "strategy": "RELATIVE_STRENGTH",
+        "reason": "Surperformance récente en accélération",
+        "close": 130.25,
+        "trigger": 130.881,
+        "stop": 125.706,
+        "target": 139.968,
+        "rr_gross": 1.76,
+        "rvol": 1.27,
+        "rs20": 0.1502,
+        "status": "RESEARCH_NOT_APPROVED"
+      }
+    ]
+  },
   "screening_audit": {
-    "snapshot_count": 10,
+    "snapshot_count": 11,
     "minimum_sample_for_decision": 30,
     "results": [
       {
         "cohort": "all",
         "horizon": 1,
-        "n": 637,
-        "mean_return_pct": -0.3957,
-        "median_return_pct": -0.2253,
-        "positive_rate_pct": 40.82
+        "n": 729,
+        "mean_return_pct": -0.4647,
+        "median_return_pct": -0.338,
+        "positive_rate_pct": 37.59
       },
       {
         "cohort": "all",
         "horizon": 3,
-        "n": 561,
-        "mean_return_pct": -1.4279,
-        "median_return_pct": -0.9636,
-        "positive_rate_pct": 34.76
+        "n": 615,
+        "mean_return_pct": -1.2792,
+        "median_return_pct": -0.7471,
+        "positive_rate_pct": 36.75
       },
       {
         "cohort": "all",
         "horizon": 5,
-        "n": 402,
-        "mean_return_pct": -2.0238,
-        "median_return_pct": -1.3394,
-        "positive_rate_pct": 31.59
+        "n": 507,
+        "mean_return_pct": -1.8351,
+        "median_return_pct": -1.3219,
+        "positive_rate_pct": 32.15
       },
       {
         "cohort": "already moved >=5% in previous 5 sessions",
         "horizon": 1,
-        "n": 71,
-        "mean_return_pct": -0.1864,
-        "median_return_pct": -0.1,
-        "positive_rate_pct": 46.48
+        "n": 76,
+        "mean_return_pct": -0.2099,
+        "median_return_pct": -0.1447,
+        "positive_rate_pct": 46.05
       },
       {
         "cohort": "already moved >=5% in previous 5 sessions",
@@ -206,74 +412,74 @@
       {
         "cohort": "already moved >=5% in previous 5 sessions",
         "horizon": 5,
-        "n": 66,
-        "mean_return_pct": -3.8938,
-        "median_return_pct": -3.0906,
-        "positive_rate_pct": 22.73
+        "n": 71,
+        "mean_return_pct": -3.9086,
+        "median_return_pct": -3.1425,
+        "positive_rate_pct": 21.13
       },
       {
         "cohort": "insufficient volatility compression",
         "horizon": 1,
-        "n": 540,
-        "mean_return_pct": -0.4076,
-        "median_return_pct": -0.2237,
-        "positive_rate_pct": 41.48
+        "n": 589,
+        "mean_return_pct": -0.4379,
+        "median_return_pct": -0.2697,
+        "positive_rate_pct": 39.73
       },
       {
         "cohort": "insufficient volatility compression",
         "horizon": 3,
-        "n": 504,
-        "mean_return_pct": -1.3966,
-        "median_return_pct": -0.9565,
-        "positive_rate_pct": 34.92
+        "n": 533,
+        "mean_return_pct": -1.3024,
+        "median_return_pct": -0.7777,
+        "positive_rate_pct": 36.21
       },
       {
         "cohort": "insufficient volatility compression",
         "horizon": 5,
-        "n": 371,
-        "mean_return_pct": -2.0536,
-        "median_return_pct": -1.4134,
-        "positive_rate_pct": 32.08
+        "n": 460,
+        "mean_return_pct": -1.8545,
+        "median_return_pct": -1.3829,
+        "positive_rate_pct": 32.83
       },
       {
         "cohort": "low relative volume",
         "horizon": 1,
-        "n": 501,
-        "mean_return_pct": -0.5415,
-        "median_return_pct": -0.3235,
-        "positive_rate_pct": 38.32
+        "n": 592,
+        "mean_return_pct": -0.6062,
+        "median_return_pct": -0.4714,
+        "positive_rate_pct": 34.63
       },
       {
         "cohort": "low relative volume",
         "horizon": 3,
-        "n": 465,
-        "mean_return_pct": -1.6051,
-        "median_return_pct": -1.1838,
-        "positive_rate_pct": 31.61
+        "n": 498,
+        "mean_return_pct": -1.5061,
+        "median_return_pct": -1.0443,
+        "positive_rate_pct": 33.13
       },
       {
         "cohort": "low relative volume",
         "horizon": 5,
-        "n": 329,
-        "mean_return_pct": -2.0695,
-        "median_return_pct": -1.3977,
-        "positive_rate_pct": 31.0
+        "n": 428,
+        "mean_return_pct": -1.8542,
+        "median_return_pct": -1.3615,
+        "positive_rate_pct": 31.78
       },
       {
         "cohort": "passes_all_mechanical_filters",
         "horizon": 1,
-        "n": 30,
-        "mean_return_pct": 0.2887,
-        "median_return_pct": -0.0845,
-        "positive_rate_pct": 46.67
+        "n": 31,
+        "mean_return_pct": 0.3102,
+        "median_return_pct": -0.0275,
+        "positive_rate_pct": 48.39
       },
       {
         "cohort": "passes_all_mechanical_filters",
         "horizon": 3,
-        "n": 6,
-        "mean_return_pct": -0.7108,
-        "median_return_pct": 0.0515,
-        "positive_rate_pct": 50.0
+        "n": 17,
+        "mean_return_pct": 0.2165,
+        "median_return_pct": 0.4008,
+        "positive_rate_pct": 58.82
       },
       {
         "cohort": "passes_all_mechanical_filters",
@@ -294,17 +500,17 @@
       {
         "cohort": "trigger below close",
         "horizon": 3,
-        "n": 9,
-        "mean_return_pct": -2.5924,
-        "median_return_pct": -0.644,
-        "positive_rate_pct": 11.11
+        "n": 10,
+        "mean_return_pct": -2.3265,
+        "median_return_pct": -0.5016,
+        "positive_rate_pct": 20.0
       },
       {
         "cohort": "trigger below close",
         "horizon": 5,
-        "n": 8,
-        "mean_return_pct": -4.4793,
-        "median_return_pct": -2.8549,
+        "n": 9,
+        "mean_return_pct": -4.2108,
+        "median_return_pct": -2.6091,
         "positive_rate_pct": 0.0
       }
     ],
@@ -317,5 +523,5 @@
   "in_confirmed": 0,
   "approved_forecasts": 0,
   "source": "Frogbx/sp_500/data/latest.json + data/opportunities.json",
-  "published_at": "2026-11-30T16:49:56.011291+00:00"
+  "published_at": "2026-12-01T11:50:34.953017+00:00"
 }
