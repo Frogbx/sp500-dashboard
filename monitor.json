@@ -1,5 +1,5 @@
 {
-  "time_utc": "2026-12-02T16:16:49.557782+00:00",
+  "time_utc": "2026-12-02T16:17:29.751759+00:00",
   "watch_total": 20,
   "watch_bars_verified": 18,
   "user_positions_count": 0,
@@ -9,6 +9,7 @@
   "alert_count": 0,
   "errors_count": 0,
   "result": "ok",
+  "in_test_count": 0,
   "fx": {
     "eur_per_usd": 0.921999990940094,
     "observed_at": "2026-12-02T16:15:00+00:00",
@@ -30,7 +31,8 @@
       "delay_minutes": null,
       "distance_pct": null,
       "remaining_rr": null,
-      "volume_ratio": null
+      "volume_ratio": null,
+      "event_clear": null
     },
     {
       "ticker": "CME",
@@ -40,12 +42,13 @@
       "target": 337.299,
       "status": "LOW_REWARD",
       "reason": "Remaining gross reward/risk below 1.5",
-      "price": 323.8599853515625,
-      "bar_time": "2026-12-02T16:05:00+00:00",
-      "delay_minutes": 11.8,
-      "distance_pct": -0.56,
-      "remaining_rr": 1.22,
-      "volume_ratio": null
+      "price": 324.114990234375,
+      "bar_time": "2026-12-02T16:10:00+00:00",
+      "delay_minutes": 7.5,
+      "distance_pct": -0.64,
+      "remaining_rr": 1.17,
+      "volume_ratio": null,
+      "event_clear": null
     },
     {
       "ticker": "AIZ",
@@ -55,12 +58,13 @@
       "target": 343.455,
       "status": "INVALIDATED",
       "reason": "Stop reached",
-      "price": 317.3599853515625,
-      "bar_time": "2026-12-02T16:05:00+00:00",
-      "delay_minutes": 11.8,
-      "distance_pct": 4.19,
+      "price": 317.44000244140625,
+      "bar_time": "2026-12-02T16:10:00+00:00",
+      "delay_minutes": 7.5,
+      "distance_pct": 4.16,
       "remaining_rr": null,
-      "volume_ratio": null
+      "volume_ratio": null,
+      "event_clear": null
     },
     {
       "ticker": "DGX",
@@ -70,12 +74,13 @@
       "target": 281.21,
       "status": "WAIT",
       "reason": "Below trigger",
-      "price": 267.864990234375,
-      "bar_time": "2026-12-02T16:05:00+00:00",
-      "delay_minutes": 11.8,
-      "distance_pct": 0.39,
+      "price": 267.7699890136719,
+      "bar_time": "2026-12-02T16:10:00+00:00",
+      "delay_minutes": 7.5,
+      "distance_pct": 0.42,
       "remaining_rr": null,
-      "volume_ratio": null
+      "volume_ratio": null,
+      "event_clear": null
     },
     {
       "ticker": "FOX",
@@ -85,12 +90,13 @@
       "target": 65.018,
       "status": "UNCONFIRMED",
       "reason": "Price threshold reached; volume/price confirmation missing",
-      "price": 61.45000076293945,
-      "bar_time": "2026-12-02T16:05:00+00:00",
-      "delay_minutes": 11.8,
-      "distance_pct": -0.51,
-      "remaining_rr": 1.5,
-      "volume_ratio": null
+      "price": 61.439998626708984,
+      "bar_time": "2026-12-02T16:10:00+00:00",
+      "delay_minutes": 7.5,
+      "distance_pct": -0.49,
+      "remaining_rr": 1.52,
+      "volume_ratio": null,
+      "event_clear": null
     },
     {
       "ticker": "SBUX",
@@ -100,12 +106,13 @@
       "target": 115.318,
       "status": "LOW_REWARD",
       "reason": "Remaining gross reward/risk below 1.5",
-      "price": 111.95999908447266,
-      "bar_time": "2026-12-02T16:05:00+00:00",
-      "delay_minutes": 11.8,
-      "distance_pct": -1.94,
-      "remaining_rr": 0.64,
-      "volume_ratio": null
+      "price": 111.87999725341797,
+      "bar_time": "2026-12-02T16:10:00+00:00",
+      "delay_minutes": 7.5,
+      "distance_pct": -1.87,
+      "remaining_rr": 0.66,
+      "volume_ratio": null,
+      "event_clear": null
     },
     {
       "ticker": "CCL",
@@ -115,12 +122,13 @@
       "target": 32.267,
       "status": "WAIT",
       "reason": "Below trigger",
-      "price": 29.385000228881836,
-      "bar_time": "2026-12-02T16:05:00+00:00",
-      "delay_minutes": 11.8,
-      "distance_pct": 2.19,
+      "price": 29.399999618530273,
+      "bar_time": "2026-12-02T16:10:00+00:00",
+      "delay_minutes": 7.5,
+      "distance_pct": 2.14,
       "remaining_rr": null,
-      "volume_ratio": null
+      "volume_ratio": null,
+      "event_clear": null
     },
     {
       "ticker": "FAST",
@@ -130,12 +138,13 @@
       "target": 56.225,
       "status": "WAIT",
       "reason": "Below trigger",
-      "price": 53.47999954223633,
-      "bar_time": "2026-12-02T16:05:00+00:00",
-      "delay_minutes": 11.8,
-      "distance_pct": 0.47,
+      "price": 53.40999984741211,
+      "bar_time": "2026-12-02T16:10:00+00:00",
+      "delay_minutes": 7.5,
+      "distance_pct": 0.61,
       "remaining_rr": null,
-      "volume_ratio": null
+      "volume_ratio": null,
+      "event_clear": null
     },
     {
       "ticker": "GM",
@@ -145,12 +154,13 @@
       "target": 91.55,
       "status": "WAIT",
       "reason": "Below trigger",
-      "price": 84.6500015258789,
-      "bar_time": "2026-12-02T16:05:00+00:00",
-      "delay_minutes": 11.8,
-      "distance_pct": 1.85,
+      "price": 84.68000030517578,
+      "bar_time": "2026-12-02T16:10:00+00:00",
+      "delay_minutes": 7.5,
+      "distance_pct": 1.81,
       "remaining_rr": null,
-      "volume_ratio": null
+      "volume_ratio": null,
+      "event_clear": null
     },
     {
       "ticker": "VEEV",
@@ -160,12 +170,13 @@
       "target": 287.935,
       "status": "LOW_REWARD",
       "reason": "Remaining gross reward/risk below 1.5",
-      "price": 271.6499938964844,
-      "bar_time": "2026-12-02T16:05:00+00:00",
-      "delay_minutes": 11.8,
-      "distance_pct": -1.4,
-      "remaining_rr": 1.23,
-      "volume_ratio": null
+      "price": 271.1268005371094,
+      "bar_time": "2026-12-02T16:10:00+00:00",
+      "delay_minutes": 7.5,
+      "distance_pct": -1.21,
+      "remaining_rr": 1.32,
+      "volume_ratio": null,
+      "event_clear": null
     },
     {
       "ticker": "VRSK",
@@ -175,12 +186,13 @@
       "target": 216.42,
       "status": "LOW_REWARD",
       "reason": "Remaining gross reward/risk below 1.5",
-      "price": 205.1999969482422,
-      "bar_time": "2026-12-02T16:05:00+00:00",
-      "delay_minutes": 11.8,
-      "distance_pct": -0.88,
-      "remaining_rr": 1.41,
-      "volume_ratio": null
+      "price": 204.97000122070312,
+      "bar_time": "2026-12-02T16:10:00+00:00",
+      "delay_minutes": 7.5,
+      "distance_pct": -0.76,
+      "remaining_rr": 1.48,
+      "volume_ratio": null,
+      "event_clear": null
     },
     {
       "ticker": "BRK.B",
@@ -195,7 +207,8 @@
       "delay_minutes": null,
       "distance_pct": null,
       "remaining_rr": null,
-      "volume_ratio": null
+      "volume_ratio": null,
+      "event_clear": null
     },
     {
       "ticker": "CHD",
@@ -203,14 +216,15 @@
       "trigger": 111.591,
       "stop": 109.202,
       "target": 115.46,
-      "status": "LOW_REWARD",
-      "reason": "Remaining gross reward/risk below 1.5",
-      "price": 111.8949966430664,
-      "bar_time": "2026-12-02T16:05:00+00:00",
-      "delay_minutes": 11.8,
-      "distance_pct": -0.27,
-      "remaining_rr": 1.32,
-      "volume_ratio": null
+      "status": "UNCONFIRMED",
+      "reason": "Price threshold reached; volume/price confirmation missing",
+      "price": 111.68000030517578,
+      "bar_time": "2026-12-02T16:10:00+00:00",
+      "delay_minutes": 7.5,
+      "distance_pct": -0.08,
+      "remaining_rr": 1.53,
+      "volume_ratio": null,
+      "event_clear": null
     },
     {
       "ticker": "ERIE",
@@ -220,12 +234,13 @@
       "target": 294.07,
       "status": "WAIT",
       "reason": "Below trigger",
-      "price": 276.0450134277344,
-      "bar_time": "2026-12-02T16:00:00+00:00",
-      "delay_minutes": 16.8,
-      "distance_pct": 0.52,
+      "price": 275.42999267578125,
+      "bar_time": "2026-12-02T16:10:00+00:00",
+      "delay_minutes": 7.5,
+      "distance_pct": 0.74,
       "remaining_rr": null,
-      "volume_ratio": null
+      "volume_ratio": null,
+      "event_clear": null
     },
     {
       "ticker": "PAYX",
@@ -235,12 +250,13 @@
       "target": 122.72,
       "status": "WAIT",
       "reason": "Below trigger",
-      "price": 115.72000122070312,
-      "bar_time": "2026-12-02T16:05:00+00:00",
-      "delay_minutes": 11.8,
-      "distance_pct": 0.07,
+      "price": 115.6050033569336,
+      "bar_time": "2026-12-02T16:10:00+00:00",
+      "delay_minutes": 7.5,
+      "distance_pct": 0.17,
       "remaining_rr": null,
-      "volume_ratio": null
+      "volume_ratio": null,
+      "event_clear": null
     },
     {
       "ticker": "EMR",
@@ -250,12 +266,13 @@
       "target": 181.978,
       "status": "WAIT",
       "reason": "Below trigger",
-      "price": 169.7899932861328,
-      "bar_time": "2026-12-02T16:05:00+00:00",
-      "delay_minutes": 11.8,
-      "distance_pct": 0.36,
+      "price": 169.92999267578125,
+      "bar_time": "2026-12-02T16:10:00+00:00",
+      "delay_minutes": 7.5,
+      "distance_pct": 0.28,
       "remaining_rr": null,
-      "volume_ratio": null
+      "volume_ratio": null,
+      "event_clear": null
     },
     {
       "ticker": "NCLH",
@@ -265,12 +282,13 @@
       "target": 20.769,
       "status": "LOW_REWARD",
       "reason": "Remaining gross reward/risk below 1.5",
-      "price": 19.450000762939453,
-      "bar_time": "2026-12-02T16:05:00+00:00",
-      "delay_minutes": 11.8,
-      "distance_pct": -1.86,
-      "remaining_rr": 1.06,
-      "volume_ratio": null
+      "price": 19.479999542236328,
+      "bar_time": "2026-12-02T16:10:00+00:00",
+      "delay_minutes": 7.5,
+      "distance_pct": -2.01,
+      "remaining_rr": 1.01,
+      "volume_ratio": null,
+      "event_clear": null
     },
     {
       "ticker": "FOX",
@@ -280,12 +298,13 @@
       "target": 65.018,
       "status": "UNCONFIRMED",
       "reason": "Price threshold reached; volume/price confirmation missing",
-      "price": 61.45000076293945,
-      "bar_time": "2026-12-02T16:05:00+00:00",
-      "delay_minutes": 11.8,
-      "distance_pct": -0.51,
-      "remaining_rr": 1.5,
-      "volume_ratio": null
+      "price": 61.439998626708984,
+      "bar_time": "2026-12-02T16:10:00+00:00",
+      "delay_minutes": 7.5,
+      "distance_pct": -0.49,
+      "remaining_rr": 1.52,
+      "volume_ratio": null,
+      "event_clear": null
     },
     {
       "ticker": "GE",
@@ -295,12 +314,13 @@
       "target": 357.092,
       "status": "UNCONFIRMED",
       "reason": "Price threshold reached; volume/price confirmation missing",
-      "price": 338.5150146484375,
-      "bar_time": "2026-12-02T16:05:00+00:00",
-      "delay_minutes": 11.8,
-      "distance_pct": -0.28,
-      "remaining_rr": 1.65,
-      "volume_ratio": null
+      "price": 338.1700134277344,
+      "bar_time": "2026-12-02T16:10:00+00:00",
+      "delay_minutes": 7.5,
+      "distance_pct": -0.18,
+      "remaining_rr": 1.73,
+      "volume_ratio": null,
+      "event_clear": null
     },
     {
       "ticker": "RCL",
@@ -310,13 +330,14 @@
       "target": 356.876,
       "status": "WAIT",
       "reason": "Below trigger",
-      "price": 331.4100036621094,
-      "bar_time": "2026-12-02T16:05:00+00:00",
-      "delay_minutes": 11.8,
-      "distance_pct": 0.2,
+      "price": 331.32501220703125,
+      "bar_time": "2026-12-02T16:10:00+00:00",
+      "delay_minutes": 7.5,
+      "distance_pct": 0.22,
       "remaining_rr": null,
-      "volume_ratio": null
+      "volume_ratio": null,
+      "event_clear": null
     }
   ],
-  "published_at": "2026-12-02T16:16:56.682269+00:00"
+  "published_at": "2026-12-02T16:17:34.225192+00:00"
 }
