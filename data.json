@@ -1,21 +1,21 @@
 {
-  "created_at": "2026-12-04T06:16:49.484479+00:00",
+  "created_at": "2026-12-04T06:59:50.626169+00:00",
   "latest_bar": "2026-12-03",
-  "fresh_count": 500,
+  "fresh_count": 501,
   "reference_count": 503,
   "failures": {
     "AES": "insufficient or invalid daily OHLCV history",
     "TECH": "insufficient or invalid daily OHLCV history"
   },
   "daily_distribution": {
-    "covered_count": 500,
+    "covered_count": 501,
     "plus_2_to_4": 33,
     "plus_4_to_10": 23,
-    "above_10": 6
+    "above_10": 7
   },
   "europe": {
     "latest_bar": "2026-12-02",
-    "created_at": "2026-12-04T06:17:02.089004+00:00",
+    "created_at": "2026-12-04T07:00:03.108143+00:00",
     "reference_count": 43,
     "fresh_count": 43,
     "degraded": false,
@@ -185,11 +185,11 @@
     "universe": "43-stock pilot BE/NL/FR/DE/IT (not STOXX Europe 600)"
   },
   "catalyst_leads": {
-    "created_at": "2026-12-04T06:16:53.463190+00:00",
+    "created_at": "2026-12-04T06:59:54.807485+00:00",
     "results": [
       {
         "ticker": "ACA.PA",
-        "checked_at": "2026-12-04T06:16:52.159923+00:00",
+        "checked_at": "2026-12-04T06:59:53.371567+00:00",
         "events": [],
         "news": [
           {
@@ -226,7 +226,7 @@
       },
       {
         "ticker": "AIZ",
-        "checked_at": "2026-12-04T06:16:52.160167+00:00",
+        "checked_at": "2026-12-04T06:59:53.372919+00:00",
         "events": [],
         "news": [
           {
@@ -263,7 +263,7 @@
       },
       {
         "ticker": "ALL",
-        "checked_at": "2026-12-04T06:16:52.160702+00:00",
+        "checked_at": "2026-12-04T06:59:53.373408+00:00",
         "events": [],
         "news": [
           {
@@ -300,7 +300,7 @@
       },
       {
         "ticker": "ALLE",
-        "checked_at": "2026-12-04T06:16:52.161135+00:00",
+        "checked_at": "2026-12-04T06:59:53.373722+00:00",
         "events": [],
         "news": [
           {
@@ -337,7 +337,7 @@
       },
       {
         "ticker": "AVGO",
-        "checked_at": "2026-12-04T06:16:52.493398+00:00",
+        "checked_at": "2026-12-04T06:59:53.643052+00:00",
         "events": [
           {
             "date": "2026-12-09",
@@ -351,6 +351,12 @@
             "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
             "url": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html",
             "published": "2026-12-03T20:11:23Z",
+            "status": "UNVERIFIED_LEAD"
+          },
+          {
+            "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
+            "url": "https://stocktwits.com/news-articles/markets/equity/nvda-crwv-orcl-amd-avgo-stocks-plunge-after-report-says-open-ai-trails-internal-sales-target/cN54V1bR9rW",
+            "published": "2026-12-04T06:10:13Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
@@ -370,18 +376,12 @@
             "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-heads-december-9-221033944.html",
             "published": "2026-12-03T22:10:33Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Jensen Huang’s Senate Hearing Shows Nvidia’s Woes Are Far From Over",
-            "url": "https://www.barrons.com/articles/jensen-huang-senate-hearing-nvidia-stock-49cfae9a?siteid=yhoof2&yptr=yahoo",
-            "published": "2026-12-03T21:49:00Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "BNP.PA",
-        "checked_at": "2026-12-04T06:16:52.501482+00:00",
+        "checked_at": "2026-12-04T06:59:53.705787+00:00",
         "events": [],
         "news": [
           {
@@ -418,7 +418,7 @@
       },
       {
         "ticker": "CHD",
-        "checked_at": "2026-12-04T06:16:52.505525+00:00",
+        "checked_at": "2026-12-04T06:59:53.802833+00:00",
         "events": [],
         "news": [
           {
@@ -455,7 +455,7 @@
       },
       {
         "ticker": "GLE.PA",
-        "checked_at": "2026-12-04T06:16:52.506875+00:00",
+        "checked_at": "2026-12-04T06:59:53.870673+00:00",
         "events": [],
         "news": [
           {
@@ -492,9 +492,15 @@
       },
       {
         "ticker": "GOOGL",
-        "checked_at": "2026-12-04T06:16:52.568593+00:00",
+        "checked_at": "2026-12-04T06:59:53.909432+00:00",
         "events": [],
         "news": [
+          {
+            "title": "WULF Stock Slumps 4% Overnight: Anthropic Partner TeraWulf Reportedly Looks To Raise $5B In Bonds",
+            "url": "https://stocktwits.com/news-articles/markets/equity/wulf-stock-slumps-4-overnight-anthropic-partner-tera-wulf-reportedly-looks-to-raise-5-b-in-bonds/cN54V0CR9rg",
+            "published": "2026-12-04T06:09:48Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "01 Quantum Says Its Quantum-Safe Products Are Ready as NSA Urges Faster Encryption Upgrades",
             "url": "https://www.cryptoprowl.com/releases/01-quantum-says-its-quantum-safe-products-are-ready-as-nsa-urges-faster-encryption-upgrades-8214",
@@ -518,18 +524,12 @@
             "url": "https://finance.yahoo.com/news/us-administration-officials-met-signers-030447814.html",
             "published": "2026-12-04T03:04:47Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG",
-            "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-cant-find-price-buy-oracle-potential-worldcom-msft-tops-cloud-picks-amzn-meta-goog/cN540uNR9Az",
-            "published": "2026-12-04T02:39:11Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "ICE",
-        "checked_at": "2026-12-04T06:16:52.667034+00:00",
+        "checked_at": "2026-12-04T06:59:53.965865+00:00",
         "events": [],
         "news": [
           {
@@ -566,7 +566,7 @@
       },
       {
         "ticker": "INGA.AS",
-        "checked_at": "2026-12-04T06:16:52.721674+00:00",
+        "checked_at": "2026-12-04T06:59:53.972158+00:00",
         "events": [],
         "news": [
           {
@@ -603,7 +603,7 @@
       },
       {
         "ticker": "KO",
-        "checked_at": "2026-12-04T06:16:52.722760+00:00",
+        "checked_at": "2026-12-04T06:59:54.029862+00:00",
         "events": [],
         "news": [
           {
@@ -640,7 +640,7 @@
       },
       {
         "ticker": "MET",
-        "checked_at": "2026-12-04T06:16:52.740357+00:00",
+        "checked_at": "2026-12-04T06:59:54.053531+00:00",
         "events": [],
         "news": [
           {
@@ -677,7 +677,7 @@
       },
       {
         "ticker": "MPWR",
-        "checked_at": "2026-12-04T06:16:52.790121+00:00",
+        "checked_at": "2026-12-04T06:59:54.161781+00:00",
         "events": [],
         "news": [
           {
@@ -714,7 +714,7 @@
       },
       {
         "ticker": "NXPI",
-        "checked_at": "2026-12-04T06:16:52.899393+00:00",
+        "checked_at": "2026-12-04T06:59:54.170507+00:00",
         "events": [],
         "news": [
           {
@@ -751,7 +751,7 @@
       },
       {
         "ticker": "PGR",
-        "checked_at": "2026-12-04T06:16:52.904019+00:00",
+        "checked_at": "2026-12-04T06:59:54.186359+00:00",
         "events": [],
         "news": [
           {
@@ -788,7 +788,7 @@
       },
       {
         "ticker": "TKO",
-        "checked_at": "2026-12-04T06:16:52.949458+00:00",
+        "checked_at": "2026-12-04T06:59:54.277860+00:00",
         "events": [],
         "news": [
           {
@@ -825,7 +825,7 @@
       },
       {
         "ticker": "TTWO",
-        "checked_at": "2026-12-04T06:16:52.968057+00:00",
+        "checked_at": "2026-12-04T06:59:54.353056+00:00",
         "events": [],
         "news": [
           {
@@ -862,7 +862,7 @@
       },
       {
         "ticker": "UCG.MI",
-        "checked_at": "2026-12-04T06:16:52.979766+00:00",
+        "checked_at": "2026-12-04T06:59:54.437407+00:00",
         "events": [],
         "news": [
           {
@@ -899,7 +899,7 @@
       },
       {
         "ticker": "URI",
-        "checked_at": "2026-12-04T06:16:53.157066+00:00",
+        "checked_at": "2026-12-04T06:59:54.464427+00:00",
         "events": [],
         "news": [
           {
@@ -936,7 +936,7 @@
       },
       {
         "ticker": "VRSN",
-        "checked_at": "2026-12-04T06:16:53.170266+00:00",
+        "checked_at": "2026-12-04T06:59:54.537321+00:00",
         "events": [],
         "news": [
           {
@@ -973,7 +973,7 @@
       },
       {
         "ticker": "WAT",
-        "checked_at": "2026-12-04T06:16:53.201438+00:00",
+        "checked_at": "2026-12-04T06:59:54.592664+00:00",
         "events": [],
         "news": [
           {
@@ -1999,5 +1999,5 @@
   "in_confirmed": 0,
   "approved_forecasts": 0,
   "source": "Frogbx/sp_500/data/latest.json + data/opportunities.json",
-  "published_at": "2026-12-04T06:17:16.227816+00:00"
+  "published_at": "2026-12-04T07:00:24.194048+00:00"
 }
