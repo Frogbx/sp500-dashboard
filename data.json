@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-12-05T14:40:51.845458+00:00",
+  "created_at": "2026-12-05T18:02:06.562408+00:00",
   "latest_bar": "2026-12-04",
   "fresh_count": 501,
   "reference_count": 503,
@@ -15,7 +15,7 @@
   },
   "europe": {
     "latest_bar": "2026-12-04",
-    "created_at": "2026-12-05T14:41:06.104394+00:00",
+    "created_at": "2026-12-05T18:02:27.710682+00:00",
     "reference_count": 43,
     "fresh_count": 43,
     "degraded": false,
@@ -170,13 +170,19 @@
     "universe": "43-stock pilot BE/NL/FR/DE/IT (not STOXX Europe 600)"
   },
   "catalyst_leads": {
-    "created_at": "2026-12-05T14:40:56.695516+00:00",
+    "created_at": "2026-12-05T18:02:13.494257+00:00",
     "results": [
       {
         "ticker": "ABNB",
-        "checked_at": "2026-12-05T14:40:55.495908+00:00",
+        "checked_at": "2026-12-05T18:02:11.141140+00:00",
         "events": [],
         "news": [
+          {
+            "title": "Does Airbnb (ABNB) Still Look About Right After New Growth Bets?",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/does-airbnb-abnb-still-look-151333413.html",
+            "published": "2026-12-05T15:13:33Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "Airbnb (ABNB) Draws Buffett Spotlight, Is The Upside Already Priced In?",
             "url": "https://finance.yahoo.com/markets/stocks/articles/airbnb-abnb-draws-buffett-spotlight-111857403.html",
@@ -200,18 +206,12 @@
             "url": "https://www.fool.com/coverage/better-buy/2026/12/03/airbnb-vs-coupang-which-stock-is-a-better-buy-for-2027/",
             "published": "2026-12-03T16:20:02Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Warren Buffett's Advice to Airbnb CEO During a 1-Hour Lunch That Turned Into a 4-Hour Lesson: 'It Is the Brand'",
-            "url": "https://finance.yahoo.com/small-business/articles/warren-buffetts-advice-airbnb-ceo-160006852.html",
-            "published": "2026-12-03T16:00:06Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "ACA.PA",
-        "checked_at": "2026-12-05T14:40:55.496950+00:00",
+        "checked_at": "2026-12-05T18:02:11.142140+00:00",
         "events": [],
         "news": [
           {
@@ -248,7 +248,7 @@
       },
       {
         "ticker": "ALLE",
-        "checked_at": "2026-12-05T14:40:55.497262+00:00",
+        "checked_at": "2026-12-05T18:02:11.142494+00:00",
         "events": [],
         "news": [
           {
@@ -285,9 +285,15 @@
       },
       {
         "ticker": "AMT",
-        "checked_at": "2026-12-05T14:40:55.498560+00:00",
+        "checked_at": "2026-12-05T18:02:11.144492+00:00",
         "events": [],
         "news": [
+          {
+            "title": "4 High-Yield Telecom Stocks Retirees Should Buy Next Week, and None Are Yield Traps",
+            "url": "https://247wallst.com/investing/2026/12/05/4-high-yield-telecom-stocks-retirees-should-buy-next-week-and-none-are-yield-traps/",
+            "published": "2026-12-05T15:00:47Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "A $400,000 Portfolio in American Tower, Franklin Templeton and Iron Mountain Pays $15,232 a Year in Dividends. Here’s What Happens if One Cuts",
             "url": "https://www.tikr.com/blog/a-400000-portfolio-in-american-tower-franklin-templeton-and-iron-mountain-pays-15276-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261204-5jh5qmfc",
@@ -311,18 +317,12 @@
             "url": "https://www.tikr.com/blog/a-400000-portfolio-in-simon-property-dominion-and-american-tower-pays-15645-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261203-m6rwv7q9",
             "published": "2026-12-03T19:50:33Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Ken Fisher and 6 Other Big Funds Sold American Tower Last Quarter, While 8 Bought. Who’s Right?",
-            "url": "https://www.tikr.com/blog/ken-fisher-and-6-other-big-funds-sold-american-tower-last-quarter-while-8-bought-whos-right?ref=yahoofinance&tlnk=yf-261201-9736j48f",
-            "published": "2026-12-01T16:03:22Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "BMY",
-        "checked_at": "2026-12-05T14:40:55.659671+00:00",
+        "checked_at": "2026-12-05T18:02:11.882170+00:00",
         "events": [],
         "news": [
           {
@@ -359,7 +359,7 @@
       },
       {
         "ticker": "BNP.PA",
-        "checked_at": "2026-12-05T14:40:55.774540+00:00",
+        "checked_at": "2026-12-05T18:02:11.891594+00:00",
         "events": [],
         "news": [
           {
@@ -396,7 +396,7 @@
       },
       {
         "ticker": "EQIX",
-        "checked_at": "2026-12-05T14:40:55.805716+00:00",
+        "checked_at": "2026-12-05T18:02:11.893247+00:00",
         "events": [],
         "news": [
           {
@@ -433,7 +433,7 @@
       },
       {
         "ticker": "FOX",
-        "checked_at": "2026-12-05T14:40:55.806145+00:00",
+        "checked_at": "2026-12-05T18:02:11.901684+00:00",
         "events": [],
         "news": [
           {
@@ -470,7 +470,7 @@
       },
       {
         "ticker": "FTV",
-        "checked_at": "2026-12-05T14:40:55.856105+00:00",
+        "checked_at": "2026-12-05T18:02:12.078959+00:00",
         "events": [],
         "news": [
           {
@@ -507,7 +507,7 @@
       },
       {
         "ticker": "GLE.PA",
-        "checked_at": "2026-12-05T14:40:55.868708+00:00",
+        "checked_at": "2026-12-05T18:02:12.220485+00:00",
         "events": [],
         "news": [
           {
@@ -544,9 +544,27 @@
       },
       {
         "ticker": "GOOGL",
-        "checked_at": "2026-12-05T14:40:55.894981+00:00",
+        "checked_at": "2026-12-05T18:02:12.222152+00:00",
         "events": [],
         "news": [
+          {
+            "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
+            "url": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
+            "published": "2026-12-05T16:01:02Z",
+            "status": "UNVERIFIED_LEAD"
+          },
+          {
+            "title": "Musk Says Cybercab Could Make “About 10 Times the Profit of the Cybertruck.” Uber and Lyft Are on the Other Side",
+            "url": "https://www.tikr.com/blog/musk-says-cybercab-could-make-about-10-times-the-profit-of-the-cybertruck-uber-and-lyft-are-on-the-other-side?ref=yahoofinance&tlnk=yf-261205-p93297p4",
+            "published": "2026-12-05T15:56:48Z",
+            "status": "UNVERIFIED_LEAD"
+          },
+          {
+            "title": "No Tesla App Store: Musk Says Its Install Base Is “Off by a Few Orders of Magnitude” From iOS",
+            "url": "https://www.tikr.com/blog/no-tesla-app-store-musk-says-its-install-base-is-off-by-a-few-orders-of-magnitude-from-ios?ref=yahoofinance&tlnk=yf-261205-3v8mxmg7",
+            "published": "2026-12-05T14:51:05Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "Tesla’s Robotaxi Is “Coming Next” to Las Vegas, Where Uber Already Runs Driverless Rivals",
             "url": "https://www.tikr.com/blog/teslas-robotaxi-is-coming-next-to-las-vegas-where-uber-already-runs-driverless-rivals?ref=yahoofinance&tlnk=yf-261205-pf259g8q",
@@ -558,30 +576,12 @@
             "url": "https://www.tikr.com/blog/openai-stalled-near-50-billion-anthropics-run-rate-was-81-billion-and-its-stock-fell-anyway?ref=yahoofinance&tlnk=yf-261205-ppv6m24v",
             "published": "2026-12-05T12:38:12Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Waymo Shareholders May Get to Sell at a $140 Billion Valuation. Here’s What That Means for Alphabet",
-            "url": "https://www.tikr.com/blog/waymo-shareholders-may-get-to-sell-at-a-140-billion-valuation-heres-what-that-means-for-alphabet?ref=yahoofinance&tlnk=yf-261205-r3v26mwx",
-            "published": "2026-12-05T11:05:30Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Africa’s richest man pitched a ‘people’s IPO.’ He made $29 billion; debut-day buyers are underwater",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/africa-richest-man-pitched-people-105300950.html",
-            "published": "2026-12-05T10:53:00Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "You Can Use Market Volatility to Save on Taxes. Here’s How.",
-            "url": "https://www.barrons.com/articles/taxes-stock-volatility-market-65abd918?siteid=yhoof2&yptr=yahoo",
-            "published": "2026-12-05T10:00:00Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "INGA.AS",
-        "checked_at": "2026-12-05T14:40:55.964137+00:00",
+        "checked_at": "2026-12-05T18:02:12.311412+00:00",
         "events": [],
         "news": [
           {
@@ -618,7 +618,7 @@
       },
       {
         "ticker": "MET",
-        "checked_at": "2026-12-05T14:40:55.981348+00:00",
+        "checked_at": "2026-12-05T18:02:12.420577+00:00",
         "events": [],
         "news": [
           {
@@ -655,7 +655,7 @@
       },
       {
         "ticker": "MO",
-        "checked_at": "2026-12-05T14:40:56.075259+00:00",
+        "checked_at": "2026-12-05T18:02:12.474999+00:00",
         "events": [],
         "news": [
           {
@@ -692,7 +692,7 @@
       },
       {
         "ticker": "MTD",
-        "checked_at": "2026-12-05T14:40:56.076916+00:00",
+        "checked_at": "2026-12-05T18:02:12.604269+00:00",
         "events": [],
         "news": [
           {
@@ -729,7 +729,7 @@
       },
       {
         "ticker": "NDAQ",
-        "checked_at": "2026-12-05T14:40:56.090067+00:00",
+        "checked_at": "2026-12-05T18:02:12.650084+00:00",
         "events": [],
         "news": [
           {
@@ -766,7 +766,7 @@
       },
       {
         "ticker": "PNW",
-        "checked_at": "2026-12-05T14:40:56.172010+00:00",
+        "checked_at": "2026-12-05T18:02:12.790306+00:00",
         "events": [],
         "news": [
           {
@@ -803,7 +803,7 @@
       },
       {
         "ticker": "RVTY",
-        "checked_at": "2026-12-05T14:40:56.231740+00:00",
+        "checked_at": "2026-12-05T18:02:12.817342+00:00",
         "events": [],
         "news": [
           {
@@ -840,7 +840,7 @@
       },
       {
         "ticker": "TMO",
-        "checked_at": "2026-12-05T14:40:56.285680+00:00",
+        "checked_at": "2026-12-05T18:02:12.932984+00:00",
         "events": [],
         "news": [
           {
@@ -877,7 +877,7 @@
       },
       {
         "ticker": "TTWO",
-        "checked_at": "2026-12-05T14:40:56.336925+00:00",
+        "checked_at": "2026-12-05T18:02:12.963051+00:00",
         "events": [],
         "news": [
           {
@@ -914,7 +914,7 @@
       },
       {
         "ticker": "UCG.MI",
-        "checked_at": "2026-12-05T14:40:56.398487+00:00",
+        "checked_at": "2026-12-05T18:02:13.108962+00:00",
         "events": [],
         "news": [
           {
@@ -951,7 +951,7 @@
       },
       {
         "ticker": "VRSN",
-        "checked_at": "2026-12-05T14:40:56.443684+00:00",
+        "checked_at": "2026-12-05T18:02:13.117727+00:00",
         "events": [],
         "news": [
           {
@@ -2182,5 +2182,5 @@
   "in_confirmed": 0,
   "approved_forecasts": 0,
   "source": "Frogbx/sp_500/data/latest.json + data/opportunities.json",
-  "published_at": "2026-12-05T14:41:21.469580+00:00"
+  "published_at": "2026-12-05T18:02:46.653790+00:00"
 }
