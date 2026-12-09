@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-12-09T07:45:09.573873+00:00",
+  "created_at": "2026-12-09T19:21:34.687156+00:00",
   "latest_bar": "2026-12-08",
   "fresh_count": 503,
   "reference_count": 503,
@@ -11,105 +11,105 @@
     "above_10": 2
   },
   "europe": {
-    "latest_bar": "2026-12-07",
-    "created_at": "2026-12-09T07:45:27.220019+00:00",
+    "latest_bar": "2026-12-08",
+    "created_at": "2026-12-09T19:21:50.194465+00:00",
     "reference_count": 43,
     "fresh_count": 43,
     "degraded": false,
     "candidates": [
       {
-        "ticker": "OR.PA",
-        "company": "L'Oréal",
+        "ticker": "UCB.BR",
+        "company": "UCB",
         "currency": "EUR",
-        "asof": "2026-12-07",
-        "close": 464.5,
-        "score": 79.23,
-        "rs20": 0.0535,
-        "relative_volume": 0.71,
-        "compression": 2.67,
-        "proximity": 0.0056,
-        "recent_max_gain_pct": 1.501,
-        "recent_5d_return_pct": 4.125,
-        "atr14": 7.139,
-        "trigger": 468.034,
-        "stop": 457.325,
-        "target": 485.882,
-        "eligible": true
-      },
-      {
-        "ticker": "HEIA.AS",
-        "company": "Heineken",
-        "currency": "EUR",
-        "asof": "2026-12-07",
-        "close": 88.04,
-        "score": 79.18,
-        "rs20": 0.0698,
+        "asof": "2026-12-08",
+        "close": 309.7,
+        "score": 85.3,
+        "rs20": 0.0732,
         "relative_volume": 1.03,
-        "compression": 1.31,
-        "proximity": 0.0034,
-        "recent_max_gain_pct": 1.954,
-        "recent_5d_return_pct": 3.919,
-        "atr14": 1.319,
-        "trigger": 88.517,
-        "stop": 86.539,
-        "target": 91.813,
-        "eligible": true
-      },
-      {
-        "ticker": "AI.PA",
-        "company": "Air Liquide",
-        "currency": "EUR",
-        "asof": "2026-12-07",
-        "close": 195.0,
-        "score": 76.8,
-        "rs20": 0.0431,
-        "relative_volume": 0.85,
-        "compression": 2.49,
-        "proximity": 0.0062,
-        "recent_max_gain_pct": 0.693,
-        "recent_5d_return_pct": 1.415,
-        "atr14": 2.468,
-        "trigger": 196.592,
-        "stop": 192.891,
-        "target": 202.762,
+        "compression": 3.52,
+        "proximity": 0.0107,
+        "recent_max_gain_pct": 2.442,
+        "recent_5d_return_pct": 3.787,
+        "atr14": 7.75,
+        "trigger": 313.626,
+        "stop": 302.001,
+        "target": 333.001,
         "eligible": true
       },
       {
         "ticker": "WKL.AS",
         "company": "Wolters Kluwer",
         "currency": "EUR",
-        "asof": "2026-12-07",
-        "close": 92.5,
-        "score": 76.22,
-        "rs20": 0.0553,
-        "relative_volume": 1.28,
-        "compression": 1.24,
+        "asof": "2026-12-08",
+        "close": 93.3,
+        "score": 83.36,
+        "rs20": 0.0889,
+        "relative_volume": 0.95,
+        "compression": 1.39,
         "proximity": -0.0024,
         "recent_max_gain_pct": 4.122,
-        "recent_5d_return_pct": 5.185,
-        "atr14": 2.245,
-        "trigger": 92.465,
-        "stop": 89.097,
-        "target": 98.077,
+        "recent_5d_return_pct": 6.168,
+        "atr14": 2.101,
+        "trigger": 93.266,
+        "stop": 90.115,
+        "target": 98.518,
         "eligible": true
       },
       {
-        "ticker": "PHIA.AS",
-        "company": "Philips",
+        "ticker": "OR.PA",
+        "company": "L'Oréal",
         "currency": "EUR",
-        "asof": "2026-12-07",
-        "close": 27.9,
-        "score": 73.65,
-        "rs20": 0.0358,
+        "asof": "2026-12-08",
+        "close": 464.85,
+        "score": 83.26,
+        "rs20": 0.0689,
         "relative_volume": 0.9,
-        "compression": 1.69,
-        "proximity": 0.0007,
-        "recent_max_gain_pct": 1.722,
-        "recent_5d_return_pct": 2.99,
-        "atr14": 0.436,
-        "trigger": 27.976,
-        "stop": 27.321,
-        "target": 29.067,
+        "compression": 2.54,
+        "proximity": 0.0101,
+        "recent_max_gain_pct": 1.501,
+        "recent_5d_return_pct": 3.38,
+        "atr14": 6.525,
+        "trigger": 470.489,
+        "stop": 460.702,
+        "target": 486.802,
+        "eligible": true
+      },
+      {
+        "ticker": "CAP.PA",
+        "company": "Capgemini",
+        "currency": "EUR",
+        "asof": "2026-12-08",
+        "close": 129.35,
+        "score": 78.52,
+        "rs20": 0.0715,
+        "relative_volume": 1.55,
+        "compression": 1.26,
+        "proximity": 0.0124,
+        "recent_max_gain_pct": 4.282,
+        "recent_5d_return_pct": 8.062,
+        "atr14": 3.527,
+        "trigger": 131.212,
+        "stop": 125.922,
+        "target": 140.029,
+        "eligible": true
+      },
+      {
+        "ticker": "CS.PA",
+        "company": "AXA",
+        "currency": "EUR",
+        "asof": "2026-12-08",
+        "close": 47.57,
+        "score": 73.55,
+        "rs20": 0.054,
+        "relative_volume": 1.22,
+        "compression": 1.06,
+        "proximity": -0.0015,
+        "recent_max_gain_pct": 2.041,
+        "recent_5d_return_pct": 3.278,
+        "atr14": 0.708,
+        "trigger": 47.595,
+        "stop": 46.533,
+        "target": 49.365,
         "eligible": true
       }
     ],
@@ -117,13 +117,31 @@
     "universe": "43-stock pilot BE/NL/FR/DE/IT (not STOXX Europe 600)"
   },
   "catalyst_leads": {
-    "created_at": "2026-12-09T07:45:15.239628+00:00",
+    "created_at": "2026-12-09T19:21:39.903565+00:00",
     "results": [
       {
         "ticker": "ABBV",
-        "checked_at": "2026-12-09T07:45:13.101363+00:00",
+        "checked_at": "2026-12-09T19:21:38.120337+00:00",
         "events": [],
         "news": [
+          {
+            "title": "Medincell SA (MDCLF) (Q2 2027) Earnings Call Highlights: Royalties Surge 68% as WELTRUZA Launch ...",
+            "url": "https://finance.yahoo.com/healthcare/articles/medincell-sa-mdclf-q2-2027-182020436.html",
+            "published": "2026-12-09T18:20:20Z",
+            "status": "UNVERIFIED_LEAD"
+          },
+          {
+            "title": "4 “Sleep-Well-at-Night” Healthcare Dividend Stocks for Worry-Free Income",
+            "url": "https://247wallst.com/investing/2026/12/09/4-sleep-well-at-night-healthcare-dividend-stocks-for-worry-free-income/",
+            "published": "2026-12-09T15:51:55Z",
+            "status": "UNVERIFIED_LEAD"
+          },
+          {
+            "title": "ABBV vs. JNJ: Which Drugmaker Has the Edge Heading Into 2027?",
+            "url": "https://finance.yahoo.com/healthcare/articles/abbv-vs-jnj-drugmaker-edge-142400678.html",
+            "published": "2026-12-09T14:24:00Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "AbbVie (ABBV) Says AQUIPTA Cut Menstrual Migraine Days In Phase 3 Trial",
             "url": "https://finance.yahoo.com/healthcare/articles/abbvie-abbv-says-aquipta-cut-191239868.html",
@@ -135,30 +153,12 @@
             "url": "https://www.trefis.com/stock/abbv/articles/632194/how-has-abbvie-stock-s-story-changed/2026-12-08",
             "published": "2026-12-08T15:57:10Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "AbbVie delivers promising news for millions of migraine sufferers",
-            "url": "https://finance.yahoo.com/healthcare/articles/abbvie-delivers-promising-news-millions-150411914.html",
-            "published": "2026-12-08T15:04:11Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "HALO Inks ENHANZE Licensing Deal With ABBV for Immunology Targets",
-            "url": "https://finance.yahoo.com/healthcare/articles/halo-inks-enhanze-licensing-deal-145500765.html",
-            "published": "2026-12-08T14:55:00Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Want Income for Life? These 3 Healthcare Stocks Have Raised Their Payouts Through Every Kind of Market",
-            "url": "https://www.fool.com/investing/2026/12/08/want-income-for-life-these-3-healthcare-stocks-have-raised-their-payouts-through-every-kind-of-market/",
-            "published": "2026-12-08T13:55:02Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "ACA.PA",
-        "checked_at": "2026-12-09T07:45:13.101630+00:00",
+        "checked_at": "2026-12-09T19:21:38.120688+00:00",
         "events": [],
         "news": [
           {
@@ -195,7 +195,7 @@
       },
       {
         "ticker": "AVY",
-        "checked_at": "2026-12-09T07:45:13.102156+00:00",
+        "checked_at": "2026-12-09T19:21:38.121780+00:00",
         "events": [],
         "news": [
           {
@@ -232,46 +232,64 @@
       },
       {
         "ticker": "BNP.PA",
-        "checked_at": "2026-12-09T07:45:13.102548+00:00",
+        "checked_at": "2026-12-09T19:21:38.122190+00:00",
         "events": [],
         "news": [
           {
-            "title": "BNP Paribas Sends Brutal Warning on Tesla Stock",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/bnp-paribas-sends-brutal-warning-184039354.html",
-            "published": "2026-12-08T18:40:39Z",
+            "title": "SpaceX Stocks Move Lower 0.24% After BNP Paribas Starts Coverage at Underperform With $100 Target",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-stocks-move-lower-0-190039497.html",
+            "published": "2026-12-09T19:00:39Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Tesla Falls 3% as BNP Paribas Downgrades on SpaceX Merger Collapse: Analyst Sees “Immense Pressure”",
-            "url": "https://www.tikr.com/blog/tesla-falls-3-as-bnp-paribas-downgrades-on-spacex-merger-collapse-analyst-sees-immense-pressure?ref=yahoofinance&tlnk=yf-261208-mqg93mhv",
-            "published": "2026-12-08T18:06:04Z",
+            "title": "Sell SpaceX Stock, Says Analyst, as Shares Are Headed to $100",
+            "url": "https://www.barrons.com/articles/spacex-stock-sell-42e08453?siteid=yhoof2&yptr=yahoo",
+            "published": "2026-12-09T17:40:00Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "BNP Paribas cuts Tesla to Underperform after SpaceX merger talks end",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/bnp-paribas-cuts-tesla-underperform-145132198.html",
-            "published": "2026-12-08T14:51:32Z",
+            "title": "BNP Paribas Initiates SpaceX Coverage With Underperform Rating and $100 Price Target",
+            "url": "https://investorshub.advfn.com/market-news/article/41570/bnp-paribas-initiates-spacex-coverage-with-underperform-rating-and-100-price-target",
+            "published": "2026-12-09T14:39:48Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Tesla Shares Fall 1.48% as BNP Paribas Downgrades Stock Following End of SpaceX Merger Talks",
-            "url": "https://investorshub.advfn.com/market-news/article/41419/tesla-shares-fall-1-48-as-bnp-paribas-downgrades-stock-following-end-of-spacex-merger-talks",
-            "published": "2026-12-08T14:18:03Z",
+            "title": "Elon Musk Must Wait Until June to Sell SpaceX Shares, but Tesla’s $2.9 Billion Stake Unlocks This Month. SpaceX Is Down 2% as BNP Paribas Exane Sees 25% Downside",
+            "url": "https://247wallst.com/investing/2026/12/09/elon-musk-must-wait-until-june-to-sell-spacex-shares-but-teslas-2-9-billion-stake-unlocks-this-month-spacex-is-down-2-as-bnp-paribas-exane-sees-25-downside/",
+            "published": "2026-12-09T14:06:55Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "JPMorgan is Falling Behind on Tokenization, Despite $7 Billion in Volume",
-            "url": "https://beincrypto.com/jpmorgan-ranks-last-tokenization-index/",
-            "published": "2026-12-07T23:40:49Z",
+            "title": "BNP Paribas starts SpaceX at Underperform, sees 22% downside",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/bnp-paribas-starts-spacex-underperform-125556338.html",
+            "published": "2026-12-09T12:55:56Z",
             "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "CB",
-        "checked_at": "2026-12-09T07:45:13.588613+00:00",
+        "checked_at": "2026-12-09T19:21:38.421138+00:00",
         "events": [],
         "news": [
+          {
+            "title": "Can Commercial Insurance Growth Offset TRV's Personal Lines Weakness?",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/commercial-insurance-growth-offset-trvs-144400992.html",
+            "published": "2026-12-09T14:44:00Z",
+            "status": "UNVERIFIED_LEAD"
+          },
+          {
+            "title": "Chubb Limited (CB) is Attracting Investor Attention: Here is What You Should Know",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/chubb-limited-cb-attracting-investor-130005052.html",
+            "published": "2026-12-09T13:00:05Z",
+            "status": "UNVERIFIED_LEAD"
+          },
+          {
+            "title": "Soaring Home and Auto Insurance Bills Are Fueling Chubb’s Quiet Run",
+            "url": "https://finance.yahoo.com/real-estate/articles/soaring-home-auto-insurance-bills-085211657.html",
+            "published": "2026-12-09T08:52:11Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "Your Car, Your Roof and Your Business Policy: $90,000 Across These 3 Property and Casualty Insurers Pays More Than $1,100 a Year",
             "url": "https://247wallst.com/investing/2026/12/08/your-car-your-roof-and-your-business-policy-90000-across-these-3-property-and-casualty-insurers-pays-more-than-1100-a-year/",
@@ -283,67 +301,18 @@
             "url": "https://finance.yahoo.com/markets/stocks/articles/brk-bs-equity-portfolio-deliver-152100653.html",
             "published": "2026-12-08T15:21:00Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Warren Buffett Is Gone, Yet Berkshire Keeps Holding These 4 Unstoppable Dividend Stocks",
-            "url": "https://247wallst.com/investing/2026/12/04/warren-buffett-is-gone-yet-berkshire-keeps-holding-these-4-unstoppable-dividend-stocks/",
-            "published": "2026-12-04T15:02:03Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Can AI Improve Selective Insurance's Claims Management Efficiency?",
-            "url": "https://finance.yahoo.com/technology/ai/articles/ai-improve-selective-insurances-claims-160900882.html",
-            "published": "2026-12-03T16:09:00Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Why Is American Financial (AFG) Up 1.9% Since Last Earnings Report?",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/why-american-financial-afg-1-153005406.html",
-            "published": "2026-12-03T15:30:05Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "CBRE",
-        "checked_at": "2026-12-09T07:45:13.597290+00:00",
+        "checked_at": "2026-12-09T19:21:38.438012+00:00",
         "events": [],
-        "news": [
-          {
-            "title": "Another data center is coming to Georgia. How many are in the state?",
-            "url": "https://www.usatoday.com/story/news/state/georgia/2026/12/07/another-google-data-center-could-come-to-georgia-what-to-know/93131238007/",
-            "published": "2026-12-07T20:57:41Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "‘Alone, together’: The world’s largest architecture firm on why AI is making offices more valuable, not less",
-            "url": "https://finance.yahoo.com/real-estate/articles/alone-together-world-largest-architecture-164118763.html",
-            "published": "2026-12-03T16:41:18Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "CBRE Group (CBRE) Could Be 21% Undervalued Following Leadership Change",
-            "url": "https://finance.yahoo.com/real-estate/articles/cbre-group-cbre-could-21-092330526.html",
-            "published": "2026-12-03T09:23:30Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "CBRE Group (CBRE) Chief Legal And Administrative Officer Resigns In Leadership Shift",
-            "url": "https://finance.yahoo.com/real-estate/articles/cbre-group-cbre-chief-legal-061646015.html",
-            "published": "2026-12-03T06:16:46Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Is CBRE Group (CBRE) Undervalued After Trophy Office Strength?",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/cbre-group-cbre-undervalued-trophy-051901157.html",
-            "published": "2026-12-03T05:19:01Z",
-            "status": "UNVERIFIED_LEAD"
-          }
-        ]
+        "news": []
       },
       {
         "ticker": "CVNA",
-        "checked_at": "2026-12-09T07:45:13.733341+00:00",
+        "checked_at": "2026-12-09T19:21:38.483654+00:00",
         "events": [],
         "news": [
           {
@@ -380,44 +349,44 @@
       },
       {
         "ticker": "DIS",
-        "checked_at": "2026-12-09T07:45:13.768963+00:00",
+        "checked_at": "2026-12-09T19:21:38.507452+00:00",
         "events": [],
         "news": [
           {
-            "title": "Analyst Upgrades Might Change The Case For Investing In Disney (DIS)",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/analyst-upgrades-might-change-case-020700634.html",
-            "published": "2026-12-09T02:07:00Z",
+            "title": "Netflix Stock Has a New Growth Opportunity. Could Shares Reach $100?",
+            "url": "https://247wallst.com/investing/2026/12/09/netflix-stock-has-a-new-growth-opportunity-could-shares-reach-100/",
+            "published": "2026-12-09T18:03:49Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Your TV Remote Wants a Promotion to Shopping Cart : Disney’s Lauren Boros",
-            "url": "https://www.beet.tv/2026/12/your-tv-remote-wants-a-promotion-to-shopping-cart-disneys-lauren-boros.html",
-            "published": "2026-12-08T22:52:06Z",
+            "title": "Netflix’s 37% 2026 Downturn Creates an Opportunity for 70% Returns Predicts One Wall Street Pro",
+            "url": "https://247wallst.com/investing/2026/12/09/netflixs-37-2026-downturn-creates-an-opportunity-for-70-returns-predicts-one-wall-street-pro/",
+            "published": "2026-12-09T15:45:26Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Your TV Remote Wants a Promotion to Shopping Cart : Disney’s Lauren Boros",
-            "url": "https://www.beet.tv/2026/12/your-tv-remote-wants-a-promotion-to-shopping-cart-disneys-lauren-boros.html",
-            "published": "2026-12-08T22:52:06Z",
+            "title": "67% Upside for Netflix? UBS Thinks So, and Here’s How",
+            "url": "https://www.tikr.com/blog/67-upside-for-netflix-ubs-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261209-hfrwj7h9",
+            "published": "2026-12-09T15:44:14Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Walt Disney (DIS) Outpaces Stock Market Gains: What You Should Know",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-dis-outpaces-stock-214502338.html",
-            "published": "2026-12-08T21:45:02Z",
+            "title": "Spotify Stock Needs More Than Just Layoffs to Keep Its Good Run Going",
+            "url": "https://www.barrons.com/articles/spotify-stock-job-cuts-177cab2d?siteid=yhoof2&yptr=yahoo",
+            "published": "2026-12-09T14:51:00Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "You Might Not Get Rich Buying Disney Stock Here, But It’s Still a Good Long-Term Buy",
-            "url": "https://www.barchart.com/story/news/9193062/you-might-not-get-rich-buying-disney-stock-here-but-its-still-a-good-long-term-buy",
-            "published": "2026-12-08T19:20:03Z",
+            "title": "6 Dow Giants Quietly Turn October Breakouts Into Solid Gains",
+            "url": "https://www.investors.com/news/dow-jones-stocks-turn-breakouts-into-stellar-gains/?src=A00220&yptr=yahoo",
+            "published": "2026-12-09T13:04:58Z",
             "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "FAST",
-        "checked_at": "2026-12-09T07:45:13.871586+00:00",
+        "checked_at": "2026-12-09T19:21:38.561490+00:00",
         "events": [
           {
             "date": "2027-01-19",
@@ -461,7 +430,7 @@
       },
       {
         "ticker": "GLE.PA",
-        "checked_at": "2026-12-09T07:45:13.878303+00:00",
+        "checked_at": "2026-12-09T19:21:38.761213+00:00",
         "events": [],
         "news": [
           {
@@ -498,46 +467,58 @@
       },
       {
         "ticker": "GOOGL",
-        "checked_at": "2026-12-09T07:45:14.047290+00:00",
+        "checked_at": "2026-12-09T19:21:38.763476+00:00",
         "events": [],
         "news": [
           {
-            "title": "Greg Abel Is Holding On to Warren Buffett's Coca-Cola Stake. New Investors Should Be Patient.",
-            "url": "https://www.fool.com/investing/2026/12/09/greg-abel-is-holding-on-to-warren-buffett-s-coca-cola-stake-new-investors-should-be-patient/",
-            "published": "2026-12-09T07:25:02Z",
+            "title": "Bitcoin developers unveil 'Plan B' amid AI, Quantum fears",
+            "url": "https://www.thestreet.com/crypto/markets/bitcoin-developers-unveil-plan-b-amid-ai-quantum-fears",
+            "published": "2026-12-09T19:00:00Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "What Is DoorDash (DASH) Planning With Drone Delivery In 50 U.S. Communities?",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/doordash-dash-planning-drone-delivery-054217116.html",
-            "published": "2026-12-09T05:42:17Z",
+            "title": "G Squared’s Victoria Greene Says Broadcom Needs ‘a Beat and a Raise and a Solid Raise’ Ahead of Earnings. Here’s What It Means for a 65-Year-Old With $200,000 in Broadcom",
+            "url": "https://247wallst.com/investing/2026/12/09/g-squareds-victoria-greene-says-broadcom-needs-a-beat-and-a-raise-and-a-solid-raise-ahead-of-earnings-heres-what-it-means-for-a-65-year-old-with-200000-in-broadcom/",
+            "published": "2026-12-09T18:52:22Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "President Trump's stocks are up in 2026, but crypto and Truth Social cost him $3 billion",
-            "url": "https://finance.yahoo.com/markets/article/president-trumps-stocks-are-up-in-2026-but-crypto-and-truth-social-cost-him-3-billion-200051457.html",
-            "published": "2026-12-08T20:00:51Z",
+            "title": "What investors are looking for from Broadcom's earnings today",
+            "url": "https://finance.yahoo.com/markets/article/what-investors-are-looking-for-from-broadcoms-earnings-today-183459049.html",
+            "published": "2026-12-09T18:34:59Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Prediction: 2 Stocks That Will Be Worth More Than Apple by the End of 2027",
-            "url": "https://www.fool.com/investing/2026/12/08/prediction-2-stocks-that-will-be-worth-more-than-apple-by-the-end-of-2027/",
-            "published": "2026-12-09T03:41:02Z",
+            "title": "AVGO Stock Faces High Earnings Bar, Says Market Strategist Seeking Clarity On Google, Nvidia Impact",
+            "url": "https://stocktwits.com/news-articles/markets/equity/avgo-stock-faces-high-earnings-bar-says-market-strategist-seeking-clarity-on-google-nvidia-impact/cN5k5RcR9D2",
+            "published": "2026-12-09T18:33:32Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "5 Most Popular Robotics and Automation Stocks Among Hedge Funds Heading into 2027",
-            "url": "https://finance.yahoo.com/technology/ai/articles/5-most-popular-robotics-automation-002213988.html",
-            "published": "2026-12-09T00:22:13Z",
+            "title": "Prediction: This Will Be Alphabet's Stock Price at the End of 2027",
+            "url": "https://www.fool.com/investing/2026/12/09/prediction-this-will-be-alphabets-stock-price-at-the-end-of-2027/",
+            "published": "2026-12-09T18:25:01Z",
             "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "HST",
-        "checked_at": "2026-12-09T07:45:14.070566+00:00",
+        "checked_at": "2026-12-09T19:21:38.778158+00:00",
         "events": [],
         "news": [
+          {
+            "title": "DLR Expands Rhine-Ruhr Presence With Data Center Campus Acquisition",
+            "url": "https://finance.yahoo.com/technology/articles/dlr-expands-rhine-ruhr-presence-143900426.html",
+            "published": "2026-12-09T14:39:00Z",
+            "status": "UNVERIFIED_LEAD"
+          },
+          {
+            "title": "MAA Raises Quarterly Dividend, Reinforces Shareholder Returns",
+            "url": "https://finance.yahoo.com/real-estate/articles/maa-raises-quarterly-dividend-reinforces-115400715.html",
+            "published": "2026-12-09T11:54:00Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "SL Green & Mori Acquire 350 Madison Avenue for Office Tower Project",
             "url": "https://finance.yahoo.com/real-estate/articles/sl-green-mori-acquire-350-170400108.html",
@@ -555,26 +536,26 @@
             "url": "https://247wallst.com/investing/2026/12/06/3-high-yield-dividend-stocks-that-turn-cereal-casinos-and-luxury-hotels-into-passive-income/",
             "published": "2026-12-06T17:17:58Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Host Hotels (HST) Up 4.2% Since Last Earnings Report: Can It Continue?",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/host-hotels-hst-4-2-153021882.html",
-            "published": "2026-12-04T15:30:21Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Zacks.com featured highlights include Parker-Hannifin, TE Connectivity, Arista, Host Hotels and United Rentals",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-parker-131500554.html",
-            "published": "2026-12-03T13:15:00Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "HWM",
-        "checked_at": "2026-12-09T07:45:14.125356+00:00",
+        "checked_at": "2026-12-09T19:21:38.855911+00:00",
         "events": [],
         "news": [
+          {
+            "title": "Strength in Defense & Propulsion Drives GE: Can the Momentum Sustain?",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/strength-defense-propulsion-drives-ge-132200265.html",
+            "published": "2026-12-09T13:22:00Z",
+            "status": "UNVERIFIED_LEAD"
+          },
+          {
+            "title": "Howmet Rises 19.5% in Past Year: Right Time to Buy the Stock?",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/howmet-rises-19-5-past-125300198.html",
+            "published": "2026-12-09T12:53:00Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "5 Best Aerospace Stocks to Buy for 2027",
             "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-aerospace-stocks-buy-181601072.html",
@@ -592,63 +573,57 @@
             "url": "https://finance.yahoo.com/markets/stocks/articles/howmet-aerospace-hwm-stock-looks-002001187.html",
             "published": "2026-12-04T00:20:01Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "GE Vernova Rises 4% as CEO Lifts Q4 Orders Outlook, Sees $250 Billion Backlog in 2027",
-            "url": "https://www.tikr.com/blog/ge-vernova-rises-4-as-ceo-lifts-q4-orders-outlook-sees-250-billion-backlog-in-2027?ref=yahoofinance&tlnk=yf-261203-j5ccjj88",
-            "published": "2026-12-03T18:25:43Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "What Is Howmet Aerospace Stock's True Hidden Price?",
-            "url": "https://www.trefis.com/stock/hwm/articles/631045/what-is-howmet-aerospace-stocks-true-hidden-price/2026-12-03",
-            "published": "2026-12-03T12:55:23Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "ICE",
-        "checked_at": "2026-12-09T07:45:14.172120+00:00",
+        "checked_at": "2026-12-09T19:21:38.857656+00:00",
         "events": [],
         "news": [
           {
-            "title": "NYSE owner wants a dollar that works when banks don't",
-            "url": "https://www.thestreet.com/crypto/markets/nyse-owner-wants-a-dollar-that-works-when-banks-dont",
-            "published": "2026-12-08T20:00:00Z",
+            "title": "Polymarket's $1B Fundraise Stalls as Kalshi Pulls Away in Prediction Market Race",
+            "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64006786/polymarket-fundraising-stalls-kalshi-competition?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
+            "published": "2026-12-09T18:04:43Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Intercontinental Exchange To Accept USDC Stablecoin As Collateral",
-            "url": "https://www.cryptoprowl.com/releases/intercontinental-exchange-to-accept-usdc-stablecoin-as-collateral-8282",
-            "published": "2026-12-08T15:12:00Z",
+            "title": "Polymarket's $1B Fundraise Stalls as Kalshi Pulls Away in Prediction Market Race",
+            "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64006786/polymarket-fundraising-stalls-kalshi-competition?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
+            "published": "2026-12-09T18:04:43Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Intercontinental Exchange (ICE) To Accept USDC For Crypto Futures Margin",
-            "url": "https://finance.yahoo.com/markets/crypto/articles/intercontinental-exchange-ice-accept-usdc-032246322.html",
-            "published": "2026-12-08T03:22:46Z",
+            "title": "Can CME Capitalize on Rising Demand for Derivatives & Risk Management?",
+            "url": "https://finance.yahoo.com/markets/options/articles/cme-capitalize-rising-demand-derivatives-171800905.html",
+            "published": "2026-12-09T17:18:00Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "What the New Shift to 23/5 Trading Means for You and Your Portfolio",
-            "url": "https://www.kiplinger.com/investing/23-5-trading-what-to-know",
-            "published": "2026-12-07T12:56:14Z",
+            "title": "Can NDAQ's Market Technology & Data Businesses Drive Long-Term Growth?",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/ndaqs-market-technology-data-businesses-171600610.html",
+            "published": "2026-12-09T17:16:00Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "5 Financial Stocks to Watch as CFTC Finalizes Prediction Market Rules",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/5-financial-stocks-watch-cftc-114800686.html",
-            "published": "2026-12-07T11:48:00Z",
+            "title": "Intercontinental Exchange (ICE) Positioned to Benefit from Increased Market Volatility",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/intercontinental-exchange-ice-positioned-benefit-162227675.html",
+            "published": "2026-12-09T16:22:27Z",
             "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "INGA.AS",
-        "checked_at": "2026-12-09T07:45:14.193381+00:00",
+        "checked_at": "2026-12-09T19:21:38.924018+00:00",
         "events": [],
         "news": [
+          {
+            "title": "Moscow greenlights local firm’s takeover of ING Russian unit",
+            "url": "https://www.retailbankerinternational.com/news/moscow-greenlights-ing-russian-unit/",
+            "published": "2026-12-09T08:54:24Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "Putin clears sale of ING’s Russian bank eight months after Dutch lender walked away",
             "url": "https://www.intellinews.com/putin-clears-sale-of-ings-russian-bank-eight-months-after-dutch-lender-walked-away/",
@@ -672,18 +647,12 @@
             "url": "https://finance.yahoo.com/markets/currencies/articles/sterling-today-pound-edges-dollar-110001912.html",
             "published": "2026-12-07T11:00:01Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Why Is ING Groep (ENXTAM:INGA) Exiting A Nearly Two Decade Thailand Investment?",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/why-ing-groep-enxtam-inga-021559052.html",
-            "published": "2026-12-05T02:15:59Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "ITW",
-        "checked_at": "2026-12-09T07:45:14.332942+00:00",
+        "checked_at": "2026-12-09T19:21:39.079303+00:00",
         "events": [],
         "news": [
           {
@@ -720,7 +689,7 @@
       },
       {
         "ticker": "MET",
-        "checked_at": "2026-12-09T07:45:14.390972+00:00",
+        "checked_at": "2026-12-09T19:21:39.094636+00:00",
         "events": [],
         "news": [
           {
@@ -757,7 +726,7 @@
       },
       {
         "ticker": "PGR",
-        "checked_at": "2026-12-09T07:45:14.422464+00:00",
+        "checked_at": "2026-12-09T19:21:39.125257+00:00",
         "events": [],
         "news": [
           {
@@ -794,7 +763,7 @@
       },
       {
         "ticker": "PKG",
-        "checked_at": "2026-12-09T07:45:14.567258+00:00",
+        "checked_at": "2026-12-09T19:21:39.169913+00:00",
         "events": [],
         "news": [
           {
@@ -831,7 +800,7 @@
       },
       {
         "ticker": "TRGP",
-        "checked_at": "2026-12-09T07:45:14.649480+00:00",
+        "checked_at": "2026-12-09T19:21:39.351226+00:00",
         "events": [],
         "news": [
           {
@@ -862,44 +831,44 @@
       },
       {
         "ticker": "TTWO",
-        "checked_at": "2026-12-09T07:45:14.654815+00:00",
+        "checked_at": "2026-12-09T19:21:39.371270+00:00",
         "events": [],
         "news": [
           {
-            "title": "Is Bernstein Wrong to Give Up on Roblox? Bank of America Just Set an $80 Target",
-            "url": "https://www.tikr.com/blog/is-bernstein-wrong-to-give-up-on-roblox-bank-of-america-just-set-an-80-target?ref=yahoofinance&tlnk=yf-261208-756wxx44",
-            "published": "2026-12-08T23:53:53Z",
+            "title": "What Makes Take-Two (TTWO) a New Strong Buy Stock",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/makes-two-ttwo-strong-buy-160005526.html",
+            "published": "2026-12-09T16:00:05Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Credit Upgrade Might Change The Case For Investing In Take Two (TTWO)",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/credit-upgrade-might-change-case-191402346.html",
-            "published": "2026-12-08T19:14:02Z",
+            "title": "Take-Two (TTWO) Up 5.6% Since Last Earnings Report: Can It Continue?",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/two-ttwo-5-6-since-153014659.html",
+            "published": "2026-12-09T15:30:14Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "The smartphone and PC market will continue to collapse in 2027",
-            "url": "https://finance.yahoo.com/technology/article/the-smartphone-and-pc-market-will-continue-to-collapse-in-2027-181346779.html",
-            "published": "2026-12-08T18:13:46Z",
+            "title": "Best Momentum Stocks to Buy for December 9th",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/best-momentum-stocks-buy-december-140000494.html",
+            "published": "2026-12-09T14:00:00Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Roblox Is Up 14% in a Week as the Nasdaq Fell. Is BofA’s “Supply-Side Boom” Really That Good?",
-            "url": "https://www.tikr.com/blog/roblox-is-up-14-in-a-week-as-the-nasdaq-fell-is-bofas-supply-side-boom-really-that-good?ref=yahoofinance&tlnk=yf-261208-44f5qq3g",
-            "published": "2026-12-08T10:30:11Z",
+            "title": "If You Invested $1000 in Take-Two Interactive 10 Years Ago, This Is How Much You'd Have Now",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/invested-1000-two-interactive-10-123002179.html",
+            "published": "2026-12-09T12:30:02Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Roblox stock gains as BofA sees 'TikTok moment' coming with AI speeding up game development",
-            "url": "https://finance.yahoo.com/markets/stocks/article/roblox-stock-gains-as-bofa-sees-tiktok-moment-coming-with-ai-speeding-up-game-development-194829094.html",
-            "published": "2026-12-07T19:14:47Z",
+            "title": "GTA VI’s Economics “Dwarf the Biggest Franchises That Hollywood Could Ever Produce.” So Where Does That Leave Disney?",
+            "url": "https://www.tikr.com/blog/gta-vis-economics-dwarf-the-biggest-franchises-that-hollywood-could-ever-produce-so-where-does-that-leave-disney?ref=yahoofinance&tlnk=yf-261209-g2c9r8pm",
+            "published": "2026-12-09T12:23:29Z",
             "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "UCG.MI",
-        "checked_at": "2026-12-09T07:45:14.684794+00:00",
+        "checked_at": "2026-12-09T19:21:39.447505+00:00",
         "events": [],
         "news": [
           {
@@ -936,44 +905,44 @@
       },
       {
         "ticker": "V",
-        "checked_at": "2026-12-09T07:45:14.707378+00:00",
+        "checked_at": "2026-12-09T19:21:39.468617+00:00",
         "events": [],
         "news": [
+          {
+            "title": "Visa (V) Stock Looks Near Fair Value Today",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/visa-v-stock-looks-near-171128552.html",
+            "published": "2026-12-09T17:11:28Z",
+            "status": "UNVERIFIED_LEAD"
+          },
+          {
+            "title": "Visa (V) Powers New AI Agent Payments Layer",
+            "url": "https://finance.yahoo.com/technology/ai/articles/visa-v-powers-ai-agent-161007466.html",
+            "published": "2026-12-09T16:10:07Z",
+            "status": "UNVERIFIED_LEAD"
+          },
+          {
+            "title": "Visa CEO rips card rate cap idea",
+            "url": "https://www.paymentsdive.com/news/visa-ceo-rips-card-rate-cap-idea/876814/",
+            "published": "2026-12-09T14:36:00Z",
+            "status": "UNVERIFIED_LEAD"
+          },
+          {
+            "title": "6 Dow Giants Quietly Turn October Breakouts Into Solid Gains",
+            "url": "https://www.investors.com/news/dow-jones-stocks-turn-breakouts-into-stellar-gains/?src=A00220&yptr=yahoo",
+            "published": "2026-12-09T13:04:58Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "Visa CEO: U.S. Payment Volume Up 10% as Consumer Spending Holds Firm",
             "url": "https://www.marketbeat.com/instant-alerts/event-visa-ceo-us-payment-volume-up-10-as-consumer-spending-holds-firm-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance",
             "published": "2026-12-08T23:12:10Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Fintech stock picks: Intuit, Visa and Mastercard compared on fundamentals",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/fintech-stock-picks-intuit-visa-201109346.html",
-            "published": "2026-12-08T20:11:09Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Visa vs. Mastercard pairs trade spread: valuation, quality, and momentum compared",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/visa-vs-mastercard-pairs-trade-201027409.html",
-            "published": "2026-12-08T20:10:27Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "This ETF Keeps About 100 of the S&P 500’s Highest-Quality Companies. Mastercard and Visa, Not Nvidia, Are Its Biggest Holdings",
-            "url": "https://247wallst.com/investing/etf/2026/12/08/this-etf-keeps-about-100-of-the-sp-500s-highest-quality-companies-mastercard-and-visa-not-nvidia-are-its-biggest-holdings/",
-            "published": "2026-12-08T15:33:08Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Mastercard Stock Just Hit a Record While the Market Fell. Time to Take Profits?",
-            "url": "https://247wallst.com/investing/2026/12/08/mastercard-stock-just-hit-a-record-while-the-market-fell-time-to-take-profits/",
-            "published": "2026-12-08T15:08:15Z",
             "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "VRSN",
-        "checked_at": "2026-12-09T07:45:14.924961+00:00",
+        "checked_at": "2026-12-09T19:21:39.494335+00:00",
         "events": [],
         "news": [
           {
@@ -1010,7 +979,7 @@
       },
       {
         "ticker": "WMT",
-        "checked_at": "2026-12-09T07:45:14.950267+00:00",
+        "checked_at": "2026-12-09T19:21:39.523975+00:00",
         "events": [],
         "news": [
           {
@@ -1020,27 +989,27 @@
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Is Fiserv (FISV) A Bargain On Walmart Pay By Bank Launch?",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/fiserv-fisv-bargain-walmart-pay-031301464.html",
-            "published": "2026-12-09T03:13:01Z",
+            "title": "25% Upside for Amazon? Stifel Thinks So, and Here’s How",
+            "url": "https://www.tikr.com/blog/25-upside-for-amazon-stifel-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261209-6ch2vfrx",
+            "published": "2026-12-09T16:50:42Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Analyst Upgrades Might Change The Case For Investing In Disney (DIS)",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/analyst-upgrades-might-change-case-020700634.html",
-            "published": "2026-12-09T02:07:00Z",
+            "title": "JSAIY or WMT: Which Is the Better Value Stock Right Now?",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/jsaiy-wmt-better-value-stock-154004346.html",
+            "published": "2026-12-09T15:40:04Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Home Depot vs. Walmart: Which Stock Is a Better Buy for 2027?",
-            "url": "https://www.fool.com/coverage/better-buy/2026/12/08/home-depot-vs-walmart-which-stock-is-a-better-buy-for-2027/",
-            "published": "2026-12-08T22:19:44Z",
+            "title": "Colgate-Palmolive vs. Wendy's: Which Stock Comes Out Ahead?",
+            "url": "https://www.fool.com/coverage/better-buy/2026/12/09/colgate-palmolive-vs-wendy-s-which-stock-comes-out-ahead/",
+            "published": "2026-12-09T14:02:23Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Amazon Expands Same-Day Grocery Delivery to More Than 3,000 U.S. Cities",
-            "url": "https://www.wsj.com/business/retail/amazon-expands-same-day-delivery-to-more-than-3-000-u-s-cities-ae54e317?siteid=yhoof2&yptr=yahoo",
-            "published": "2026-12-08T19:27:00Z",
+            "title": "Campbell’s Rallied 23% Into a Quarter Its CEO Warned Would Squeeze Margins",
+            "url": "https://www.tikr.com/blog/campbells-stock-earnings-preview-margin-squeeze?ref=yahoofinance&tlnk=yf-261209-6vh39rjr",
+            "published": "2026-12-09T13:52:55Z",
             "status": "UNVERIFIED_LEAD"
           }
         ]
@@ -2664,5 +2633,5 @@
   "in_confirmed": 0,
   "approved_forecasts": 0,
   "source": "Frogbx/sp_500/data/latest.json + data/opportunities.json",
-  "published_at": "2026-12-09T07:45:45.482952+00:00"
+  "published_at": "2026-12-09T19:22:16.154052+00:00"
 }
