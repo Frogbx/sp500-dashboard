@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-12-12T02:30:35.655408+00:00",
+  "created_at": "2026-12-12T12:22:31.627022+00:00",
   "latest_bar": "2026-12-11",
   "fresh_count": 503,
   "reference_count": 503,
@@ -11,8 +11,8 @@
     "above_10": 1
   },
   "europe": {
-    "latest_bar": "2026-12-10",
-    "created_at": "2026-12-12T02:30:50.325882+00:00",
+    "latest_bar": "2026-12-11",
+    "created_at": "2026-12-12T12:22:48.971104+00:00",
     "reference_count": 43,
     "fresh_count": 43,
     "degraded": false,
@@ -21,107 +21,247 @@
         "ticker": "WKL.AS",
         "company": "Wolters Kluwer",
         "currency": "EUR",
-        "asof": "2026-12-10",
-        "close": 93.66,
-        "score": 79.36,
-        "rs20": 0.0886,
-        "relative_volume": 1.06,
-        "compression": 1.39,
-        "proximity": 0.012,
-        "recent_max_gain_pct": 4.122,
-        "recent_5d_return_pct": 6.07,
-        "atr14": 2.111,
-        "trigger": 94.97,
-        "stop": 91.803,
-        "target": 100.246,
+        "asof": "2026-12-11",
+        "close": 93.88,
+        "score": 76.92,
+        "rs20": 0.0794,
+        "relative_volume": 1.04,
+        "compression": 1.37,
+        "proximity": 0.0158,
+        "recent_max_gain_pct": 1.093,
+        "recent_5d_return_pct": 2.11,
+        "atr14": 1.995,
+        "trigger": 95.551,
+        "stop": 92.558,
+        "target": 100.538,
         "eligible": true
       },
       {
         "ticker": "OR.PA",
         "company": "L'Oréal",
         "currency": "EUR",
-        "asof": "2026-12-10",
-        "close": 457.75,
-        "score": 69.58,
-        "rs20": 0.0665,
-        "relative_volume": 0.75,
-        "compression": 1.68,
-        "proximity": 0.0258,
-        "recent_max_gain_pct": 1.465,
-        "recent_5d_return_pct": 0.12,
-        "atr14": 6.686,
+        "asof": "2026-12-11",
+        "close": 461.25,
+        "score": 75.02,
+        "rs20": 0.0682,
+        "relative_volume": 0.83,
+        "compression": 1.72,
+        "proximity": 0.018,
+        "recent_max_gain_pct": 0.765,
+        "recent_5d_return_pct": -0.571,
+        "atr14": 6.975,
         "trigger": 470.489,
-        "stop": 460.461,
-        "target": 487.203,
-        "eligible": true
-      },
-      {
-        "ticker": "UCB.BR",
-        "company": "UCB",
-        "currency": "EUR",
-        "asof": "2026-12-10",
-        "close": 302.0,
-        "score": 68.31,
-        "rs20": 0.0652,
-        "relative_volume": 0.82,
-        "compression": 2.76,
-        "proximity": 0.0364,
-        "recent_max_gain_pct": 2.442,
-        "recent_5d_return_pct": -0.33,
-        "atr14": 7.507,
-        "trigger": 313.626,
-        "stop": 302.365,
-        "target": 332.394,
-        "eligible": true
-      },
-      {
-        "ticker": "RWE.DE",
-        "company": "RWE",
-        "currency": "EUR",
-        "asof": "2026-12-10",
-        "close": 59.88,
-        "score": 61.73,
-        "rs20": 0.0529,
-        "relative_volume": 0.85,
-        "compression": 1.42,
-        "proximity": 0.0277,
-        "recent_max_gain_pct": 0.436,
-        "recent_5d_return_pct": -1.643,
-        "atr14": 1.257,
-        "trigger": 61.663,
-        "stop": 59.777,
-        "target": 64.806,
+        "stop": 460.027,
+        "target": 487.927,
         "eligible": true
       },
       {
         "ticker": "HEIA.AS",
         "company": "Heineken",
         "currency": "EUR",
-        "asof": "2026-12-10",
-        "close": 85.74,
-        "score": 59.23,
-        "rs20": 0.0641,
-        "relative_volume": 1.0,
-        "compression": 1.06,
-        "proximity": 0.0329,
-        "recent_max_gain_pct": 1.017,
-        "recent_5d_return_pct": -0.947,
-        "atr14": 1.329,
+        "asof": "2026-12-11",
+        "close": 86.06,
+        "score": 64.99,
+        "rs20": 0.0618,
+        "relative_volume": 1.58,
+        "compression": 1.07,
+        "proximity": 0.029,
+        "recent_max_gain_pct": 0.686,
+        "recent_5d_return_pct": -1.578,
+        "atr14": 1.317,
         "trigger": 88.737,
-        "stop": 86.744,
-        "target": 92.059,
+        "stop": 86.761,
+        "target": 92.03,
+        "eligible": true
+      },
+      {
+        "ticker": "GBLB.BR",
+        "company": "GBL",
+        "currency": "EUR",
+        "asof": "2026-12-11",
+        "close": 80.75,
+        "score": 60.71,
+        "rs20": 0.0515,
+        "relative_volume": 0.92,
+        "compression": 1.06,
+        "proximity": 0.0211,
+        "recent_max_gain_pct": 0.373,
+        "recent_5d_return_pct": -1.404,
+        "atr14": 1.055,
+        "trigger": 82.615,
+        "stop": 81.032,
+        "target": 85.253,
+        "eligible": true
+      },
+      {
+        "ticker": "CS.PA",
+        "company": "AXA",
+        "currency": "EUR",
+        "asof": "2026-12-11",
+        "close": 46.34,
+        "score": 47.56,
+        "rs20": 0.0298,
+        "relative_volume": 1.07,
+        "compression": 1.0,
+        "proximity": 0.0345,
+        "recent_max_gain_pct": 1.638,
+        "recent_5d_return_pct": -0.108,
+        "atr14": 0.752,
+        "trigger": 48.036,
+        "stop": 46.908,
+        "target": 49.916,
         "eligible": true
       }
     ],
-    "strategy_watch": {},
+    "strategy_watch": {
+      "PULLBACK": [
+        {
+          "ticker": "PHIA.AS",
+          "company": "Philips",
+          "currency": "EUR",
+          "strategy": "PULLBACK",
+          "reason": "Repli en tendance haussière; confirmation au-dessus du dernier haut",
+          "close": 26.23,
+          "trigger": 26.256,
+          "stop": 25.511,
+          "target": 28.18,
+          "rr_gross": 2.58,
+          "rvol": 0.86,
+          "rs20": 0.0022,
+          "status": "RESEARCH_NOT_APPROVED"
+        },
+        {
+          "ticker": "AI.PA",
+          "company": "Air Liquide",
+          "currency": "EUR",
+          "strategy": "PULLBACK",
+          "reason": "Repli en tendance haussière; confirmation au-dessus du dernier haut",
+          "close": 184.84,
+          "trigger": 185.946,
+          "stop": 181.109,
+          "target": 196.2,
+          "rr_gross": 2.12,
+          "rvol": 1.36,
+          "rs20": 0.0021,
+          "status": "RESEARCH_NOT_APPROVED"
+        },
+        {
+          "ticker": "UCB.BR",
+          "company": "UCB",
+          "currency": "EUR",
+          "strategy": "PULLBACK",
+          "reason": "Repli en tendance haussière; confirmation au-dessus du dernier haut",
+          "close": 300.7,
+          "trigger": 301.201,
+          "stop": 295.173,
+          "target": 313.0,
+          "rr_gross": 1.96,
+          "rvol": 0.82,
+          "rs20": 0.0601,
+          "status": "RESEARCH_NOT_APPROVED"
+        },
+        {
+          "ticker": "HEIA.AS",
+          "company": "Heineken",
+          "currency": "EUR",
+          "strategy": "PULLBACK",
+          "reason": "Repli en tendance haussière; confirmation au-dessus du dernier haut",
+          "close": 86.06,
+          "trigger": 86.146,
+          "stop": 84.811,
+          "target": 88.56,
+          "rr_gross": 1.81,
+          "rvol": 1.58,
+          "rs20": 0.0618,
+          "status": "RESEARCH_NOT_APPROVED"
+        },
+        {
+          "ticker": "CS.PA",
+          "company": "AXA",
+          "currency": "EUR",
+          "strategy": "PULLBACK",
+          "reason": "Repli en tendance haussière; confirmation au-dessus du dernier haut",
+          "close": 46.34,
+          "trigger": 46.386,
+          "stop": 45.422,
+          "target": 47.94,
+          "rr_gross": 1.61,
+          "rvol": 1.07,
+          "rs20": 0.0298,
+          "status": "RESEARCH_NOT_APPROVED"
+        }
+      ],
+      "RELATIVE_STRENGTH": [
+        {
+          "ticker": "BMW.DE",
+          "company": "BMW",
+          "currency": "EUR",
+          "strategy": "RELATIVE_STRENGTH",
+          "reason": "Surperformance récente en accélération",
+          "close": 57.4,
+          "trigger": 57.457,
+          "stop": 55.894,
+          "target": 60.469,
+          "rr_gross": 1.93,
+          "rvol": 0.8,
+          "rs20": 0.0439,
+          "status": "RESEARCH_NOT_APPROVED"
+        },
+        {
+          "ticker": "AIR.PA",
+          "company": "Airbus",
+          "currency": "EUR",
+          "strategy": "RELATIVE_STRENGTH",
+          "reason": "Surperformance récente en accélération",
+          "close": 202.6,
+          "trigger": 202.803,
+          "stop": 197.102,
+          "target": 213.798,
+          "rr_gross": 1.93,
+          "rvol": 0.84,
+          "rs20": 0.0263,
+          "status": "RESEARCH_NOT_APPROVED"
+        },
+        {
+          "ticker": "DG.PA",
+          "company": "Vinci",
+          "currency": "EUR",
+          "strategy": "RELATIVE_STRENGTH",
+          "reason": "Surperformance récente en accélération",
+          "close": 118.7,
+          "trigger": 118.819,
+          "stop": 116.612,
+          "target": 122.994,
+          "rr_gross": 1.89,
+          "rvol": 0.78,
+          "rs20": 0.0736,
+          "status": "RESEARCH_NOT_APPROVED"
+        },
+        {
+          "ticker": "AD.AS",
+          "company": "Ahold Delhaize",
+          "currency": "EUR",
+          "strategy": "RELATIVE_STRENGTH",
+          "reason": "Surperformance récente en accélération",
+          "close": 36.16,
+          "trigger": 36.276,
+          "stop": 35.551,
+          "target": 37.493,
+          "rr_gross": 1.68,
+          "rvol": 0.78,
+          "rs20": 0.049,
+          "status": "RESEARCH_NOT_APPROVED"
+        }
+      ]
+    },
     "universe": "43-stock pilot BE/NL/FR/DE/IT (not STOXX Europe 600)"
   },
   "catalyst_leads": {
-    "created_at": "2026-12-12T02:30:40.199051+00:00",
+    "created_at": "2026-12-12T12:22:38.136923+00:00",
     "results": [
       {
         "ticker": "A",
-        "checked_at": "2026-12-12T02:30:39.098828+00:00",
+        "checked_at": "2026-12-12T12:22:36.070651+00:00",
         "events": [],
         "news": [
           {
@@ -158,7 +298,7 @@
       },
       {
         "ticker": "ABNB",
-        "checked_at": "2026-12-12T02:30:39.099572+00:00",
+        "checked_at": "2026-12-12T12:22:36.070941+00:00",
         "events": [],
         "news": [
           {
@@ -195,7 +335,7 @@
       },
       {
         "ticker": "ACA.PA",
-        "checked_at": "2026-12-12T02:30:39.100703+00:00",
+        "checked_at": "2026-12-12T12:22:36.071769+00:00",
         "events": [],
         "news": [
           {
@@ -232,44 +372,44 @@
       },
       {
         "ticker": "AVGO",
-        "checked_at": "2026-12-12T02:30:39.100940+00:00",
+        "checked_at": "2026-12-12T12:22:36.071996+00:00",
         "events": [],
         "news": [
           {
-            "title": "Nvidia stock pops as chip sector attempts to rebound",
-            "url": "https://finance.yahoo.com/markets/article/nvidia-stock-slips-as-chip-sector-attempts-to-stabalize-144106651.html",
-            "published": "2026-12-11T14:15:57Z",
+            "title": "Apollo Global Management Ties Executive Pay to $220 Share Price, Revamps Earnings Reporting",
+            "url": "https://www.marketbeat.com/instant-alerts/event-apollo-global-management-ties-executive-pay-to-220-share-price-revamps-earnings-reporting-2026-12-12/?utm_source=yahoofinance&utm_medium=yahoofinance",
+            "published": "2026-12-12T12:12:13Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Fed tightening is the market's biggest concern, Costco sees panic buying, AI stocks hammered",
-            "url": "https://finance.yahoo.com/video/fed-tightening-is-the-markets-biggest-concern-costco-sees-panic-buying-ai-stocks-hammered-151218777.html",
-            "published": "2026-12-11T15:12:18Z",
+            "title": "MarketBeat Week in Review - 12/7 - 12/11",
+            "url": "https://www.marketbeat.com/articles/marketbeat-week-in-review-2026-12-7-12-11/?utm_source=yahoofinance&utm_medium=yahoofinance",
+            "published": "2026-12-12T12:00:00Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Nvidia vs. Broadcom: Which chip stock do you want in your portfolio?",
-            "url": "https://finance.yahoo.com/video/nvidia-vs-broadcom-which-chip-stock-do-you-want-in-your-portfolio-150200383.html",
-            "published": "2026-12-11T15:02:00Z",
+            "title": "“Look Who’s Laughing Now,” Says Broadcom’s Chip Chief. Custom Chips Now Give Broadcom Pricing Power",
+            "url": "https://www.tikr.com/blog/look-whos-laughing-now-says-broadcoms-chip-chief-custom-chips-now-give-broadcom-pricing-power?ref=yahoofinance&tlnk=yf-261212-23qvcmhj",
+            "published": "2026-12-12T10:05:39Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Broadcom's mystery AI chip customer could be SpaceX, analysts say",
-            "url": "https://finance.yahoo.com/technology/article/broadcoms-mystery-ai-chip-customer-could-be-spacex-analysts-say-134736880.html",
-            "published": "2026-12-11T13:47:36Z",
+            "title": "“Proprietary Equals Lock-In, Which Equals Super Expensive,” Says Broadcom. Warning for Nvidia’s NVLink",
+            "url": "https://www.tikr.com/blog/proprietary-equals-lock-in-which-equals-super-expensive-says-broadcom-warning-for-nvidias-nvlink?ref=yahoofinance&tlnk=yf-261212-g4wqrjw5",
+            "published": "2026-12-12T03:04:50Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Opinion: 21x Earnings Would Put Alphabet Stock Back at $399. Its 5-Year Average Is 22x",
-            "url": "https://www.tikr.com/blog/opinion-21x-earnings-would-put-alphabet-stock-back-at-399-its-5-year-average-is-22x?ref=yahoofinance&tlnk=yf-261211-29p3jvq5",
-            "published": "2026-12-11T23:50:33Z",
+            "title": "Broadcom (AVGO) Shares Soar. Investors Cheer Over 3 Reasons",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-shares-soar-investors-023705008.html",
+            "published": "2026-12-12T02:37:05Z",
             "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "BNP.PA",
-        "checked_at": "2026-12-12T02:30:39.308103+00:00",
+        "checked_at": "2026-12-12T12:22:36.540317+00:00",
         "events": [],
         "news": [
           {
@@ -306,9 +446,15 @@
       },
       {
         "ticker": "BRK.B",
-        "checked_at": "2026-12-12T02:30:39.310691+00:00",
+        "checked_at": "2026-12-12T12:22:36.666987+00:00",
         "events": [],
         "news": [
+          {
+            "title": "There’s No Derailing the AI Revolution - Here’s Why",
+            "url": "https://finance.yahoo.com/technology/ai/articles/no-derailing-ai-revolution-why-101440486.html",
+            "published": "2026-12-12T10:14:40Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "Warren Buffett Once Handed Rose Blumkin a $55 Million Check for 90% of Nebraska Furniture Mart With No Audit. She Had Started It With $500. At 95 She Quit, Then Opened a Rival Store Next Door. At 99 She Signed a Non-Compete, and Buffett Said That Belonged in the Guinness Book",
             "url": "https://247wallst.com/investing/2026/12/11/warren-buffett-once-handed-rose-blumkin-a-55-million-check-for-90-of-nebraska-furniture-mart-with-no-audit-she-had-started-it-with-500-at-95-she-quit-then-opened-a-rival-store-next-door-at-99-sh/",
@@ -332,18 +478,12 @@
             "url": "https://www.barrons.com/articles/berkshire-hathaway-ai-alphabet-stock-greg-abel-c0381b36?siteid=yhoof2&yptr=yahoo",
             "published": "2026-12-11T21:38:00Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Berkshire Hathaway's Stock: Buy or Sell?",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaways-stock-buy-sell-205300842.html",
-            "published": "2026-12-11T20:53:00Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "COR",
-        "checked_at": "2026-12-12T02:30:39.389034+00:00",
+        "checked_at": "2026-12-12T12:22:36.687719+00:00",
         "events": [],
         "news": [
           {
@@ -380,7 +520,7 @@
       },
       {
         "ticker": "GEHC",
-        "checked_at": "2026-12-12T02:30:39.430933+00:00",
+        "checked_at": "2026-12-12T12:22:36.800924+00:00",
         "events": [],
         "news": [
           {
@@ -417,7 +557,7 @@
       },
       {
         "ticker": "GLE.PA",
-        "checked_at": "2026-12-12T02:30:39.474387+00:00",
+        "checked_at": "2026-12-12T12:22:36.866538+00:00",
         "events": [],
         "news": [
           {
@@ -454,46 +594,52 @@
       },
       {
         "ticker": "GOOGL",
-        "checked_at": "2026-12-12T02:30:39.498709+00:00",
+        "checked_at": "2026-12-12T12:22:36.890384+00:00",
         "events": [],
         "news": [
           {
-            "title": "Shopify (SHOP) Just Scored a Major Win From These Twin Catalysts",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-just-scored-major-021909517.html",
-            "published": "2026-12-12T02:19:09Z",
+            "title": "Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch",
+            "url": "https://www.tikr.com/blog/opinion-openai-anthropic-and-google-have-a-data-network-effect-per-nilay-patel-alphabets-lead-gets-harder-to-catch?ref=yahoofinance&tlnk=yf-261212-rccvxwg6",
+            "published": "2026-12-12T11:22:41Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Opinion: 21x Earnings Would Put Alphabet Stock Back at $399. Its 5-Year Average Is 22x",
-            "url": "https://www.tikr.com/blog/opinion-21x-earnings-would-put-alphabet-stock-back-at-399-its-5-year-average-is-22x?ref=yahoofinance&tlnk=yf-261211-29p3jvq5",
-            "published": "2026-12-11T23:50:33Z",
+            "title": "Google’s AI Glasses Start at $395. Snap’s $2,195 Specs Have a Big Problem",
+            "url": "https://www.tikr.com/blog/googles-ai-glasses-start-at-395-snaps-2195-specs-have-a-big-problem?ref=yahoofinance&tlnk=yf-261212-76m9jf25",
+            "published": "2026-12-12T11:05:42Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Is Google's Pain Meta's Gain?",
-            "url": "https://www.fool.com/investing/2026/12/11/is-google-s-pain-meta-s-gain/",
-            "published": "2026-12-11T23:50:02Z",
+            "title": "2 No-Brainer AI Stocks to Buy Hand Over Fist for 2027",
+            "url": "https://www.fool.com/investing/2026/12/12/2-no-brainer-ai-stocks-to-buy-hand-over-fist-for-2027/",
+            "published": "2026-12-12T11:05:02Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Bill Gates Just Said AI Broke Bitcoin’s Algorithm. Here’s Why That’s Wrong",
-            "url": "https://www.coinage.media/2026/bill-gates-just-said-ai-broke-bitcoins-algorithm-heres-why-thats-wrong",
-            "published": "2026-12-11T22:42:00Z",
+            "title": "Opinion: “The Best Days of the AI Trade Are Now in the Rearview Mirror.” Nvidia Holders, Brace Yourselves",
+            "url": "https://www.tikr.com/blog/opinion-the-best-days-of-the-ai-trade-are-now-in-the-rearview-mirror-nvidia-holders-brace-yourselves?ref=yahoofinance&tlnk=yf-261212-xxm2gm7g",
+            "published": "2026-12-12T08:36:09Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Anthropic is winning as cracks emerge in the AI boom",
-            "url": "https://finance.yahoo.com/video/anthropic-is-winning-as-cracks-emerge-in-the-ai-boom-221310396.html",
-            "published": "2026-12-11T22:13:10Z",
+            "title": "Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 — Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks",
+            "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-stock-picks-2027-amzn-msft-googl-aapl-nvidia-fears-ai-stocks/cN5qE9SR9zI",
+            "published": "2026-12-12T05:57:57Z",
             "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "HWM",
-        "checked_at": "2026-12-12T02:30:39.564529+00:00",
+        "checked_at": "2026-12-12T12:22:36.953596+00:00",
         "events": [],
         "news": [
+          {
+            "title": "Howmet Aerospace (HWM) Lifts Cash Flow Outlook, Is The Stock Still Cheap?",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/howmet-aerospace-hwm-lifts-cash-070816000.html",
+            "published": "2026-12-12T07:08:16Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "Why Howmet Aerospace Soared Almost 6% Skyward on Friday",
             "url": "https://www.fool.com/investing/2026/12/11/why-howmet-aerospace-soared-almost-6-skyward-on-friday/",
@@ -517,20 +663,20 @@
             "url": "https://www.tikr.com/blog/opinion-31x-earnings-would-put-ge-vernova-stock-back-at-1175-its-average-since-2024-is-52x?ref=yahoofinance&tlnk=yf-261210-8xqh55x4",
             "published": "2026-12-10T19:23:26Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Was Howmet Stock's Rise The Company Or Its Industry?",
-            "url": "https://www.trefis.com/stock/hwm/articles/633627/was-howmet-stock-s-rise-the-company-or-its-industry/2026-12-10",
-            "published": "2026-12-10T14:00:17Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "INGA.AS",
-        "checked_at": "2026-12-12T02:30:39.580368+00:00",
+        "checked_at": "2026-12-12T12:22:37.050451+00:00",
         "events": [],
         "news": [
+          {
+            "title": "Is ING Groep (ENXTAM:INGA) Still Reasonable on Earnings After Its 219% Run?",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/ing-groep-enxtam-inga-still-081402451.html",
+            "published": "2026-12-12T08:14:02Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "The WSJ Dollar Index Rises 0.46% This Week to 99.96",
             "url": "https://www.wsj.com/finance/currencies/japan-might-tap-fed-facility-to-defend-yen-e9c942d6?siteid=yhoof2&yptr=yahoo",
@@ -554,18 +700,12 @@
             "url": "https://www.retailbankerinternational.com/news/moscow-greenlights-ing-russian-unit/",
             "published": "2026-12-09T08:54:24Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Putin clears sale of ING’s Russian bank eight months after Dutch lender walked away",
-            "url": "https://www.intellinews.com/putin-clears-sale-of-ings-russian-bank-eight-months-after-dutch-lender-walked-away/",
-            "published": "2026-12-08T19:06:16Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "LYV",
-        "checked_at": "2026-12-12T02:30:39.645022+00:00",
+        "checked_at": "2026-12-12T12:22:37.085281+00:00",
         "events": [],
         "news": [
           {
@@ -602,7 +742,7 @@
       },
       {
         "ticker": "MGM",
-        "checked_at": "2026-12-12T02:30:39.696737+00:00",
+        "checked_at": "2026-12-12T12:22:37.165137+00:00",
         "events": [],
         "news": [
           {
@@ -639,7 +779,7 @@
       },
       {
         "ticker": "MRSH",
-        "checked_at": "2026-12-12T02:30:39.725020+00:00",
+        "checked_at": "2026-12-12T12:22:37.275103+00:00",
         "events": [],
         "news": [
           {
@@ -676,7 +816,7 @@
       },
       {
         "ticker": "RCL",
-        "checked_at": "2026-12-12T02:30:39.743273+00:00",
+        "checked_at": "2026-12-12T12:22:37.316941+00:00",
         "events": [
           {
             "date": "2027-01-26",
@@ -720,7 +860,7 @@
       },
       {
         "ticker": "RTX",
-        "checked_at": "2026-12-12T02:30:39.853553+00:00",
+        "checked_at": "2026-12-12T12:22:37.371643+00:00",
         "events": [
           {
             "date": "2027-01-26",
@@ -749,22 +889,22 @@
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Red Hot Aerospace & Defense Industries: Vinson & Elkins Partner Sebastian Tiller, Live at Nasdaq",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/red-hot-aerospace-defense-industries-214534705.html",
-            "published": "2026-12-10T21:45:34Z",
+            "title": "The 2 Problems Both AI and Defense Stocks Have",
+            "url": "https://www.barrons.com/articles/defense-ai-stocks-lockheed-rtx-6805238a?siteid=yhoof2&yptr=yahoo",
+            "published": "2026-12-10T22:40:00Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Is Boeing Stock Really Cheaper Than RTX?",
-            "url": "https://www.trefis.com/stock/ba/articles/633800/is-boeing-stock-really-cheaper-than-rtx/2026-12-10",
-            "published": "2026-12-10T19:35:48Z",
+            "title": "Red Hot Aerospace & Defense Industries: Vinson & Elkins Partner Sebastian Tiller, Live at Nasdaq",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/red-hot-aerospace-defense-industries-214534705.html",
+            "published": "2026-12-10T21:45:34Z",
             "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "TTWO",
-        "checked_at": "2026-12-12T02:30:39.866105+00:00",
+        "checked_at": "2026-12-12T12:22:37.528935+00:00",
         "events": [],
         "news": [
           {
@@ -801,7 +941,7 @@
       },
       {
         "ticker": "UCG.MI",
-        "checked_at": "2026-12-12T02:30:39.888677+00:00",
+        "checked_at": "2026-12-12T12:22:37.552192+00:00",
         "events": [],
         "news": [
           {
@@ -838,7 +978,7 @@
       },
       {
         "ticker": "UPS",
-        "checked_at": "2026-12-12T02:30:39.941996+00:00",
+        "checked_at": "2026-12-12T12:22:37.562750+00:00",
         "events": [
           {
             "date": "2027-01-26",
@@ -882,7 +1022,7 @@
       },
       {
         "ticker": "VRSN",
-        "checked_at": "2026-12-12T02:30:40.019100+00:00",
+        "checked_at": "2026-12-12T12:22:37.606443+00:00",
         "events": [],
         "news": [
           {
@@ -919,7 +1059,7 @@
       },
       {
         "ticker": "YUM",
-        "checked_at": "2026-12-12T02:30:40.024413+00:00",
+        "checked_at": "2026-12-12T12:22:37.717710+00:00",
         "events": [],
         "news": [
           {
@@ -3009,5 +3149,5 @@
   "in_confirmed": 0,
   "approved_forecasts": 0,
   "source": "Frogbx/sp_500/data/latest.json + data/opportunities.json",
-  "published_at": "2026-12-12T02:31:03.732153+00:00"
+  "published_at": "2026-12-12T12:23:03.935352+00:00"
 }
