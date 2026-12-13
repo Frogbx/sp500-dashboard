@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-12-12T12:22:31.627022+00:00",
+  "created_at": "2026-12-13T01:12:40.759972+00:00",
   "latest_bar": "2026-12-11",
   "fresh_count": 503,
   "reference_count": 503,
@@ -12,7 +12,7 @@
   },
   "europe": {
     "latest_bar": "2026-12-11",
-    "created_at": "2026-12-12T12:22:48.971104+00:00",
+    "created_at": "2026-12-13T01:12:54.892959+00:00",
     "reference_count": 43,
     "fresh_count": 43,
     "degraded": false,
@@ -257,11 +257,11 @@
     "universe": "43-stock pilot BE/NL/FR/DE/IT (not STOXX Europe 600)"
   },
   "catalyst_leads": {
-    "created_at": "2026-12-12T12:22:38.136923+00:00",
+    "created_at": "2026-12-13T01:12:45.973435+00:00",
     "results": [
       {
         "ticker": "A",
-        "checked_at": "2026-12-12T12:22:36.070651+00:00",
+        "checked_at": "2026-12-13T01:12:44.600421+00:00",
         "events": [],
         "news": [
           {
@@ -298,9 +298,15 @@
       },
       {
         "ticker": "ABNB",
-        "checked_at": "2026-12-12T12:22:36.070941+00:00",
+        "checked_at": "2026-12-13T01:12:44.600733+00:00",
         "events": [],
         "news": [
+          {
+            "title": "Airbnb, GE, Hot Chip Play Lead 5 Stocks To Watch In Tough Market",
+            "url": "https://www.investors.com/news/airbnb-ge-lattice-semiconductor-caredx-unity-software/?src=A00220&yptr=yahoo",
+            "published": "2026-12-12T13:04:02Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "Advance Auto Parts vs. Airbnb: Which Stock Is a Better Buy for 2027?",
             "url": "https://www.fool.com/coverage/better-buy/2026/12/11/advance-auto-parts-vs-airbnb-which-stock-is-a-better-buy-for-2027/",
@@ -324,18 +330,12 @@
             "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-top-internet-picks-2027-125142320.html",
             "published": "2026-12-11T12:51:42Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Does Board Refresh Change The Bull Case For Insulet (PODD)?",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/does-board-refresh-change-bull-071704768.html",
-            "published": "2026-12-11T07:17:04Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "ACA.PA",
-        "checked_at": "2026-12-12T12:22:36.071769+00:00",
+        "checked_at": "2026-12-13T01:12:44.601737+00:00",
         "events": [],
         "news": [
           {
@@ -372,46 +372,52 @@
       },
       {
         "ticker": "AVGO",
-        "checked_at": "2026-12-12T12:22:36.071996+00:00",
+        "checked_at": "2026-12-13T01:12:44.602114+00:00",
         "events": [],
         "news": [
           {
-            "title": "Apollo Global Management Ties Executive Pay to $220 Share Price, Revamps Earnings Reporting",
-            "url": "https://www.marketbeat.com/instant-alerts/event-apollo-global-management-ties-executive-pay-to-220-share-price-revamps-earnings-reporting-2026-12-12/?utm_source=yahoofinance&utm_medium=yahoofinance",
-            "published": "2026-12-12T12:12:13Z",
+            "title": "“Almost 80% or More of the Cuts” Came From GPU Volumes, per Bloomberg Intelligence. Nvidia Absorbs Most of the Downgrade",
+            "url": "https://www.tikr.com/blog/almost-80-or-more-of-the-cuts-came-from-gpu-volumes-per-bloomberg-intelligence-nvidia-absorbs-most-of-the-downgrade?ref=yahoofinance&tlnk=yf-261212-79cww82w",
+            "published": "2026-12-12T19:44:18Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "MarketBeat Week in Review - 12/7 - 12/11",
-            "url": "https://www.marketbeat.com/articles/marketbeat-week-in-review-2026-12-7-12-11/?utm_source=yahoofinance&utm_medium=yahoofinance",
-            "published": "2026-12-12T12:00:00Z",
+            "title": "Broadcom CEO Hock Tan Is Only Counting on 60% of AI Data Centers Coming Online in 2028: Here's Why AI Demand Will Get a 'Haircut'",
+            "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-ceo-hock-tan-only-193006065.html",
+            "published": "2026-12-12T19:30:06Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "“Look Who’s Laughing Now,” Says Broadcom’s Chip Chief. Custom Chips Now Give Broadcom Pricing Power",
-            "url": "https://www.tikr.com/blog/look-whos-laughing-now-says-broadcoms-chip-chief-custom-chips-now-give-broadcom-pricing-power?ref=yahoofinance&tlnk=yf-261212-23qvcmhj",
-            "published": "2026-12-12T10:05:39Z",
+            "title": "Broadcom Is “a Net Beneficiary” of Any Nvidia Trouble, per an Analyst. Nvidia’s Mess Is Broadcom’s Opening",
+            "url": "https://www.tikr.com/blog/broadcom-net-beneficiary-nvidia-trouble-stonex?ref=yahoofinance&tlnk=yf-261212-7mhcxpm9",
+            "published": "2026-12-12T17:36:22Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "“Proprietary Equals Lock-In, Which Equals Super Expensive,” Says Broadcom. Warning for Nvidia’s NVLink",
-            "url": "https://www.tikr.com/blog/proprietary-equals-lock-in-which-equals-super-expensive-says-broadcom-warning-for-nvidias-nvlink?ref=yahoofinance&tlnk=yf-261212-g4wqrjw5",
-            "published": "2026-12-12T03:04:50Z",
+            "title": "Broadcom's AI Sales Just Surged 245%, Yet the Stock Is Still Down Over 30%. Here's the Exact Price I'd Pay to Buy It for 2027.",
+            "url": "https://www.fool.com/investing/2026/12/12/broadcom-s-ai-sales-just-surged-245-yet-the-stock-is-still-down-over-30-here-s-the-exact-price-i-d-pay-to-buy-it-for-2027/",
+            "published": "2026-12-12T17:20:02Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Broadcom (AVGO) Shares Soar. Investors Cheer Over 3 Reasons",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-shares-soar-investors-023705008.html",
-            "published": "2026-12-12T02:37:05Z",
+            "title": "Broadcom’s AI Chips Beat by $600 Million. Nothing Else Moved the Needle",
+            "url": "https://www.tikr.com/blog/broadcom-ai-chips-beat-q4-earnings-arista?ref=yahoofinance&tlnk=yf-261212-43j57j56",
+            "published": "2026-12-12T12:38:36Z",
             "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "BNP.PA",
-        "checked_at": "2026-12-12T12:22:36.540317+00:00",
+        "checked_at": "2026-12-13T01:12:44.772473+00:00",
         "events": [],
         "news": [
+          {
+            "title": "BNP Paribas Exane Sees 23% Downside in Tesla Now That the SpaceX Deal Is Dead",
+            "url": "https://www.tikr.com/blog/bnp-paribas-exane-sees-23-downside-in-tesla-now-that-the-spacex-deal-is-dead?ref=yahoofinance&tlnk=yf-261212-c7cmm7hr",
+            "published": "2026-12-12T13:57:46Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "‘Massive Call Options,’ Says Wells Fargo’s Ken Gawrelski of Tesla’s Robotaxi and Humanoid Robot Bets. Tesla Stock Is Down 23% This Year After the SpaceX Merger Fell Apart",
             "url": "https://247wallst.com/investing/2026/12/11/massive-call-options-says-wells-fargos-ken-gawrelski-of-teslas-robotaxi-and-humanoid-robot-bets-tesla-stock-is-down-23-this-year-after-the-spacex-merger-fell-apart/",
@@ -435,55 +441,49 @@
             "url": "https://finance.yahoo.com/markets/stocks/articles/does-bnp-paribas-enxtpa-bnp-131543117.html",
             "published": "2026-12-10T13:15:43Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "What BNP Paribas Shares Upgrade Means For Shareholders",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/bnp-paribas-shares-upgrade-means-071601766.html",
-            "published": "2026-12-10T07:16:01Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "BRK.B",
-        "checked_at": "2026-12-12T12:22:36.666987+00:00",
+        "checked_at": "2026-12-13T01:12:44.898073+00:00",
         "events": [],
         "news": [
           {
-            "title": "There’s No Derailing the AI Revolution - Here’s Why",
-            "url": "https://finance.yahoo.com/technology/ai/articles/no-derailing-ai-revolution-why-101440486.html",
-            "published": "2026-12-12T10:14:40Z",
+            "title": "Warren Buffett’s Greatest Investing Lessons and What’s Next for Berkshire Hathaway",
+            "url": "https://www.fool.com/investing/2026/12/12/warren-buffetts-greatest-investing-lessons-and-whats-next-for-berkshire-hathaway/",
+            "published": "2026-12-12T22:50:02Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Warren Buffett Once Handed Rose Blumkin a $55 Million Check for 90% of Nebraska Furniture Mart With No Audit. She Had Started It With $500. At 95 She Quit, Then Opened a Rival Store Next Door. At 99 She Signed a Non-Compete, and Buffett Said That Belonged in the Guinness Book",
-            "url": "https://247wallst.com/investing/2026/12/11/warren-buffett-once-handed-rose-blumkin-a-55-million-check-for-90-of-nebraska-furniture-mart-with-no-audit-she-had-started-it-with-500-at-95-she-quit-then-opened-a-rival-store-next-door-at-99-sh/",
-            "published": "2026-12-12T00:42:06Z",
+            "title": "Warren Buffett Wrote in March 2000 That He Had \"No Insights\" Into Tech Stocks. His Berkshire Hathaway Then Gained 65% While the Nasdaq Lost 78%.",
+            "url": "https://www.fool.com/investing/2026/12/12/warren-buffett-wrote-in-march-2000-that-he-had-no-insights-into-tech-stocks-his-berkshire-hathaway-then-gained-65-while-the-nasdaq-lost-78/",
+            "published": "2026-12-12T22:04:02Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Warren Buffett’s Greatest Gift",
-            "url": "https://www.barrons.com/articles/warren-buffetts-greatest-gift-6205f43a?siteid=yhoof2&yptr=yahoo",
-            "published": "2026-12-11T23:14:00Z",
+            "title": "Warren Buffett First Bought Chevron When Oil Fell Below Zero – Here’s what $5,000 Invested Then is Worth",
+            "url": "https://247wallst.com/investing/2026/12/12/warren-buffett-first-bought-chevron-when-oil-fell-below-zero-heres-what-5000-invested-then-is-worth/",
+            "published": "2026-12-12T19:49:13Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Warren Buffett Broke Every Health Rule and Made It to 96",
-            "url": "https://myfirstmillion.videonest.co/videos/2658664/warren-buffett-broke-every-health-rule-and-made-it-nTVh2gPMmZ",
-            "published": "2026-12-11T22:38:07Z",
+            "title": "5 things you may not have known about Warren Buffett",
+            "url": "https://www.thestreet.com/personalities/little-known-facts-about-warren-buffett",
+            "published": "2026-12-12T18:03:00Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "The AI Race Needs Cash, and Berkshire Has $350 Billion. Will Greg Abel Make a Move?",
-            "url": "https://www.barrons.com/articles/berkshire-hathaway-ai-alphabet-stock-greg-abel-c0381b36?siteid=yhoof2&yptr=yahoo",
-            "published": "2026-12-11T21:38:00Z",
+            "title": "Berkshire Hathaway Loves This Sector. Ordinary Investors Should Probably Avoid It.",
+            "url": "https://www.fool.com/investing/2026/12/12/berkshire-hathaway-loves-this-sector-ordinary-investors-should-probably-avoid-it/",
+            "published": "2026-12-12T16:05:02Z",
             "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "COR",
-        "checked_at": "2026-12-12T12:22:36.687719+00:00",
+        "checked_at": "2026-12-13T01:12:44.952700+00:00",
         "events": [],
         "news": [
           {
@@ -520,7 +520,7 @@
       },
       {
         "ticker": "GEHC",
-        "checked_at": "2026-12-12T12:22:36.800924+00:00",
+        "checked_at": "2026-12-13T01:12:44.978660+00:00",
         "events": [],
         "news": [
           {
@@ -557,7 +557,7 @@
       },
       {
         "ticker": "GLE.PA",
-        "checked_at": "2026-12-12T12:22:36.866538+00:00",
+        "checked_at": "2026-12-13T01:12:44.994597+00:00",
         "events": [],
         "news": [
           {
@@ -594,46 +594,52 @@
       },
       {
         "ticker": "GOOGL",
-        "checked_at": "2026-12-12T12:22:36.890384+00:00",
+        "checked_at": "2026-12-13T01:12:45.019766+00:00",
         "events": [],
         "news": [
           {
-            "title": "Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch",
-            "url": "https://www.tikr.com/blog/opinion-openai-anthropic-and-google-have-a-data-network-effect-per-nilay-patel-alphabets-lead-gets-harder-to-catch?ref=yahoofinance&tlnk=yf-261212-rccvxwg6",
-            "published": "2026-12-12T11:22:41Z",
+            "title": "OpenAI and Anthropic “Are IBM and Oracle,” per an AI Startup Founder. So Who Becomes the Microsoft of AI?",
+            "url": "https://www.tikr.com/blog/openai-and-anthropic-are-ibm-and-oracle-per-an-ai-startup-founder-so-who-becomes-the-microsoft-of-ai?ref=yahoofinance&tlnk=yf-261212-xj6pv35q",
+            "published": "2026-12-13T00:20:34Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Google’s AI Glasses Start at $395. Snap’s $2,195 Specs Have a Big Problem",
-            "url": "https://www.tikr.com/blog/googles-ai-glasses-start-at-395-snaps-2195-specs-have-a-big-problem?ref=yahoofinance&tlnk=yf-261212-76m9jf25",
-            "published": "2026-12-12T11:05:42Z",
+            "title": "Alphabet (GOOGL) Draws Call For Federal Inquiry Over School AI",
+            "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-googl-draws-call-federal-231157833.html",
+            "published": "2026-12-12T23:11:57Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "2 No-Brainer AI Stocks to Buy Hand Over Fist for 2027",
-            "url": "https://www.fool.com/investing/2026/12/12/2-no-brainer-ai-stocks-to-buy-hand-over-fist-for-2027/",
-            "published": "2026-12-12T11:05:02Z",
+            "title": "Gemini “Has Reached More Retail Consumers” Than Any Other Model, per Sebastian Mallaby. OpenAI Can’t Match Alphabet’s Reach",
+            "url": "https://www.tikr.com/blog/sebastian-mallaby-gemini-consumer-reach-alphabet-openai?ref=yahoofinance&tlnk=yf-261212-pxw4f5hv",
+            "published": "2026-12-12T17:06:21Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Opinion: “The Best Days of the AI Trade Are Now in the Rearview Mirror.” Nvidia Holders, Brace Yourselves",
-            "url": "https://www.tikr.com/blog/opinion-the-best-days-of-the-ai-trade-are-now-in-the-rearview-mirror-nvidia-holders-brace-yourselves?ref=yahoofinance&tlnk=yf-261212-xxm2gm7g",
-            "published": "2026-12-12T08:36:09Z",
+            "title": "The AI boom’s debt bonanza is drying up amid Fed rate hikes, raising fears of a credit bust and contagion",
+            "url": "https://finance.yahoo.com/technology/ai/articles/ai-boom-debt-bonanza-drying-164900853.html",
+            "published": "2026-12-12T16:49:00Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 — Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks",
-            "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-stock-picks-2027-amzn-msft-googl-aapl-nvidia-fears-ai-stocks/cN5qE9SR9zI",
-            "published": "2026-12-12T05:57:57Z",
+            "title": "Bill Gates Says AI Can Break Bitcoin’s Encryption. Is He Right?",
+            "url": "https://247wallst.com/investing/cryptocurrency/2026/12/12/bill-gates-says-ai-can-break-bitcoins-encryption-is-he-right/",
+            "published": "2026-12-12T16:31:03Z",
             "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "HWM",
-        "checked_at": "2026-12-12T12:22:36.953596+00:00",
+        "checked_at": "2026-12-13T01:12:45.088549+00:00",
         "events": [],
         "news": [
+          {
+            "title": "Why Howmet Aerospace Shares Are In Focus After Free Cash Flow Guidance Raise",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/why-howmet-aerospace-shares-focus-221159873.html",
+            "published": "2026-12-12T22:11:59Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "Howmet Aerospace (HWM) Lifts Cash Flow Outlook, Is The Stock Still Cheap?",
             "url": "https://finance.yahoo.com/markets/stocks/articles/howmet-aerospace-hwm-lifts-cash-070816000.html",
@@ -657,20 +663,20 @@
             "url": "https://finance.yahoo.com/markets/stocks/articles/ge-rises-11-7-past-135200627.html",
             "published": "2026-12-11T13:52:00Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Opinion: 31x Earnings Would Put GE Vernova Stock Back at $1,175. Its Average Since 2024 Is 52x",
-            "url": "https://www.tikr.com/blog/opinion-31x-earnings-would-put-ge-vernova-stock-back-at-1175-its-average-since-2024-is-52x?ref=yahoofinance&tlnk=yf-261210-8xqh55x4",
-            "published": "2026-12-10T19:23:26Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "INGA.AS",
-        "checked_at": "2026-12-12T12:22:37.050451+00:00",
+        "checked_at": "2026-12-13T01:12:45.181863+00:00",
         "events": [],
         "news": [
+          {
+            "title": "From deposits to investments: Is Europe witnessing a lasting shift?",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/deposits-investments-europe-witnessing-lasting-205131282.html",
+            "published": "2026-12-12T20:51:31Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "Is ING Groep (ENXTAM:INGA) Still Reasonable on Earnings After Its 219% Run?",
             "url": "https://finance.yahoo.com/markets/stocks/articles/ing-groep-enxtam-inga-still-081402451.html",
@@ -694,20 +700,20 @@
             "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-lean-lower-141717048.html",
             "published": "2026-12-11T14:17:17Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Moscow greenlights local firm’s takeover of ING Russian unit",
-            "url": "https://www.retailbankerinternational.com/news/moscow-greenlights-ing-russian-unit/",
-            "published": "2026-12-09T08:54:24Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "LYV",
-        "checked_at": "2026-12-12T12:22:37.085281+00:00",
+        "checked_at": "2026-12-13T01:12:45.198135+00:00",
         "events": [],
         "news": [
+          {
+            "title": "Live Nation: 3 Key Takeaways for Long-Term Investors",
+            "url": "https://www.fool.com/earnings/takeaways/2026/12/12/live-nation-3-key-takeaways-for-long-term-investors/",
+            "published": "2026-12-12T23:09:51Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "How Hard Was It To Hold Live Nation Stock?",
             "url": "https://www.trefis.com/stock/lyv/articles/634190/how-hard-was-it-to-hold-live-nation-stock/2026-12-11",
@@ -731,18 +737,12 @@
             "url": "https://finance.yahoo.com/markets/stocks/articles/americans-still-splurging-concerts-lifting-114508156.html",
             "published": "2026-12-03T11:45:08Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Dow Jones Leader Home Depot, Ulta Beauty, Viking, Live Nation In Or Near Buy Zones",
-            "url": "https://www.investors.com/stock-lists/stocks-near-a-buy-zone/dow-jones-home-depot-hd-ulta-stock-viking-markets-investing-trading/?src=A00220&yptr=yahoo",
-            "published": "2026-12-01T17:34:26Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "MGM",
-        "checked_at": "2026-12-12T12:22:37.165137+00:00",
+        "checked_at": "2026-12-13T01:12:45.257102+00:00",
         "events": [],
         "news": [
           {
@@ -779,7 +779,7 @@
       },
       {
         "ticker": "MRSH",
-        "checked_at": "2026-12-12T12:22:37.275103+00:00",
+        "checked_at": "2026-12-13T01:12:45.294808+00:00",
         "events": [],
         "news": [
           {
@@ -816,7 +816,7 @@
       },
       {
         "ticker": "RCL",
-        "checked_at": "2026-12-12T12:22:37.316941+00:00",
+        "checked_at": "2026-12-13T01:12:45.393854+00:00",
         "events": [
           {
             "date": "2027-01-26",
@@ -860,7 +860,7 @@
       },
       {
         "ticker": "RTX",
-        "checked_at": "2026-12-12T12:22:37.371643+00:00",
+        "checked_at": "2026-12-13T01:12:45.401482+00:00",
         "events": [
           {
             "date": "2027-01-26",
@@ -904,19 +904,19 @@
       },
       {
         "ticker": "TTWO",
-        "checked_at": "2026-12-12T12:22:37.528935+00:00",
+        "checked_at": "2026-12-13T01:12:45.466890+00:00",
         "events": [],
         "news": [
-          {
-            "title": "Soaring prices of smartphones, laptops, and game consoles hit holiday shoppers' wallets thanks to AI",
-            "url": "https://finance.yahoo.com/technology/article/soaring-prices-of-smartphones-laptops-and-game-consoles-hit-holiday-shoppers-wallets-thanks-to-ai-203925209.html",
-            "published": "2026-12-11T20:39:25Z",
-            "status": "UNVERIFIED_LEAD"
-          },
           {
             "title": "HIMS Stock Drops 13% This Week On Price Target Cuts: JPMorgan Says It Favors Internet Companies With ‘Strong Fundamental Execution’",
             "url": "https://stocktwits.com/news-articles/markets/equity/hims-stock-drops-13-this-week-on-price-target-cuts-jp-morgan-says-it-favors-internet-companies-with-strong-fundamental-execution/cN5883gR9zb",
             "published": "2026-12-11T22:11:05Z",
+            "status": "UNVERIFIED_LEAD"
+          },
+          {
+            "title": "Soaring prices of smartphones, laptops, and game consoles hit holiday shoppers' wallets thanks to AI",
+            "url": "https://finance.yahoo.com/technology/article/soaring-prices-of-smartphones-laptops-and-game-consoles-hit-holiday-shoppers-wallets-thanks-to-ai-203925209.html",
+            "published": "2026-12-11T20:39:25Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
@@ -941,7 +941,7 @@
       },
       {
         "ticker": "UCG.MI",
-        "checked_at": "2026-12-12T12:22:37.552192+00:00",
+        "checked_at": "2026-12-13T01:12:45.514692+00:00",
         "events": [],
         "news": [
           {
@@ -978,7 +978,7 @@
       },
       {
         "ticker": "UPS",
-        "checked_at": "2026-12-12T12:22:37.562750+00:00",
+        "checked_at": "2026-12-13T01:12:45.559369+00:00",
         "events": [
           {
             "date": "2027-01-26",
@@ -988,6 +988,12 @@
           }
         ],
         "news": [
+          {
+            "title": "A $400,000 Portfolio in Americold Realty Trust, Eastman Chemical and UPS Pays $23,913 a Year in Dividends. Here’s What Happens if One Cuts",
+            "url": "https://www.tikr.com/blog/a-400000-portfolio-in-americold-realty-trust-eastman-chemical-and-ups-pays-22772-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261212-22mfqcgc",
+            "published": "2026-12-12T17:52:11Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "United Parcel Service (UPS) Heads Into Early Teamsters Contract Talks",
             "url": "https://finance.yahoo.com/markets/stocks/articles/united-parcel-ups-heads-early-011614285.html",
@@ -1011,18 +1017,12 @@
             "url": "https://www.tikr.com/blog/better-is-truly-better-than-bigger-ups-is-up-13-in-a-year-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261211-f88v6x62",
             "published": "2026-12-11T14:00:32Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Labor Costs Loom Over UPS in 2027 Ahead of Teamsters Contract Talks",
-            "url": "https://wwd.com/sourcing-journal/logistics/ups-teamsters-union-contract-negotiations-2028-jpmorgan-contentious-1239490916/",
-            "published": "2026-12-11T00:17:12Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "VRSN",
-        "checked_at": "2026-12-12T12:22:37.606443+00:00",
+        "checked_at": "2026-12-13T01:12:45.676280+00:00",
         "events": [],
         "news": [
           {
@@ -1059,7 +1059,7 @@
       },
       {
         "ticker": "YUM",
-        "checked_at": "2026-12-12T12:22:37.717710+00:00",
+        "checked_at": "2026-12-13T01:12:45.728194+00:00",
         "events": [],
         "news": [
           {
@@ -3149,5 +3149,5 @@
   "in_confirmed": 0,
   "approved_forecasts": 0,
   "source": "Frogbx/sp_500/data/latest.json + data/opportunities.json",
-  "published_at": "2026-12-12T20:40:25.361687+00:00"
+  "published_at": "2026-12-13T01:13:08.875754+00:00"
 }
