@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-12-16T16:18:23.365194+00:00",
+  "created_at": "2026-12-16T19:29:23.879639+00:00",
   "latest_bar": "2026-12-15",
   "fresh_count": 503,
   "reference_count": 503,
@@ -12,7 +12,7 @@
   },
   "europe": {
     "latest_bar": "2026-12-15",
-    "created_at": "2026-12-16T16:18:46.749076+00:00",
+    "created_at": "2026-12-16T19:29:39.652053+00:00",
     "reference_count": 43,
     "fresh_count": 43,
     "degraded": false,
@@ -148,11 +148,11 @@
     "universe": "43-stock pilot BE/NL/FR/DE/IT (not STOXX Europe 600)"
   },
   "catalyst_leads": {
-    "created_at": "2026-12-16T16:18:31.016199+00:00",
+    "created_at": "2026-12-16T19:29:29.242774+00:00",
     "results": [
       {
         "ticker": "ACA.PA",
-        "checked_at": "2026-12-16T16:18:28.552288+00:00",
+        "checked_at": "2026-12-16T19:29:27.806184+00:00",
         "events": [],
         "news": [
           {
@@ -189,7 +189,7 @@
       },
       {
         "ticker": "AJG",
-        "checked_at": "2026-12-16T16:18:28.552631+00:00",
+        "checked_at": "2026-12-16T19:29:27.806511+00:00",
         "events": [
           {
             "date": "2027-01-28",
@@ -233,7 +233,7 @@
       },
       {
         "ticker": "AMT",
-        "checked_at": "2026-12-16T16:18:28.553335+00:00",
+        "checked_at": "2026-12-16T19:29:27.807661+00:00",
         "events": [],
         "news": [
           {
@@ -270,7 +270,7 @@
       },
       {
         "ticker": "AWK",
-        "checked_at": "2026-12-16T16:18:28.554002+00:00",
+        "checked_at": "2026-12-16T19:29:27.808074+00:00",
         "events": [],
         "news": [
           {
@@ -307,9 +307,15 @@
       },
       {
         "ticker": "BNP.PA",
-        "checked_at": "2026-12-16T16:18:29.327844+00:00",
+        "checked_at": "2026-12-16T19:29:28.032239+00:00",
         "events": [],
         "news": [
+          {
+            "title": "2027 US CLO Outlook: Demand intact, but supply constrained",
+            "url": "https://pitchbook.com/news/articles/2027-us-clo-outlook-demand-intact-but-supply-constrained",
+            "published": "2026-12-16T17:18:28Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "BNP Paribas Exane Sees 23% Downside in Tesla Now That the SpaceX Deal Is Dead",
             "url": "https://www.tikr.com/blog/bnp-paribas-exane-sees-23-downside-in-tesla-now-that-the-spacex-deal-is-dead?ref=yahoofinance&tlnk=yf-261212-c7cmm7hr",
@@ -333,18 +339,12 @@
             "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-makes-10-8-142844407.html",
             "published": "2026-12-10T14:28:44Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Does BNP Paribas (ENXTPA:BNP) Look Fully Priced After Its Morocco Sale?",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/does-bnp-paribas-enxtpa-bnp-131543117.html",
-            "published": "2026-12-10T13:15:43Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "BRO",
-        "checked_at": "2026-12-16T16:18:29.339881+00:00",
+        "checked_at": "2026-12-16T19:29:28.049640+00:00",
         "events": [
           {
             "date": "2027-01-25",
@@ -354,6 +354,12 @@
           }
         ],
         "news": [
+          {
+            "title": "How Is Brown & Brown's Stock Performance Compared to Other Insurance Broker Stocks?",
+            "url": "https://www.barchart.com/story/news/9305999/how-is-brown-brown-s-stock-performance-compared-to-other-insurance-broker-stocks",
+            "published": "2026-12-16T10:41:37Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "3 Dividend Stocks That Turn Pest Control, Uniform Rentals and Insurance Into Retirement Income",
             "url": "https://247wallst.com/investing/2026/12/11/3-dividend-stocks-that-turn-pest-control-uniform-rentals-and-insurance-into-retirement-income/",
@@ -377,18 +383,12 @@
             "url": "https://finance.yahoo.com/video/salesforce-slides-13-weak-revenue-213041491.html",
             "published": "2026-12-02T21:30:41Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Why Is Aon (AON) Up 8% Since Last Earnings Report?",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/why-aon-aon-8-since-153012629.html",
-            "published": "2026-11-27T15:30:12Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "BSX",
-        "checked_at": "2026-12-16T16:18:29.380500+00:00",
+        "checked_at": "2026-12-16T19:29:28.103006+00:00",
         "events": [],
         "news": [
           {
@@ -425,7 +425,7 @@
       },
       {
         "ticker": "CPAY",
-        "checked_at": "2026-12-16T16:18:29.591169+00:00",
+        "checked_at": "2026-12-16T19:29:28.142709+00:00",
         "events": [],
         "news": [
           {
@@ -462,7 +462,7 @@
       },
       {
         "ticker": "CPRT",
-        "checked_at": "2026-12-16T16:18:29.648283+00:00",
+        "checked_at": "2026-12-16T19:29:28.195089+00:00",
         "events": [],
         "news": [
           {
@@ -499,7 +499,7 @@
       },
       {
         "ticker": "EQIX",
-        "checked_at": "2026-12-16T16:18:29.743902+00:00",
+        "checked_at": "2026-12-16T19:29:28.211806+00:00",
         "events": [],
         "news": [
           {
@@ -536,7 +536,7 @@
       },
       {
         "ticker": "GLE.PA",
-        "checked_at": "2026-12-16T16:18:29.758690+00:00",
+        "checked_at": "2026-12-16T19:29:28.231258+00:00",
         "events": [],
         "news": [
           {
@@ -573,44 +573,44 @@
       },
       {
         "ticker": "GOOGL",
-        "checked_at": "2026-12-16T16:18:29.958630+00:00",
+        "checked_at": "2026-12-16T19:29:28.263415+00:00",
         "events": [],
         "news": [
           {
             "title": "Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
             "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-google-pay-1-billion-154453529.html",
-            "published": "2026-12-16T16:06:24Z",
+            "published": "2026-12-16T19:11:29Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Oracle Stock Jumped 10% To $108. Its Last 10 Big Jumps All Faded. Will This One?",
-            "url": "https://www.trefis.com/stock/orcl/articles/635097/oracle-stock-jumped-10-to-108-its-last-10-big-jumps-all-faded-will-this-one/2026-12-16",
-            "published": "2026-12-16T15:54:47Z",
+            "title": "Tesla Applies For California Robotaxi Permit. The EV Giant Will Have To Do This.",
+            "url": "https://www.investors.com/news/tesla-robotaxi-california-robotaxi-cybercab-electric-vehicles-self-driving-cars/?src=A00220&yptr=yahoo",
+            "published": "2026-12-16T19:00:59Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Baird Just Cut Its Nebius Target From $200 to $110",
-            "url": "https://www.tikr.com/blog/nebius-stock-baird-downgrade-110-price-target?ref=yahoofinance&tlnk=yf-261216-8398phq7",
-            "published": "2026-12-16T15:48:16Z",
+            "title": "Google agrees to pay FTC $1 billion, let schools turn off AI mode for students",
+            "url": "https://finance.yahoo.com/markets/stocks/article/google-agrees-to-pay-ftc-1-billion-let-schools-turn-off-ai-mode-for-students-185945130.html",
+            "published": "2026-12-16T18:59:45Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Apple's lead over No. 2 Alphabet hits a record $1.7 trillion as AI giants stumble",
-            "url": "https://finance.yahoo.com/markets/article/apples-lead-over-no-2-alphabet-hits-a-record-17-trillion-as-ai-giants-stumble-151358995.html",
-            "published": "2026-12-16T15:13:58Z",
+            "title": "Consumers Don’t Care About Advertisers’ Silos: Google’s Ravi Viswanathan",
+            "url": "https://www.beet.tv/2026/12/consumers-dont-care-about-advertisers-silos-googles-ravi-viswanathan.html",
+            "published": "2026-12-16T18:59:36Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Can Alphabet Topple Apple's $5 Trillion Market Value by 2030?",
-            "url": "https://www.fool.com/investing/2026/12/16/can-alphabet-topple-apple-5-trillion-market-value-by-2030/",
-            "published": "2026-12-16T14:50:02Z",
+            "title": "Consumers Don’t Care About Advertisers’ Silos: Google’s Ravi Viswanathan",
+            "url": "https://www.beet.tv/2026/12/consumers-dont-care-about-advertisers-silos-googles-ravi-viswanathan.html",
+            "published": "2026-12-16T18:59:36Z",
             "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "INGA.AS",
-        "checked_at": "2026-12-16T16:18:30.014941+00:00",
+        "checked_at": "2026-12-16T19:29:28.282522+00:00",
         "events": [
           {
             "date": "2027-01-28",
@@ -620,6 +620,24 @@
           }
         ],
         "news": [
+          {
+            "title": "Iron Ore Hits a Four-Year Low With a Bigger Surplus Coming in 2027",
+            "url": "https://finance.yahoo.com/markets/commodities/articles/iron-ore-hits-four-low-173000066.html",
+            "published": "2026-12-16T17:30:00Z",
+            "status": "UNVERIFIED_LEAD"
+          },
+          {
+            "title": "European Equities Traded in the US as American Depositary Receipts Decline Wednesday",
+            "url": "https://finance.yahoo.com/markets/world-indices/articles/european-equities-traded-us-american-162708940.html",
+            "published": "2026-12-16T16:27:08Z",
+            "status": "UNVERIFIED_LEAD"
+          },
+          {
+            "title": "Beyond Wall Street: 5 European Bank Stocks Poised for Growth in 2027",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/beyond-wall-street-5-european-153900261.html",
+            "published": "2026-12-16T15:39:00Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "ING Groep (ENXTAM:INGA) Advanced Its Buyback, Is The Stock Still 19% Undervalued?",
             "url": "https://finance.yahoo.com/markets/stocks/articles/ing-groep-enxtam-inga-advanced-051152456.html",
@@ -631,30 +649,12 @@
             "url": "https://finance.yahoo.com/markets/stocks/articles/deposits-investments-europe-witnessing-lasting-205131282.html",
             "published": "2026-12-12T20:51:31Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Is ING Groep (ENXTAM:INGA) Still Reasonable on Earnings After Its 219% Run?",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/ing-groep-enxtam-inga-still-081402451.html",
-            "published": "2026-12-12T08:14:02Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "The WSJ Dollar Index Rises 0.46% This Week to 99.96",
-            "url": "https://www.wsj.com/finance/currencies/japan-might-tap-fed-facility-to-defend-yen-e9c942d6?siteid=yhoof2&yptr=yahoo",
-            "published": "2026-12-11T23:02:00Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "European Equities Traded in the US as American Depositary Receipts Fall in Friday Trading, Shed Over 3% for Week",
-            "url": "https://finance.yahoo.com/markets/world-indices/articles/european-equities-traded-us-american-161157356.html",
-            "published": "2026-12-11T16:11:57Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "MDLZ",
-        "checked_at": "2026-12-16T16:18:30.137570+00:00",
+        "checked_at": "2026-12-16T19:29:28.295052+00:00",
         "events": [],
         "news": [
           {
@@ -691,7 +691,7 @@
       },
       {
         "ticker": "PGR",
-        "checked_at": "2026-12-16T16:18:30.139202+00:00",
+        "checked_at": "2026-12-16T19:29:28.353102+00:00",
         "events": [
           {
             "date": "2027-01-27",
@@ -701,6 +701,18 @@
           }
         ],
         "news": [
+          {
+            "title": "ROOT's Idaho Launch Adds to Its Expanding Distribution Strategy",
+            "url": "https://finance.yahoo.com/healthcare/articles/roots-idaho-launch-adds-expanding-154700150.html",
+            "published": "2026-12-16T15:47:00Z",
+            "status": "UNVERIFIED_LEAD"
+          },
+          {
+            "title": "5 P&C Insurance Stocks to Watch Amid Rising Rates and Soft Pricing",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/5-p-c-insurance-stocks-152800874.html",
+            "published": "2026-12-16T15:28:00Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "Progressive to Expand Catastrophe Protection Through $125M Cat Bond (Revised)",
             "url": "https://finance.yahoo.com/markets/stocks/articles/progressive-expand-catastrophe-protection-125m-085000930.html",
@@ -718,24 +730,12 @@
             "url": "https://finance.yahoo.com/markets/stocks/articles/3-dividend-stocks-investors-watching-020737733.html",
             "published": "2026-12-13T02:07:37Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "4 Ultra-High-Yield Dividend Stocks That Could Pay Your Bills in 2027",
-            "url": "https://247wallst.com/investing/2026/12/11/4-ultra-high-yield-dividend-stocks-that-could-pay-your-bills-in-2027/",
-            "published": "2026-12-11T15:41:44Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "5 Dividend Stocks to Buy Amid Fed Rate Hikes & Market Volatility",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/5-dividend-stocks-buy-amid-121100864.html",
-            "published": "2026-12-10T12:11:00Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "SBAC",
-        "checked_at": "2026-12-16T16:18:30.160412+00:00",
+        "checked_at": "2026-12-16T19:29:28.490430+00:00",
         "events": [],
         "news": [
           {
@@ -772,7 +772,7 @@
       },
       {
         "ticker": "STE",
-        "checked_at": "2026-12-16T16:18:30.286899+00:00",
+        "checked_at": "2026-12-16T19:29:28.492573+00:00",
         "events": [],
         "news": [
           {
@@ -809,9 +809,15 @@
       },
       {
         "ticker": "TSN",
-        "checked_at": "2026-12-16T16:18:30.315560+00:00",
+        "checked_at": "2026-12-16T19:29:28.541241+00:00",
         "events": [],
         "news": [
+          {
+            "title": "Why Is Tyson (TSN) Down 0.4% Since Last Earnings Report?",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/why-tyson-tsn-down-0-153003908.html",
+            "published": "2026-12-16T15:30:03Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "Is Tyson Foods (TSN) Cheap Based On Future Cash Flow?",
             "url": "https://finance.yahoo.com/markets/stocks/articles/tyson-foods-tsn-cheap-based-011302434.html",
@@ -835,20 +841,20 @@
             "url": "https://finance.yahoo.com/markets/stocks/articles/unp-earns-multiple-customer-awards-155600035.html",
             "published": "2026-12-15T15:56:00Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Comcast upgraded, McCormick downgraded: Wall Street's top analyst calls",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-downgraded-block-upgraded-wall-134911563.html",
-            "published": "2026-12-15T14:35:52Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "TTWO",
-        "checked_at": "2026-12-16T16:18:30.466411+00:00",
+        "checked_at": "2026-12-16T19:29:28.542032+00:00",
         "events": [],
         "news": [
+          {
+            "title": "The “Existential” Threat to Netflix and Disney Is Clawing Viewers Back From GTA VI, per Julia Alexander",
+            "url": "https://www.tikr.com/blog/the-existential-threat-to-netflix-and-disney-is-clawing-viewers-back-from-gta-vi-per-julia-alexander?ref=yahoofinance&tlnk=yf-261216-rqhvpjr7",
+            "published": "2026-12-16T16:32:52Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "Analysts' Top S&P 500 Stocks to Buy Now",
             "url": "https://www.kiplinger.com/investing/analysts-top-sandp-500-stocks-to-buy-now",
@@ -872,18 +878,12 @@
             "url": "https://finance.yahoo.com/markets/stocks/articles/twos-game-pipeline-looks-strong-152900585.html",
             "published": "2026-12-15T15:29:00Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Five Years Of Sales Left Take-Two No Cash Over",
-            "url": "https://www.trefis.com/stock/ttwo/articles/634921/take-two-s-26-billion-in-sales-left-no-cash-over/2026-12-15",
-            "published": "2026-12-15T15:28:30Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "UCG.MI",
-        "checked_at": "2026-12-16T16:18:30.473178+00:00",
+        "checked_at": "2026-12-16T19:29:28.587136+00:00",
         "events": [],
         "news": [
           {
@@ -920,7 +920,7 @@
       },
       {
         "ticker": "VRSN",
-        "checked_at": "2026-12-16T16:18:30.525302+00:00",
+        "checked_at": "2026-12-16T19:29:28.702511+00:00",
         "events": [],
         "news": [
           {
@@ -957,9 +957,15 @@
       },
       {
         "ticker": "WELL",
-        "checked_at": "2026-12-16T16:18:30.648335+00:00",
+        "checked_at": "2026-12-16T19:29:28.731615+00:00",
         "events": [],
         "news": [
+          {
+            "title": "How a Roth IRA Could Protect Over $1,700 a Year in Dividends From These 2 Healthcare REITs",
+            "url": "https://247wallst.com/investing/2026/12/16/how-a-roth-ira-could-protect-over-1700-a-year-in-dividends-from-these-2-healthcare-reits/",
+            "published": "2026-12-16T18:27:19Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "Vinson & Elkins Advises Chiron Real Estate on $1.2B Portfolio Sale",
             "url": "https://finance.yahoo.com/real-estate/articles/vinson-elkins-advises-chiron-real-210443782.html",
@@ -983,18 +989,12 @@
             "url": "https://247wallst.com/investing/2026/12/06/3-healthcare-reits-that-could-save-roth-ira-investors-5715-a-year-in-taxes/",
             "published": "2026-12-06T13:17:57Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Host Hotels (HST) Up 4.2% Since Last Earnings Report: Can It Continue?",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/host-hotels-hst-4-2-153021882.html",
-            "published": "2026-12-04T15:30:21Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "WTW",
-        "checked_at": "2026-12-16T16:18:30.662204+00:00",
+        "checked_at": "2026-12-16T19:29:28.746484+00:00",
         "events": [],
         "news": [
           {
@@ -1031,7 +1031,7 @@
       },
       {
         "ticker": "YUM",
-        "checked_at": "2026-12-16T16:18:30.813306+00:00",
+        "checked_at": "2026-12-16T19:29:28.811723+00:00",
         "events": [],
         "news": [
           {
@@ -3243,5 +3243,5 @@
   "in_confirmed": 0,
   "approved_forecasts": 0,
   "source": "Frogbx/sp_500/data/latest.json + data/opportunities.json",
-  "published_at": "2026-12-16T16:19:08.387303+00:00"
+  "published_at": "2026-12-16T19:29:55.448556+00:00"
 }
