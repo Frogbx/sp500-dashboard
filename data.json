@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-12-17T03:20:27.328213+00:00",
+  "created_at": "2026-12-17T11:54:23.032386+00:00",
   "latest_bar": "2026-12-16",
   "fresh_count": 503,
   "reference_count": 503,
@@ -11,8 +11,8 @@
     "above_10": 6
   },
   "europe": {
-    "latest_bar": "2026-12-15",
-    "created_at": "2026-12-17T03:20:49.717245+00:00",
+    "latest_bar": "2026-12-16",
+    "created_at": "2026-12-17T11:54:41.084569+00:00",
     "reference_count": 43,
     "fresh_count": 43,
     "degraded": false,
@@ -21,126 +21,118 @@
         "ticker": "WKL.AS",
         "company": "Wolters Kluwer",
         "currency": "EUR",
-        "asof": "2026-12-15",
-        "close": 95.18,
-        "score": 83.28,
-        "rs20": 0.1093,
-        "relative_volume": 1.27,
-        "compression": 1.47,
-        "proximity": 0.0092,
-        "recent_max_gain_pct": 1.093,
-        "recent_5d_return_pct": 2.015,
-        "atr14": 1.988,
-        "trigger": 96.252,
-        "stop": 93.27,
-        "target": 101.222,
+        "asof": "2026-12-16",
+        "close": 94.44,
+        "score": 73.13,
+        "rs20": 0.1338,
+        "relative_volume": 0.99,
+        "compression": 1.45,
+        "proximity": 0.0248,
+        "recent_max_gain_pct": 1.001,
+        "recent_5d_return_pct": 0.127,
+        "atr14": 1.956,
+        "trigger": 96.974,
+        "stop": 94.039,
+        "target": 101.865,
         "eligible": true
       },
       {
         "ticker": "OR.PA",
         "company": "L'Oréal",
         "currency": "EUR",
-        "asof": "2026-12-15",
-        "close": 461.15,
-        "score": 75.51,
-        "rs20": 0.0634,
-        "relative_volume": 1.23,
-        "compression": 1.65,
-        "proximity": 0.0182,
+        "asof": "2026-12-16",
+        "close": 454.35,
+        "score": 63.93,
+        "rs20": 0.0568,
+        "relative_volume": 1.06,
+        "compression": 1.6,
+        "proximity": 0.0335,
         "recent_max_gain_pct": 0.765,
-        "recent_5d_return_pct": -0.796,
-        "atr14": 6.868,
+        "recent_5d_return_pct": -2.175,
+        "atr14": 7.075,
         "trigger": 470.489,
-        "stop": 460.187,
-        "target": 487.659,
-        "eligible": true
-      },
-      {
-        "ticker": "SAN.PA",
-        "company": "Sanofi",
-        "currency": "EUR",
-        "asof": "2026-12-15",
-        "close": 98.72,
-        "score": 72.02,
-        "rs20": 0.1707,
-        "relative_volume": 0.73,
-        "compression": 2.96,
-        "proximity": 0.0369,
-        "recent_max_gain_pct": 1.059,
-        "recent_5d_return_pct": -0.111,
-        "atr14": 2.644,
-        "trigger": 102.565,
-        "stop": 98.599,
-        "target": 109.174,
-        "eligible": true
-      },
-      {
-        "ticker": "AIR.PA",
-        "company": "Airbus",
-        "currency": "EUR",
-        "asof": "2026-12-15",
-        "close": 200.1,
-        "score": 48.4,
-        "rs20": 0.0252,
-        "relative_volume": 1.03,
-        "compression": 0.8,
-        "proximity": 0.0245,
-        "recent_max_gain_pct": 2.5,
-        "recent_5d_return_pct": 1.687,
-        "atr14": 5.321,
-        "trigger": 205.41,
-        "stop": 197.428,
-        "target": 218.714,
+        "stop": 459.877,
+        "target": 488.177,
         "eligible": true
       }
     ],
     "strategy_watch": {
-      "PULLBACK": [
+      "MEAN_REVERSION": [
         {
-          "ticker": "HEIA.AS",
-          "company": "Heineken",
+          "ticker": "AGS.BR",
+          "company": "Ageas",
           "currency": "EUR",
-          "strategy": "PULLBACK",
-          "reason": "Repli en tendance haussière; confirmation au-dessus du dernier haut",
-          "close": 85.22,
-          "trigger": 85.886,
-          "stop": 84.279,
-          "target": 88.56,
-          "rr_gross": 1.66,
-          "rvol": 1.28,
-          "rs20": 0.0413,
+          "strategy": "MEAN_REVERSION",
+          "reason": "Rebond après écart négatif à la moyenne 20j",
+          "close": 72.7,
+          "trigger": 72.773,
+          "stop": 71.557,
+          "target": 75.468,
+          "rr_gross": 2.22,
+          "rvol": 1.24,
+          "rs20": -0.0049,
           "status": "RESEARCH_NOT_APPROVED"
-        },
+        }
+      ],
+      "PULLBACK": [
         {
           "ticker": "UCB.BR",
           "company": "UCB",
           "currency": "EUR",
           "strategy": "PULLBACK",
           "reason": "Repli en tendance haussière; confirmation au-dessus du dernier haut",
-          "close": 292.3,
-          "trigger": 296.997,
-          "stop": 286.536,
+          "close": 291.9,
+          "trigger": 292.192,
+          "stop": 286.091,
           "target": 313.0,
-          "rr_gross": 1.53,
-          "rvol": 1.04,
-          "rs20": 0.0494,
+          "rr_gross": 3.41,
+          "rvol": 1.01,
+          "rs20": 0.0551,
           "status": "RESEARCH_NOT_APPROVED"
-        }
-      ],
-      "RELATIVE_STRENGTH": [
+        },
         {
-          "ticker": "AIR.PA",
-          "company": "Airbus",
+          "ticker": "HEIA.AS",
+          "company": "Heineken",
           "currency": "EUR",
-          "strategy": "RELATIVE_STRENGTH",
-          "reason": "Surperformance récente en accélération",
-          "close": 200.1,
-          "trigger": 200.801,
-          "stop": 194.779,
-          "target": 211.443,
-          "rr_gross": 1.77,
-          "rvol": 1.03,
-          "rs20": 0.0252,
+          "strategy": "PULLBACK",
+          "reason": "Repli en tendance haussière; confirmation au-dessus du dernier haut",
+          "close": 84.52,
+          "trigger": 85.085,
+          "stop": 83.608,
+          "target": 88.56,
+          "rr_gross": 2.35,
+          "rvol": 1.05,
+          "rs20": 0.0355,
+          "status": "RESEARCH_NOT_APPROVED"
+        },
+        {
+          "ticker": "CS.PA",
+          "company": "AXA",
+          "currency": "EUR",
+          "strategy": "PULLBACK",
+          "reason": "Repli en tendance haussière; confirmation au-dessus du dernier haut",
+          "close": 45.96,
+          "trigger": 46.256,
+          "stop": 45.417,
+          "target": 47.94,
+          "rr_gross": 2.01,
+          "rvol": 1.36,
+          "rs20": 0.0365,
+          "status": "RESEARCH_NOT_APPROVED"
+        },
+        {
+          "ticker": "MUV2.DE",
+          "company": "Munich Re",
+          "currency": "EUR",
+          "strategy": "PULLBACK",
+          "reason": "Repli en tendance haussière; confirmation au-dessus du dernier haut",
+          "close": 571.4,
+          "trigger": 574.974,
+          "stop": 563.761,
+          "target": 591.8,
+          "rr_gross": 1.5,
+          "rvol": 1.0,
+          "rs20": 0.013,
           "status": "RESEARCH_NOT_APPROVED"
         }
       ]
@@ -148,17 +140,17 @@
     "universe": "43-stock pilot BE/NL/FR/DE/IT (not STOXX Europe 600)"
   },
   "catalyst_leads": {
-    "created_at": "2026-12-17T03:20:35.620376+00:00",
+    "created_at": "2026-12-17T11:54:29.856138+00:00",
     "results": [
       {
         "ticker": "A",
-        "checked_at": "2026-12-17T03:20:32.364878+00:00",
+        "checked_at": "2026-12-17T11:54:27.368418+00:00",
         "events": [],
         "news": [
           {
             "title": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
             "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-ai-stocks-micron-earnings-lutnick-testimony-tesla-california/?src=A00220&yptr=yahoo",
-            "published": "2026-12-17T03:09:31Z",
+            "published": "2026-12-17T11:48:57Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
@@ -189,7 +181,7 @@
       },
       {
         "ticker": "ACA.PA",
-        "checked_at": "2026-12-17T03:20:32.365220+00:00",
+        "checked_at": "2026-12-17T11:54:27.368721+00:00",
         "events": [],
         "news": [
           {
@@ -226,7 +218,7 @@
       },
       {
         "ticker": "ACGL",
-        "checked_at": "2026-12-17T03:20:32.365978+00:00",
+        "checked_at": "2026-12-17T11:54:27.369520+00:00",
         "events": [],
         "news": [
           {
@@ -263,7 +255,7 @@
       },
       {
         "ticker": "AIZ",
-        "checked_at": "2026-12-17T03:20:32.366375+00:00",
+        "checked_at": "2026-12-17T11:54:27.369754+00:00",
         "events": [],
         "news": [
           {
@@ -300,7 +292,7 @@
       },
       {
         "ticker": "ALLE",
-        "checked_at": "2026-12-17T03:20:33.094641+00:00",
+        "checked_at": "2026-12-17T11:54:27.850698+00:00",
         "events": [],
         "news": [
           {
@@ -337,9 +329,21 @@
       },
       {
         "ticker": "BNP.PA",
-        "checked_at": "2026-12-17T03:20:33.113623+00:00",
+        "checked_at": "2026-12-17T11:54:27.905957+00:00",
         "events": [],
         "news": [
+          {
+            "title": "3 Eurozone Bank Stocks Facing A New ECB Rate Test",
+            "url": "https://finance.yahoo.com/economy/policy/articles/3-eurozone-bank-stocks-facing-091022559.html",
+            "published": "2026-12-17T09:10:22Z",
+            "status": "UNVERIFIED_LEAD"
+          },
+          {
+            "title": "Why This Analyst Is Betting on SpaceX Stock Falling 32% from Here",
+            "url": "https://www.barchart.com/story/news/9319212/why-this-analyst-is-betting-on-spacex-stock-falling-32-from-here",
+            "published": "2026-12-16T22:20:06Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "2027 US CLO Outlook: Demand intact, but supply constrained",
             "url": "https://pitchbook.com/news/articles/2027-us-clo-outlook-demand-intact-but-supply-constrained",
@@ -357,61 +361,49 @@
             "url": "https://247wallst.com/investing/2026/12/11/massive-call-options-says-wells-fargos-ken-gawrelski-of-teslas-robotaxi-and-humanoid-robot-bets-tesla-stock-is-down-23-this-year-after-the-spacex-merger-fell-apart/",
             "published": "2026-12-11T15:04:26Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Musk: Starship Launches From Cape Canaveral “Next Month.” BNP Paribas Says Wall Street Is Too Optimistic. Who’s Right?",
-            "url": "https://www.tikr.com/blog/musk-starship-launches-from-cape-canaveral-next-month-bnp-paribas-says-wall-street-is-too-optimistic-whos-right?ref=yahoofinance&tlnk=yf-261210-g5vfx386",
-            "published": "2026-12-10T22:12:40Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Cathie Wood makes a $10.8 million bet on AMD as she trims Nvidia",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-makes-10-8-142844407.html",
-            "published": "2026-12-10T14:28:44Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "BRK.B",
-        "checked_at": "2026-12-17T03:20:33.142811+00:00",
+        "checked_at": "2026-12-17T11:54:27.968431+00:00",
         "events": [],
         "news": [
+          {
+            "title": "Warren Buffett, Alan Greenspan, and 4 Other Notables We Lost This Year",
+            "url": "https://www.barrons.com/articles/warren-buffett-alan-greenspan-died-this-year-78878fc2?siteid=yhoof2&yptr=yahoo",
+            "published": "2026-12-17T11:00:00Z",
+            "status": "UNVERIFIED_LEAD"
+          },
+          {
+            "title": "Berkshire Hathaway Stock Gained 26% While the S&P 500 Lost Nearly Half Its Value From 2000 to 2002. Can It Hold Up Like That Again?",
+            "url": "https://www.fool.com/investing/2026/12/17/berkshire-hathaway-stock-gained-26-while-the-sp-500-lost-nearly-half-its-value-from-2000-to-2002-can-it-hold-up-like-that-again/",
+            "published": "2026-12-17T10:20:02Z",
+            "status": "UNVERIFIED_LEAD"
+          },
+          {
+            "title": "Elon Musk Recalls Berkshire Legend Charlie Munger Calling Tesla A ‘Dumb Idea’ — And The BYD Bet He Never Mentioned",
+            "url": "https://stocktwits.com/news-articles/markets/equity/elon-musk-recalls-berkshire-legend-charlie-munger-calling-tesla-dumb-idea-and-the-byd-bet-he-never-mentioned/cNdca1vRacC",
+            "published": "2026-12-17T09:22:25Z",
+            "status": "UNVERIFIED_LEAD"
+          },
+          {
+            "title": "Zacks Industry Outlook Highlights Berkshire Hathaway, Chubb, Progressive, Travelers Companies and Allstate",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-industry-outlook-highlights-berkshire-092100508.html",
+            "published": "2026-12-17T09:21:00Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "4 Financial Stocks to Buy That Are Up More Than 10% Since the Stock Market Peaked in October",
             "url": "https://www.fool.com/investing/2026/12/16/4-financial-stocks-to-buy-that-are-up-more-than-10-since-the-stock-market-peaked-in-october/",
             "published": "2026-12-17T01:20:02Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Berkshire Hathaway Spent $8.5 Billion on This Homebuilder Stock. Then It Doubled Down on Another.",
-            "url": "https://www.fool.com/investing/2026/12/16/berkshire-hathaway-spent-usd8-5-billion-on-this-homebuilder-stock-then-it-doubled-down-on-another/",
-            "published": "2026-12-16T22:50:02Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Warren Buffett Built a Lifetime of Wealth Using Compound Earnings. Here's How Investors Can Do the Same.",
-            "url": "https://www.fool.com/investing/2026/12/16/warren-buffett-built-a-lifetime-of-wealth-using-compound-earnings-heres-how-investors-can-do-the-same/",
-            "published": "2026-12-16T22:50:02Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Stocks Are Down Nearly 9% in a Month and Wes Moss Explains Why Investors Need ‘Dry Powder’",
-            "url": "https://247wallst.com/investing/2026/12/16/stocks-are-down-nearly-9-in-a-month-and-wes-moss-explains-why-investors-need-dry-powder/",
-            "published": "2026-12-16T22:07:46Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Berkshire Hathaway (BRK.A) Collected A $212 Million Dividend From A Core Holding",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-brk-collected-212-191056478.html",
-            "published": "2026-12-16T19:10:56Z",
             "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "BRO",
-        "checked_at": "2026-12-17T03:20:33.167232+00:00",
+        "checked_at": "2026-12-17T11:54:27.969291+00:00",
         "events": [
           {
             "date": "2027-01-25",
@@ -455,7 +447,7 @@
       },
       {
         "ticker": "CCI",
-        "checked_at": "2026-12-17T03:20:33.289342+00:00",
+        "checked_at": "2026-12-17T11:54:28.184251+00:00",
         "events": [],
         "news": [
           {
@@ -492,13 +484,25 @@
       },
       {
         "ticker": "COST",
-        "checked_at": "2026-12-17T03:20:33.398821+00:00",
+        "checked_at": "2026-12-17T11:54:28.234187+00:00",
         "events": [],
         "news": [
+          {
+            "title": "Costco's Earnings Jumped 26%. Is the Stock a Buy Before 2027?",
+            "url": "https://www.fool.com/investing/2026/12/17/costcos-earnings-jumped-26-is-the-stock-a-buy-before-2027/",
+            "published": "2026-12-17T08:38:02Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "Costco (COST) Stock Looks Overvalued Following Its 101% Run",
             "url": "https://finance.yahoo.com/markets/stocks/articles/costco-cost-stock-looks-overvalued-191232170.html",
             "published": "2026-12-16T19:12:32Z",
+            "status": "UNVERIFIED_LEAD"
+          },
+          {
+            "title": "Will the Market Bottom by Christmas—or Is Another Wave of Selling Ahead?",
+            "url": "https://www.marketbeat.com/articles/market-bottom-by-christmas-the-fed-oracle-and-cybersecurity-stocks-hold-the-clues/?utm_source=yahoofinance&utm_medium=yahoofinance",
+            "published": "2026-12-16T18:00:00Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
@@ -512,24 +516,12 @@
             "url": "https://finance.yahoo.com/markets/stocks/articles/costco-wins-big-gas-customers-173005259.html",
             "published": "2026-12-16T17:30:05Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "How Investors Should Play Costco Stock After Its Q1 Earnings Report",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/investors-play-costco-stock-q1-151400957.html",
-            "published": "2026-12-16T15:14:00Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Costco's Digital Sales Surge 19.6%: Can AI Sustain the Momentum?",
-            "url": "https://finance.yahoo.com/technology/ai/articles/costcos-digital-sales-surge-19-150100492.html",
-            "published": "2026-12-16T15:01:00Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "CPAY",
-        "checked_at": "2026-12-17T03:20:33.435033+00:00",
+        "checked_at": "2026-12-17T11:54:28.259210+00:00",
         "events": [],
         "news": [
           {
@@ -566,7 +558,7 @@
       },
       {
         "ticker": "DD",
-        "checked_at": "2026-12-17T03:20:33.498865+00:00",
+        "checked_at": "2026-12-17T11:54:28.329953+00:00",
         "events": [],
         "news": [
           {
@@ -603,7 +595,7 @@
       },
       {
         "ticker": "DHR",
-        "checked_at": "2026-12-17T03:20:33.641844+00:00",
+        "checked_at": "2026-12-17T11:54:28.481079+00:00",
         "events": [
           {
             "date": "2027-01-27",
@@ -647,7 +639,7 @@
       },
       {
         "ticker": "DPZ",
-        "checked_at": "2026-12-17T03:20:33.643833+00:00",
+        "checked_at": "2026-12-17T11:54:28.504657+00:00",
         "events": [],
         "news": [
           {
@@ -684,7 +676,7 @@
       },
       {
         "ticker": "ES",
-        "checked_at": "2026-12-17T03:20:33.807888+00:00",
+        "checked_at": "2026-12-17T11:54:28.609980+00:00",
         "events": [],
         "news": [
           {
@@ -721,7 +713,7 @@
       },
       {
         "ticker": "EW",
-        "checked_at": "2026-12-17T03:20:33.883243+00:00",
+        "checked_at": "2026-12-17T11:54:28.663445+00:00",
         "events": [],
         "news": [
           {
@@ -758,7 +750,7 @@
       },
       {
         "ticker": "GILD",
-        "checked_at": "2026-12-17T03:20:33.961599+00:00",
+        "checked_at": "2026-12-17T11:54:28.708865+00:00",
         "events": [],
         "news": [
           {
@@ -795,7 +787,7 @@
       },
       {
         "ticker": "GLE.PA",
-        "checked_at": "2026-12-17T03:20:34.145169+00:00",
+        "checked_at": "2026-12-17T11:54:28.812886+00:00",
         "events": [],
         "news": [
           {
@@ -832,44 +824,44 @@
       },
       {
         "ticker": "GOOGL",
-        "checked_at": "2026-12-17T03:20:34.146691+00:00",
+        "checked_at": "2026-12-17T11:54:28.846974+00:00",
         "events": [],
         "news": [
           {
-            "title": "Amazon, Microsoft Join Google, Meta In Trump’s AI Safety Pact: What It Means For Big Tech",
-            "url": "https://stocktwits.com/news-articles/markets/equity/amazon-microsoft-join-google-meta-in-trump-s-ai-safety-pact-what-it-means-for-big-tech/cNdcG9KRacB",
-            "published": "2026-12-17T02:22:03Z",
+            "title": "What Anthropic's $121 Billion Bill Means For Google Stock",
+            "url": "https://www.trefis.com/stock/googl/articles/635791/what-anthropic-s-121-billion-bill-means-for-google-stock/2026-12-17",
+            "published": "2026-12-17T11:36:51Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "How Investors May Respond To Google (GOOGL) FTC Privacy Settlement",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/investors-may-respond-google-googl-021108586.html",
-            "published": "2026-12-17T02:11:08Z",
+            "title": "NVDA Halts China Shipments: How Much Revenue At Risk?",
+            "url": "https://www.trefis.com/stock/nvda/articles/635672/nvda-halts-china-shipments-how-much-revenue-at-risk/2026-12-17",
+            "published": "2026-12-17T11:21:40Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "‘I have Agreed to Allow’: Amazon, Microsoft Get Trump’s Nod to Sign ‘Historic’ White House Super Intelligence Accord",
-            "url": "https://finance.yahoo.com/technology/ai/articles/agreed-allow-amazon-microsoft-trump-013532974.html",
-            "published": "2026-12-17T01:35:32Z",
+            "title": "Sustainable tech funding rebounds as investors make fewer, bigger bets",
+            "url": "https://www.yahoo.com/news/articles/sustainable-tech-funding-rebounds-investors-110933428.html",
+            "published": "2026-12-17T11:09:33Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Google Locks In 519K SF In San Francisco Financial District Office Complex",
-            "url": "https://www.bisnow.com/news/san-francisco/office/google-locks-in-519k-sf-in-financial-district-office-complex",
-            "published": "2026-12-17T01:21:36Z",
+            "title": "Apollo's $44B SpaceX deal and the 'anti-AI trade': Reed Rayman",
+            "url": "https://finance.yahoo.com/video/apollos-44b-spacex-deal-anti-110000618.html",
+            "published": "2026-12-17T11:00:00Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "This Wall Street Analyst's Top 3 Picks for 2027 Are Too Good to Ignore. I'd Be Buying All 3 of These AI Stock Right Now",
-            "url": "https://www.fool.com/investing/2026/12/16/this-wall-street-analyst-s-top-3-picks-for-2027-are-too-good-to-ignore-i-d-be-buying-all-3-of-these-ai-stock-right-now/",
-            "published": "2026-12-16T23:20:02Z",
+            "title": "Google's new agent may cannibalize its business. But it has a good reason not to care.",
+            "url": "https://finance.yahoo.com/technology/article/googles-new-agent-may-cannibalize-its-business-but-it-has-a-good-reason-not-to-care-110000263.html",
+            "published": "2026-12-17T11:00:00Z",
             "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "INGA.AS",
-        "checked_at": "2026-12-17T03:20:34.185875+00:00",
+        "checked_at": "2026-12-17T11:54:28.911897+00:00",
         "events": [
           {
             "date": "2027-01-28",
@@ -879,6 +871,18 @@
           }
         ],
         "news": [
+          {
+            "title": "Potential BOE Rate Hike Could Provide Limited Support to Sterling",
+            "url": "https://www.wsj.com/finance/currencies/yen-consolidates-as-bojs-two-day-meeting-kicks-off-0a945f6c?siteid=yhoof2&yptr=yahoo",
+            "published": "2026-12-17T10:28:00Z",
+            "status": "UNVERIFIED_LEAD"
+          },
+          {
+            "title": "The Zacks Analyst Blog Highlights Barclays, UBS Group, ING Group, Banco Santander and Deutsche Bank",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-barclays-092000115.html",
+            "published": "2026-12-17T09:20:00Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "Iron Ore Hits a Four-Year Low With a Bigger Surplus Coming in 2027",
             "url": "https://finance.yahoo.com/markets/commodities/articles/iron-ore-hits-four-low-173000066.html",
@@ -896,24 +900,12 @@
             "url": "https://finance.yahoo.com/markets/stocks/articles/beyond-wall-street-5-european-153900261.html",
             "published": "2026-12-16T15:39:00Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "ING Groep (ENXTAM:INGA) Advanced Its Buyback, Is The Stock Still 19% Undervalued?",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/ing-groep-enxtam-inga-advanced-051152456.html",
-            "published": "2026-12-16T05:11:52Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "From deposits to investments: Is Europe witnessing a lasting shift?",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/deposits-investments-europe-witnessing-lasting-205131282.html",
-            "published": "2026-12-12T20:51:31Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "KIM",
-        "checked_at": "2026-12-17T03:20:34.211881+00:00",
+        "checked_at": "2026-12-17T11:54:28.946505+00:00",
         "events": [],
         "news": [
           {
@@ -950,7 +942,7 @@
       },
       {
         "ticker": "LYV",
-        "checked_at": "2026-12-17T03:20:34.327727+00:00",
+        "checked_at": "2026-12-17T11:54:28.982790+00:00",
         "events": [],
         "news": [
           {
@@ -987,7 +979,7 @@
       },
       {
         "ticker": "SN",
-        "checked_at": "2026-12-17T03:20:34.516738+00:00",
+        "checked_at": "2026-12-17T11:54:29.090321+00:00",
         "events": [],
         "news": [
           {
@@ -1024,7 +1016,7 @@
       },
       {
         "ticker": "SWK",
-        "checked_at": "2026-12-17T03:20:34.612413+00:00",
+        "checked_at": "2026-12-17T11:54:29.145482+00:00",
         "events": [],
         "news": [
           {
@@ -1061,7 +1053,7 @@
       },
       {
         "ticker": "T",
-        "checked_at": "2026-12-17T03:20:34.659763+00:00",
+        "checked_at": "2026-12-17T11:54:29.184414+00:00",
         "events": [
           {
             "date": "2027-01-27",
@@ -1105,7 +1097,7 @@
       },
       {
         "ticker": "TJX",
-        "checked_at": "2026-12-17T03:20:34.752946+00:00",
+        "checked_at": "2026-12-17T11:54:29.210163+00:00",
         "events": [],
         "news": [
           {
@@ -1142,9 +1134,15 @@
       },
       {
         "ticker": "TTWO",
-        "checked_at": "2026-12-17T03:20:34.907396+00:00",
+        "checked_at": "2026-12-17T11:54:29.332366+00:00",
         "events": [],
         "news": [
+          {
+            "title": "Take Two Interactive Software (TTWO) Stock May Be Near Fair Value As BioShock Plans Expand",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-software-ttwo-stock-090914534.html",
+            "published": "2026-12-17T09:09:14Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "Take-Two Interactive (TTWO) Stock Dips While Market Gains: Key Facts",
             "url": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-ttwo-stock-dips-214506097.html",
@@ -1168,20 +1166,20 @@
             "url": "https://www.tikr.com/blog/the-existential-threat-to-netflix-and-disney-is-clawing-viewers-back-from-gta-vi-per-julia-alexander?ref=yahoofinance&tlnk=yf-261216-rqhvpjr7",
             "published": "2026-12-16T16:32:52Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Analysts' Top S&P 500 Stocks to Buy Now",
-            "url": "https://www.kiplinger.com/investing/analysts-top-sandp-500-stocks-to-buy-now",
-            "published": "2026-12-16T13:31:10Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "UCG.MI",
-        "checked_at": "2026-12-17T03:20:34.947512+00:00",
+        "checked_at": "2026-12-17T11:54:29.440146+00:00",
         "events": [],
         "news": [
+          {
+            "title": "3 Eurozone Bank Stocks Facing A New ECB Rate Test",
+            "url": "https://finance.yahoo.com/economy/policy/articles/3-eurozone-bank-stocks-facing-091022559.html",
+            "published": "2026-12-17T09:10:22Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "Can the UniCredit-Commerzbank deal create the first successful pan-European bank?",
             "url": "https://finance.yahoo.com/economy/policy/articles/unicredit-commerzbank-deal-create-first-124557126.html",
@@ -1205,18 +1203,12 @@
             "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-amid-wall-street-optimism-fed-rate-hike-expectations-78a22b93?siteid=yhoof2&yptr=yahoo",
             "published": "2026-12-01T20:03:00Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "EIB, UniCredit agree to mobilise $1.75bn for European wind energy",
-            "url": "https://www.power-technology.com/news/eib-unicredit-1-75bn-european-wind-energy/",
-            "published": "2026-11-30T08:01:20Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "VMRK",
-        "checked_at": "2026-12-17T03:20:35.002249+00:00",
+        "checked_at": "2026-12-17T11:54:29.462528+00:00",
         "events": [],
         "news": [
           {
@@ -1253,7 +1245,7 @@
       },
       {
         "ticker": "VRSN",
-        "checked_at": "2026-12-17T03:20:35.081777+00:00",
+        "checked_at": "2026-12-17T11:54:29.474965+00:00",
         "events": [],
         "news": [
           {
@@ -1290,7 +1282,7 @@
       },
       {
         "ticker": "WAT",
-        "checked_at": "2026-12-17T03:20:35.220688+00:00",
+        "checked_at": "2026-12-17T11:54:29.532724+00:00",
         "events": [],
         "news": [
           {
@@ -1327,7 +1319,7 @@
       },
       {
         "ticker": "WELL",
-        "checked_at": "2026-12-17T03:20:35.271469+00:00",
+        "checked_at": "2026-12-17T11:54:29.594662+00:00",
         "events": [],
         "news": [
           {
@@ -3875,5 +3867,5 @@
   "in_confirmed": 0,
   "approved_forecasts": 0,
   "source": "Frogbx/sp_500/data/latest.json + data/opportunities.json",
-  "published_at": "2026-12-17T11:38:16.406600+00:00"
+  "published_at": "2026-12-17T11:54:57.419324+00:00"
 }
