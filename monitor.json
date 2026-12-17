@@ -1,5 +1,5 @@
 {
-  "time_utc": "2026-12-16T21:34:41.833067+00:00",
+  "time_utc": "2026-12-17T01:54:35.804883+00:00",
   "watch_total": null,
   "watch_bars_verified": null,
   "user_positions_count": null,
@@ -11,12 +11,12 @@
   "result": "market_closed",
   "in_test_count": null,
   "fx": {
-    "eur_per_usd": 0.9369999766349792,
-    "observed_at": "2026-12-16T21:30:00+00:00",
+    "eur_per_usd": 0.9365000128746033,
+    "observed_at": "2026-12-17T01:45:00+00:00",
     "source": "Yahoo Finance USDEUR=X"
   },
   "asof": null,
   "scan_created_at": null,
   "observations": [],
-  "published_at": "2026-12-16T21:34:42.457753+00:00"
+  "published_at": "2026-12-17T01:54:36.413750+00:00"
 }
