@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-12-17T11:54:23.032386+00:00",
+  "created_at": "2026-12-17T15:50:33.287588+00:00",
   "latest_bar": "2026-12-16",
   "fresh_count": 503,
   "reference_count": 503,
@@ -12,7 +12,7 @@
   },
   "europe": {
     "latest_bar": "2026-12-16",
-    "created_at": "2026-12-17T11:54:41.084569+00:00",
+    "created_at": "2026-12-17T15:50:49.741725+00:00",
     "reference_count": 43,
     "fresh_count": 43,
     "degraded": false,
@@ -140,17 +140,17 @@
     "universe": "43-stock pilot BE/NL/FR/DE/IT (not STOXX Europe 600)"
   },
   "catalyst_leads": {
-    "created_at": "2026-12-17T11:54:29.856138+00:00",
+    "created_at": "2026-12-17T15:50:39.746796+00:00",
     "results": [
       {
         "ticker": "A",
-        "checked_at": "2026-12-17T11:54:27.368418+00:00",
+        "checked_at": "2026-12-17T15:50:37.422396+00:00",
         "events": [],
         "news": [
           {
             "title": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
             "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-ai-stocks-micron-earnings-lutnick-testimony-tesla-california/?src=A00220&yptr=yahoo",
-            "published": "2026-12-17T11:48:57Z",
+            "published": "2026-12-17T13:12:28Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
@@ -181,7 +181,7 @@
       },
       {
         "ticker": "ACA.PA",
-        "checked_at": "2026-12-17T11:54:27.368721+00:00",
+        "checked_at": "2026-12-17T15:50:37.423197+00:00",
         "events": [],
         "news": [
           {
@@ -218,7 +218,7 @@
       },
       {
         "ticker": "ACGL",
-        "checked_at": "2026-12-17T11:54:27.369520+00:00",
+        "checked_at": "2026-12-17T15:50:37.423771+00:00",
         "events": [],
         "news": [
           {
@@ -255,7 +255,7 @@
       },
       {
         "ticker": "AIZ",
-        "checked_at": "2026-12-17T11:54:27.369754+00:00",
+        "checked_at": "2026-12-17T15:50:37.424108+00:00",
         "events": [],
         "news": [
           {
@@ -292,7 +292,7 @@
       },
       {
         "ticker": "ALLE",
-        "checked_at": "2026-12-17T11:54:27.850698+00:00",
+        "checked_at": "2026-12-17T15:50:37.621387+00:00",
         "events": [],
         "news": [
           {
@@ -329,7 +329,7 @@
       },
       {
         "ticker": "BNP.PA",
-        "checked_at": "2026-12-17T11:54:27.905957+00:00",
+        "checked_at": "2026-12-17T15:50:37.708177+00:00",
         "events": [],
         "news": [
           {
@@ -366,7 +366,7 @@
       },
       {
         "ticker": "BRK.B",
-        "checked_at": "2026-12-17T11:54:27.968431+00:00",
+        "checked_at": "2026-12-17T15:50:37.776489+00:00",
         "events": [],
         "news": [
           {
@@ -403,7 +403,7 @@
       },
       {
         "ticker": "BRO",
-        "checked_at": "2026-12-17T11:54:27.969291+00:00",
+        "checked_at": "2026-12-17T15:50:37.802523+00:00",
         "events": [
           {
             "date": "2027-01-25",
@@ -447,9 +447,15 @@
       },
       {
         "ticker": "CCI",
-        "checked_at": "2026-12-17T11:54:28.184251+00:00",
+        "checked_at": "2026-12-17T15:50:37.818689+00:00",
         "events": [],
         "news": [
+          {
+            "title": "XLRE Holds $121,000 Of Welltower In Each $1 Million",
+            "url": "https://www.trefis.com/stock/xlre/articles/635551/121-000-of-each-1-million-in-xlre-is-one-stock-what-if-it-falls-41-again/2026-12-17",
+            "published": "2026-12-17T13:29:38Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "Crown Castle on the Rival Threat: “The Short Answer Is No.” Tower Bears, Take Note",
             "url": "https://www.tikr.com/blog/crown-castle-on-the-rival-threat-the-short-answer-is-no-tower-bears-take-note?ref=yahoofinance&tlnk=yf-261210-66pm754p",
@@ -473,55 +479,49 @@
             "url": "https://www.marketbeat.com/instant-alerts/event-crown-castle-sees-tower-growth-catalysts-in-spectrum-and-edge-computing-trials-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance",
             "published": "2026-12-08T08:12:16Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Starlink Looms Over T-Mobile. Crown Castle Gets 42% of Its Tower Rent From the Carrier",
-            "url": "https://www.tikr.com/blog/starlink-looms-over-t-mobile-crown-castle-gets-42-of-its-tower-rent-from-the-carrier?ref=yahoofinance&tlnk=yf-261207-pc7rffmp",
-            "published": "2026-12-07T22:53:31Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "COST",
-        "checked_at": "2026-12-17T11:54:28.234187+00:00",
+        "checked_at": "2026-12-17T15:50:37.859445+00:00",
         "events": [],
         "news": [
+          {
+            "title": "Missed Out On Costain Group (LSE:COST)'s Run? Here's The Bet Holders Made",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/missed-costain-group-lse-cost-151329057.html",
+            "published": "2026-12-17T15:13:29Z",
+            "status": "UNVERIFIED_LEAD"
+          },
+          {
+            "title": "Why Costco Stock Beat McDonald's, 289% To 69%",
+            "url": "https://www.trefis.com/stock/cost/articles/635454/why-costco-stock-beat-mcdonald-s-289-to-69/2026-12-17",
+            "published": "2026-12-17T13:57:03Z",
+            "status": "UNVERIFIED_LEAD"
+          },
+          {
+            "title": "Investing in Costco (COST)? Don't Miss Assessing Its International Revenue Trends",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/investing-costco-cost-dont-miss-131513947.html",
+            "published": "2026-12-17T13:15:13Z",
+            "status": "UNVERIFIED_LEAD"
+          },
+          {
+            "title": "Costco's Earnings Jumped 26%. Is the Stock a Buy Before 2027?",
+            "url": "https://www.fool.com/investing/2026/12/17/costcos-earnings-jumped-26-is-the-stock-a-buy-before-2027/",
+            "published": "2026-12-17T12:50:02Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "Costco's Earnings Jumped 26%. Is the Stock a Buy Before 2027?",
             "url": "https://www.fool.com/investing/2026/12/17/costcos-earnings-jumped-26-is-the-stock-a-buy-before-2027/",
             "published": "2026-12-17T08:38:02Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Costco (COST) Stock Looks Overvalued Following Its 101% Run",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/costco-cost-stock-looks-overvalued-191232170.html",
-            "published": "2026-12-16T19:12:32Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Will the Market Bottom by Christmas—or Is Another Wave of Selling Ahead?",
-            "url": "https://www.marketbeat.com/articles/market-bottom-by-christmas-the-fed-oracle-and-cybersecurity-stocks-hold-the-clues/?utm_source=yahoofinance&utm_medium=yahoofinance",
-            "published": "2026-12-16T18:00:00Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Costco tests 2 checkout changes to speed up lines",
-            "url": "https://www.thestreet.com/retail/costco-tests-pre-scanning-prepaid-kiosks-checkout-changes-to-speed-up-lines",
-            "published": "2026-12-16T17:47:00Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Costco Wins Big From Gas Customers and Doomsday Preppers: How Toilet Paper, Bottled Water Help Retailer",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/costco-wins-big-gas-customers-173005259.html",
-            "published": "2026-12-16T17:30:05Z",
             "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "CPAY",
-        "checked_at": "2026-12-17T11:54:28.259210+00:00",
+        "checked_at": "2026-12-17T15:50:37.944201+00:00",
         "events": [],
         "news": [
           {
@@ -558,7 +558,7 @@
       },
       {
         "ticker": "DD",
-        "checked_at": "2026-12-17T11:54:28.329953+00:00",
+        "checked_at": "2026-12-17T15:50:37.955185+00:00",
         "events": [],
         "news": [
           {
@@ -595,7 +595,7 @@
       },
       {
         "ticker": "DHR",
-        "checked_at": "2026-12-17T11:54:28.481079+00:00",
+        "checked_at": "2026-12-17T15:50:37.956964+00:00",
         "events": [
           {
             "date": "2027-01-27",
@@ -639,7 +639,7 @@
       },
       {
         "ticker": "DPZ",
-        "checked_at": "2026-12-17T11:54:28.504657+00:00",
+        "checked_at": "2026-12-17T15:50:38.048293+00:00",
         "events": [],
         "news": [
           {
@@ -676,7 +676,7 @@
       },
       {
         "ticker": "ES",
-        "checked_at": "2026-12-17T11:54:28.609980+00:00",
+        "checked_at": "2026-12-17T15:50:38.081835+00:00",
         "events": [],
         "news": [
           {
@@ -713,7 +713,7 @@
       },
       {
         "ticker": "EW",
-        "checked_at": "2026-12-17T11:54:28.663445+00:00",
+        "checked_at": "2026-12-17T15:50:38.166244+00:00",
         "events": [],
         "news": [
           {
@@ -750,9 +750,15 @@
       },
       {
         "ticker": "GILD",
-        "checked_at": "2026-12-17T11:54:28.708865+00:00",
+        "checked_at": "2026-12-17T15:50:38.273499+00:00",
         "events": [],
         "news": [
+          {
+            "title": "Investors Heavily Search Gilead Sciences, Inc. (GILD): Here is What You Need to Know",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-gilead-sciences-130004615.html",
+            "published": "2026-12-17T13:00:04Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "What Would It Take For Medicare To Break Gilead Stock?",
             "url": "https://www.trefis.com/stock/gild/articles/635356/what-would-it-take-for-medicare-to-break-gilead-stock/2026-12-16",
@@ -776,18 +782,12 @@
             "url": "https://finance.yahoo.com/healthcare/articles/gilds-anito-cel-delivers-durable-175700552.html",
             "published": "2026-12-14T17:57:00Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "ASH ‘26: Carvykti’s edge, Disc’s second act and a Jakafi successor",
-            "url": "https://www.biopharmadive.com/news/ash-2026-results-gilead-disc-incyte-myeloma-myelofibrosis/877171/",
-            "published": "2026-12-14T14:17:00Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "GLE.PA",
-        "checked_at": "2026-12-17T11:54:28.812886+00:00",
+        "checked_at": "2026-12-17T15:50:38.313295+00:00",
         "events": [],
         "news": [
           {
@@ -824,44 +824,44 @@
       },
       {
         "ticker": "GOOGL",
-        "checked_at": "2026-12-17T11:54:28.846974+00:00",
+        "checked_at": "2026-12-17T15:50:38.319860+00:00",
         "events": [],
         "news": [
           {
-            "title": "What Anthropic's $121 Billion Bill Means For Google Stock",
-            "url": "https://www.trefis.com/stock/googl/articles/635791/what-anthropic-s-121-billion-bill-means-for-google-stock/2026-12-17",
-            "published": "2026-12-17T11:36:51Z",
+            "title": "Apple’s Lead Over Alphabet Just Hit a Record $1.7 Trillion. Is It the Safest Big Tech Stock for 2027?",
+            "url": "https://247wallst.com/investing/2026/12/17/apples-lead-over-alphabet-just-hit-a-record-1-7-trillion-is-it-the-safest-big-tech-stock-for-2027/",
+            "published": "2026-12-17T15:17:30Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "NVDA Halts China Shipments: How Much Revenue At Risk?",
-            "url": "https://www.trefis.com/stock/nvda/articles/635672/nvda-halts-china-shipments-how-much-revenue-at-risk/2026-12-17",
-            "published": "2026-12-17T11:21:40Z",
+            "title": "Is Meta's $875 Billion Off-Balance-Sheet Bill Alarming?",
+            "url": "https://www.trefis.com/stock/meta/articles/635989/is-meta-s-875-billion-off-balance-sheet-bill-alarming/2026-12-17",
+            "published": "2026-12-17T15:14:38Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Sustainable tech funding rebounds as investors make fewer, bigger bets",
-            "url": "https://www.yahoo.com/news/articles/sustainable-tech-funding-rebounds-investors-110933428.html",
-            "published": "2026-12-17T11:09:33Z",
+            "title": "OpenAI’s Skydive Is “the Biggest New Feature” in AI Since ChatGPT, per Mark Gurman. That’s a Big Risk for Apple",
+            "url": "https://www.tikr.com/blog/openais-skydive-is-the-biggest-new-feature-in-ai-since-chatgpt-per-mark-gurman-thats-a-big-risk-for-apple?ref=yahoofinance&tlnk=yf-261217-2qrmqq3c",
+            "published": "2026-12-17T15:08:01Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Apollo's $44B SpaceX deal and the 'anti-AI trade': Reed Rayman",
-            "url": "https://finance.yahoo.com/video/apollos-44b-spacex-deal-anti-110000618.html",
-            "published": "2026-12-17T11:00:00Z",
+            "title": "Why Is Apple Worth $4.7 Trillion?",
+            "url": "https://www.trefis.com/stock/aapl/articles/635646/why-is-apple-worth-4-7-trillion/2026-12-17",
+            "published": "2026-12-17T14:54:53Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Google's new agent may cannibalize its business. But it has a good reason not to care.",
-            "url": "https://finance.yahoo.com/technology/article/googles-new-agent-may-cannibalize-its-business-but-it-has-a-good-reason-not-to-care-110000263.html",
-            "published": "2026-12-17T11:00:00Z",
+            "title": "UK Orders WhatsApp to Let Rival AI Agents In. That’s a Dent in Meta’s Muse Strategy",
+            "url": "https://www.tikr.com/blog/uk-orders-whatsapp-to-let-rival-ai-agents-in-thats-a-dent-in-metas-muse-strategy?ref=yahoofinance&tlnk=yf-261217-r25wv2g4",
+            "published": "2026-12-17T14:53:29Z",
             "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "INGA.AS",
-        "checked_at": "2026-12-17T11:54:28.911897+00:00",
+        "checked_at": "2026-12-17T15:50:38.366825+00:00",
         "events": [
           {
             "date": "2027-01-28",
@@ -872,9 +872,9 @@
         ],
         "news": [
           {
-            "title": "Potential BOE Rate Hike Could Provide Limited Support to Sterling",
+            "title": "Sterling Falls After BOE Leaves Rates Steady",
             "url": "https://www.wsj.com/finance/currencies/yen-consolidates-as-bojs-two-day-meeting-kicks-off-0a945f6c?siteid=yhoof2&yptr=yahoo",
-            "published": "2026-12-17T10:28:00Z",
+            "published": "2026-12-17T12:42:00Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
@@ -905,7 +905,7 @@
       },
       {
         "ticker": "KIM",
-        "checked_at": "2026-12-17T11:54:28.946505+00:00",
+        "checked_at": "2026-12-17T15:50:38.419059+00:00",
         "events": [],
         "news": [
           {
@@ -942,7 +942,7 @@
       },
       {
         "ticker": "LYV",
-        "checked_at": "2026-12-17T11:54:28.982790+00:00",
+        "checked_at": "2026-12-17T15:50:38.558476+00:00",
         "events": [],
         "news": [
           {
@@ -979,7 +979,7 @@
       },
       {
         "ticker": "SN",
-        "checked_at": "2026-12-17T11:54:29.090321+00:00",
+        "checked_at": "2026-12-17T15:50:38.737673+00:00",
         "events": [],
         "news": [
           {
@@ -1016,7 +1016,7 @@
       },
       {
         "ticker": "SWK",
-        "checked_at": "2026-12-17T11:54:29.145482+00:00",
+        "checked_at": "2026-12-17T15:50:38.769077+00:00",
         "events": [],
         "news": [
           {
@@ -1053,7 +1053,7 @@
       },
       {
         "ticker": "T",
-        "checked_at": "2026-12-17T11:54:29.184414+00:00",
+        "checked_at": "2026-12-17T15:50:38.910001+00:00",
         "events": [
           {
             "date": "2027-01-27",
@@ -1063,6 +1063,18 @@
           }
         ],
         "news": [
+          {
+            "title": "AST SpaceMobile Sinks 14% in a Week to a New 52-Week Low. Is the Selling Overdone?",
+            "url": "https://www.tikr.com/blog/ast-spacemobile-sinks-14-in-a-week-to-a-new-52-week-low-is-the-selling-overdone?ref=yahoofinance&tlnk=yf-261217-rp7wpvqv",
+            "published": "2026-12-17T12:10:00Z",
+            "status": "UNVERIFIED_LEAD"
+          },
+          {
+            "title": "Apple stock could be in serious trouble in 2027 as these risks loom",
+            "url": "https://finance.yahoo.com/markets/article/apple-stock-could-be-in-serious-trouble-in-2027-as-these-risks-loom-115726156.html",
+            "published": "2026-12-17T11:57:26Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "Oracle’s (ORCL) “AI Gamble” No Longer Needs a Home Run as Q2 Eases Funding Fears",
             "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-orcl-ai-gamble-no-223012844.html",
@@ -1080,24 +1092,12 @@
             "url": "https://www.tikr.com/blog/spacex-cant-compete-without-a-terrestrial-network-says-verizons-ceo-thats-still-good-news-for-ast-spacemobile?ref=yahoofinance&tlnk=yf-261216-j975qj7h",
             "published": "2026-12-16T21:10:32Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "5 Best NYSE Stocks Under $25",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-nyse-stocks-under-204037060.html",
-            "published": "2026-12-16T20:40:37Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Better High-Yield Dividend Stock: AT&T vs. Amdocs",
-            "url": "https://www.tikr.com/blog/better-high-yield-dividend-stock-att-vs-amdocs?ref=yahoofinancedividend&tlnk=yf-261216-vqw9cm75",
-            "published": "2026-12-16T17:52:02Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "TJX",
-        "checked_at": "2026-12-17T11:54:29.210163+00:00",
+        "checked_at": "2026-12-17T15:50:38.941753+00:00",
         "events": [],
         "news": [
           {
@@ -1134,7 +1134,7 @@
       },
       {
         "ticker": "TTWO",
-        "checked_at": "2026-12-17T11:54:29.332366+00:00",
+        "checked_at": "2026-12-17T15:50:39.043543+00:00",
         "events": [],
         "news": [
           {
@@ -1171,7 +1171,7 @@
       },
       {
         "ticker": "UCG.MI",
-        "checked_at": "2026-12-17T11:54:29.440146+00:00",
+        "checked_at": "2026-12-17T15:50:39.159915+00:00",
         "events": [],
         "news": [
           {
@@ -1208,7 +1208,7 @@
       },
       {
         "ticker": "VMRK",
-        "checked_at": "2026-12-17T11:54:29.462528+00:00",
+        "checked_at": "2026-12-17T15:50:39.204021+00:00",
         "events": [],
         "news": [
           {
@@ -1245,7 +1245,7 @@
       },
       {
         "ticker": "VRSN",
-        "checked_at": "2026-12-17T11:54:29.474965+00:00",
+        "checked_at": "2026-12-17T15:50:39.268155+00:00",
         "events": [],
         "news": [
           {
@@ -1282,7 +1282,7 @@
       },
       {
         "ticker": "WAT",
-        "checked_at": "2026-12-17T11:54:29.532724+00:00",
+        "checked_at": "2026-12-17T15:50:39.387099+00:00",
         "events": [],
         "news": [
           {
@@ -1319,9 +1319,21 @@
       },
       {
         "ticker": "WELL",
-        "checked_at": "2026-12-17T11:54:29.594662+00:00",
+        "checked_at": "2026-12-17T15:50:39.410018+00:00",
         "events": [],
         "news": [
+          {
+            "title": "Are You Ready For These Five? What Each Does To A $2 Million Retirement",
+            "url": "https://www.trefis.com/stock/vti/articles/635581/are-you-ready-for-these-five-what-each-does-to-a-2-million-retirement/2026-12-17",
+            "published": "2026-12-17T13:45:00Z",
+            "status": "UNVERIFIED_LEAD"
+          },
+          {
+            "title": "XLRE Holds $121,000 Of Welltower In Each $1 Million",
+            "url": "https://www.trefis.com/stock/xlre/articles/635551/121-000-of-each-1-million-in-xlre-is-one-stock-what-if-it-falls-41-again/2026-12-17",
+            "published": "2026-12-17T13:29:38Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "How a Roth IRA Could Protect Over $1,700 a Year in Dividends From These 2 Healthcare REITs",
             "url": "https://247wallst.com/investing/2026/12/16/how-a-roth-ira-could-protect-over-1700-a-year-in-dividends-from-these-2-healthcare-reits/",
@@ -1338,18 +1350,6 @@
             "title": "2 Surging Healthcare Stocks Riding America’s Senior Housing Boom",
             "url": "https://www.marketbeat.com/articles/2-surging-healthcare-stocks-riding-americas-senior-housing-boom/?utm_source=yahoofinance&utm_medium=yahoofinance",
             "published": "2026-12-09T14:55:00Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Is Welltower Stock Outperforming the Dow?",
-            "url": "https://www.barchart.com/story/news/9164507/is-welltower-stock-outperforming-the-dow",
-            "published": "2026-12-07T06:45:56Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "3 Healthcare REITs That Could Save Roth IRA Investors $5,715 a Year in Taxes",
-            "url": "https://247wallst.com/investing/2026/12/06/3-healthcare-reits-that-could-save-roth-ira-investors-5715-a-year-in-taxes/",
-            "published": "2026-12-06T13:17:57Z",
             "status": "UNVERIFIED_LEAD"
           }
         ]
@@ -3867,5 +3867,5 @@
   "in_confirmed": 0,
   "approved_forecasts": 0,
   "source": "Frogbx/sp_500/data/latest.json + data/opportunities.json",
-  "published_at": "2026-12-17T11:54:57.419324+00:00"
+  "published_at": "2026-12-17T15:51:11.298754+00:00"
 }
