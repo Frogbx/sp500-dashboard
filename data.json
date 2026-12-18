@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-12-18T11:35:22.937176+00:00",
+  "created_at": "2026-12-18T15:47:57.021306+00:00",
   "latest_bar": "2026-12-17",
   "fresh_count": 503,
   "reference_count": 503,
@@ -12,7 +12,7 @@
   },
   "europe": {
     "latest_bar": "2026-12-17",
-    "created_at": "2026-12-18T11:35:40.025768+00:00",
+    "created_at": "2026-12-18T15:48:12.256524+00:00",
     "reference_count": 43,
     "fresh_count": 43,
     "degraded": false,
@@ -144,11 +144,11 @@
     "universe": "43-stock pilot BE/NL/FR/DE/IT (not STOXX Europe 600)"
   },
   "catalyst_leads": {
-    "created_at": "2026-12-18T11:35:29.321063+00:00",
+    "created_at": "2026-12-18T15:48:02.600610+00:00",
     "results": [
       {
         "ticker": "ACA.PA",
-        "checked_at": "2026-12-18T11:35:26.786307+00:00",
+        "checked_at": "2026-12-18T15:48:00.679913+00:00",
         "events": [],
         "news": [
           {
@@ -185,7 +185,7 @@
       },
       {
         "ticker": "AMT",
-        "checked_at": "2026-12-18T11:35:26.787058+00:00",
+        "checked_at": "2026-12-18T15:48:00.680222+00:00",
         "events": [],
         "news": [
           {
@@ -222,7 +222,7 @@
       },
       {
         "ticker": "AVY",
-        "checked_at": "2026-12-18T11:35:26.787591+00:00",
+        "checked_at": "2026-12-18T15:48:00.682641+00:00",
         "events": [],
         "news": [
           {
@@ -259,7 +259,7 @@
       },
       {
         "ticker": "BNP.PA",
-        "checked_at": "2026-12-18T11:35:26.787913+00:00",
+        "checked_at": "2026-12-18T15:48:00.683560+00:00",
         "events": [],
         "news": [
           {
@@ -296,7 +296,7 @@
       },
       {
         "ticker": "CCI",
-        "checked_at": "2026-12-18T11:35:27.299401+00:00",
+        "checked_at": "2026-12-18T15:48:00.976839+00:00",
         "events": [],
         "news": [
           {
@@ -333,7 +333,7 @@
       },
       {
         "ticker": "CDW",
-        "checked_at": "2026-12-18T11:35:27.320128+00:00",
+        "checked_at": "2026-12-18T15:48:01.045061+00:00",
         "events": [],
         "news": [
           {
@@ -370,9 +370,21 @@
       },
       {
         "ticker": "CEG",
-        "checked_at": "2026-12-18T11:35:27.377302+00:00",
+        "checked_at": "2026-12-18T15:48:01.076519+00:00",
         "events": [],
         "news": [
+          {
+            "title": "Will Faster Nuclear Power Sales to AWS Boost Talen Energy's FCF?",
+            "url": "https://finance.yahoo.com/energy/articles/faster-nuclear-power-sales-aws-123900939.html",
+            "published": "2026-12-18T12:39:00Z",
+            "status": "UNVERIFIED_LEAD"
+          },
+          {
+            "title": "Jefferies Cut Its Vistra Target to $163. It Still Sees 20% Upside",
+            "url": "https://www.tikr.com/blog/jefferies-cut-its-vistra-target-to-163-it-still-sees-20-upside?ref=yahoofinance&tlnk=yf-261218-95969c85",
+            "published": "2026-12-18T03:31:26Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "Grandma’s “Safe” Utility Stocks Became AI Rocket Ships. Now They’re Falling Like Them, Too",
             "url": "https://247wallst.com/investing/2026/12/17/grandmas-safe-utility-stocks-became-ai-rocket-ships-now-theyre-falling-like-them-too/",
@@ -390,26 +402,32 @@
             "url": "https://www.fool.com/coverage/charts/2026/12/17/constellation-energy-vs-nextera-energy-which-nuclear-power-giant-is-seeing-superior-revenue-trends/",
             "published": "2026-12-17T18:50:01Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Constellation Energy Stocks Gain 4.85% as AI Power Names Bounce",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/constellation-energy-stocks-gain-4-175133998.html",
-            "published": "2026-12-17T17:51:33Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Micron downgraded, Dollar General upgraded: Wall Street's top analyst calls",
-            "url": "https://finance.yahoo.com/news/amd-under-armour-downgraded-wall-133533194.html",
-            "published": "2026-12-17T14:56:39Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "CME",
-        "checked_at": "2026-12-18T11:35:27.547424+00:00",
+        "checked_at": "2026-12-18T15:48:01.093726+00:00",
         "events": [],
         "news": [
+          {
+            "title": "Bitcoin Open Interest Hits Record High Near 800,000 BTC as Derivatives Market Expands",
+            "url": "https://www.ccn.com/news/crypto/bitcoin-open-interest-record-high-800k-btc/",
+            "published": "2026-12-18T15:17:16Z",
+            "status": "UNVERIFIED_LEAD"
+          },
+          {
+            "title": "Gold's Recovery Fades as Rate-Hike Odds Hit 85%",
+            "url": "https://finance.yahoo.com/markets/commodities/articles/golds-recovery-fades-rate-hike-133211162.html",
+            "published": "2026-12-18T13:32:11Z",
+            "status": "UNVERIFIED_LEAD"
+          },
+          {
+            "title": "Silver price today, Friday, December 18, 2026: Silver prices continue to struggle amid Fed rate outlook",
+            "url": "https://finance.yahoo.com/personal-finance/investing/article/silver-price-today-friday-december-18-2026-silver-prices-continue-to-struggle-amid-fed-rate-outlook-123026959.html",
+            "published": "2026-12-18T12:30:26Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "CME vs. SoFi Technologies: Which Financial Innovator Is Seeing the Stronger Revenue Trend?",
             "url": "https://www.fool.com/coverage/charts/2026/12/18/cme-vs-sofi-technologies-which-financial-innovator-is-seeing-the-stronger-revenue-trend/",
@@ -421,30 +439,12 @@
             "url": "https://www.fool.com/coverage/charts/2026/12/17/cme-vs-s-and-p-global-which-financial-data-powerhouse-has-better-revenue-trends/",
             "published": "2026-12-17T19:15:01Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Google Quietly Owns 8.7% of This Beaten-Down Space Stock—Why I Can’t Stop Buying Planet Labs",
-            "url": "https://247wallst.com/investing/2026/12/17/google-quietly-owns-8-7-of-this-beaten-down-space-stock-why-i-cant-stop-buying-planet-labs/",
-            "published": "2026-12-17T15:37:01Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "BC-Lumber Futures",
-            "url": "https://finance.yahoo.com/markets/commodities/articles/bc-lumber-futures-153012103.html",
-            "published": "2026-12-17T15:30:12Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Gold prices today, Thursday, December 17, 2026: Gold prices move lower on a host of economic pressures",
-            "url": "https://finance.yahoo.com/personal-finance/investing/article/gold-prices-today-thursday-december-17-2026-gold-prices-move-lower-on-a-host-of-economic-pressures-123256062.html",
-            "published": "2026-12-17T12:32:56Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "CVNA",
-        "checked_at": "2026-12-18T11:35:27.567946+00:00",
+        "checked_at": "2026-12-18T15:48:01.207569+00:00",
         "events": [],
         "news": [
           {
@@ -481,7 +481,7 @@
       },
       {
         "ticker": "ED",
-        "checked_at": "2026-12-18T11:35:27.598210+00:00",
+        "checked_at": "2026-12-18T15:48:01.213991+00:00",
         "events": [],
         "news": [
           {
@@ -518,7 +518,7 @@
       },
       {
         "ticker": "EG",
-        "checked_at": "2026-12-18T11:35:27.681380+00:00",
+        "checked_at": "2026-12-18T15:48:01.291132+00:00",
         "events": [],
         "news": [
           {
@@ -555,7 +555,7 @@
       },
       {
         "ticker": "GLE.PA",
-        "checked_at": "2026-12-18T11:35:27.849630+00:00",
+        "checked_at": "2026-12-18T15:48:01.319654+00:00",
         "events": [],
         "news": [
           {
@@ -592,44 +592,44 @@
       },
       {
         "ticker": "GOOGL",
-        "checked_at": "2026-12-18T11:35:27.856958+00:00",
+        "checked_at": "2026-12-18T15:48:01.423324+00:00",
         "events": [],
         "news": [
           {
-            "title": "Jim Cramer Says Wall Street Got Too Negative on Oracle as the Stock Surged 10%",
-            "url": "https://247wallst.com/investing/2026/12/18/jim-cramer-says-wall-street-got-too-negative-on-oracle-as-the-stock-surged-10/",
-            "published": "2026-12-18T11:17:16Z",
+            "title": "Another Threat to Its Future, Tesla Robotaxi Crash",
+            "url": "https://247wallst.com/investing/2026/12/18/another-threat-to-its-future-tesla-robotaxi-crash/",
+            "published": "2026-12-18T15:38:37Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Anthropic Has “Lost Nine Points of Market Share” in Six Months, per Ramp. Its Premium Valuation Assumes the Opposite",
-            "url": "https://www.tikr.com/blog/anthropic-has-lost-nine-points-of-market-share-in-six-months-per-ramp-its-premium-valuation-assumes-the-opposite?ref=yahoofinance&tlnk=yf-261218-9gm9gqvv",
-            "published": "2026-12-18T09:51:40Z",
+            "title": "Oracle Stock Has Risen for 5 Straight Days. Buy or Take Profits?",
+            "url": "https://247wallst.com/investing/2026/12/18/oracle-stock-has-risen-for-5-straight-days-buy-or-take-profits/",
+            "published": "2026-12-18T15:08:36Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Not Nvidia. Not Alphabet. This Is the AI Stock I'd Buy With $5,000 Before 2027.",
-            "url": "https://www.fool.com/investing/2026/12/18/not-nvidia-not-alphabet-ai-stock-buy-with-usd5000-before-2027-broadcom/",
-            "published": "2026-12-18T09:26:01Z",
+            "title": "Reddit Says Google Data Deal Has Entered Final Stretch",
+            "url": "https://finance.yahoo.com/media-advertising/articles/reddit-says-google-data-deal-150226572.html",
+            "published": "2026-12-18T15:02:26Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Mizuho Sees 18% Downside in The Trade Desk. Is the Bad News Already Priced In?",
-            "url": "https://www.tikr.com/blog/mizuho-sees-18-downside-in-the-trade-desk-is-the-bad-news-already-priced-in?ref=yahoofinance&tlnk=yf-261218-rxwp6x82",
-            "published": "2026-12-18T08:15:57Z",
+            "title": "Can Alphabet's Business Pay For Its Spending?",
+            "url": "https://www.trefis.com/stock/googl/articles/636721/can-alphabet-s-business-pay-for-its-spending/2026-12-18",
+            "published": "2026-12-18T14:59:03Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Prediction: The Next Phase of the AI Boom Will Produce a New Set of Winners. Here's What I'd Buy Now.",
-            "url": "https://www.fool.com/investing/2026/12/18/prediction-next-phase-ai-boom-will-produce-new-set-winners-what-id-buy-now/",
-            "published": "2026-12-18T08:05:02Z",
+            "title": "Robots powered by advanced AIs are becoming a reality sooner than expected",
+            "url": "https://finance.yahoo.com/video/robots-powered-by-advanced-ais-are-becoming-a-reality-sooner-than-expected-145511379.html",
+            "published": "2026-12-18T14:55:11Z",
             "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "ICE",
-        "checked_at": "2026-12-18T11:35:27.867365+00:00",
+        "checked_at": "2026-12-18T15:48:01.435770+00:00",
         "events": [],
         "news": [
           {
@@ -666,7 +666,7 @@
       },
       {
         "ticker": "INGA.AS",
-        "checked_at": "2026-12-18T11:35:27.942577+00:00",
+        "checked_at": "2026-12-18T15:48:01.508713+00:00",
         "events": [
           {
             "date": "2027-01-28",
@@ -704,9 +704,15 @@
       },
       {
         "ticker": "MDLZ",
-        "checked_at": "2026-12-18T11:35:27.992777+00:00",
+        "checked_at": "2026-12-18T15:48:01.536634+00:00",
         "events": [],
         "news": [
+          {
+            "title": "MDLZ vs. HSY: Which Snacking Stock Offers Better Growth Prospects?",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/mdlz-vs-hsy-snacking-stock-142000915.html",
+            "published": "2026-12-18T14:20:00Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "Americans Are Changing How They Snack. Here Are the Food Stocks That Could Be Best Positioned.",
             "url": "https://www.fool.com/investing/2026/12/17/americans-are-changing-how-they-snack-here-are-the-food-stocks-that-could-be-best-positioned/",
@@ -730,18 +736,12 @@
             "url": "https://www.fooddive.com/news/joyride-candy-says-mondelez-lawsuit-hurts-competition/877086/",
             "published": "2026-12-11T19:00:00Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Joyride pushes back against Mondelez in trademark battle",
-            "url": "https://www.just-food.com/news/joyride-pushes-back-against-mondelez/",
-            "published": "2026-12-11T09:41:46Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "MRSH",
-        "checked_at": "2026-12-18T11:35:28.113506+00:00",
+        "checked_at": "2026-12-18T15:48:01.738787+00:00",
         "events": [
           {
             "date": "2027-01-28",
@@ -751,6 +751,12 @@
           }
         ],
         "news": [
+          {
+            "title": "Gallagher's Gorst & Compass Deal Expands Wholesale Insurance Business",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/gallaghers-gorst-compass-deal-expands-140500443.html",
+            "published": "2026-12-18T14:05:00Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "Is Marsh & McLennan Stock Outperforming the Nasdaq?",
             "url": "https://www.barchart.com/story/news/9327003/is-marsh-mclennan-stock-outperforming-the-nasdaq",
@@ -774,18 +780,12 @@
             "url": "https://finance.yahoo.com/markets/stocks/articles/insurance-brokers-poised-continued-organic-190350837.html",
             "published": "2026-12-11T19:03:50Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Can Rising Risk Demand and Technology Investments Drive WTW's Growth?",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/rising-risk-demand-technology-investments-163700063.html",
-            "published": "2026-12-10T16:37:00Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "NXPI",
-        "checked_at": "2026-12-18T11:35:28.145190+00:00",
+        "checked_at": "2026-12-18T15:48:01.770863+00:00",
         "events": [
           {
             "date": "2027-02-01",
@@ -795,6 +795,12 @@
           }
         ],
         "news": [
+          {
+            "title": "Can STM's New Lumiere and Almae Deal Strengthen Its Market Position?",
+            "url": "https://finance.yahoo.com/technology/articles/stms-lumiere-almae-deal-strengthen-135300455.html",
+            "published": "2026-12-18T13:53:00Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "Arm Holdings (ARM) Backs Open Source AI Hardware Standard For Robotics",
             "url": "https://finance.yahoo.com/technology/ai/articles/arm-holdings-arm-backs-open-231629441.html",
@@ -818,18 +824,12 @@
             "url": "https://finance.yahoo.com/markets/stocks/articles/brokers-suggest-investing-nxp-nxpi-133003421.html",
             "published": "2026-12-17T13:30:03Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Top Bank Names AMD, Broadcom and Micron Its Top Chip Stocks for 2027",
-            "url": "https://finance.yahoo.com/technology/articles/top-bank-names-amd-broadcom-121609989.html",
-            "published": "2026-12-17T12:16:09Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "ON",
-        "checked_at": "2026-12-18T11:35:28.206835+00:00",
+        "checked_at": "2026-12-18T15:48:01.777988+00:00",
         "events": [],
         "news": [
           {
@@ -866,44 +866,44 @@
       },
       {
         "ticker": "PANW",
-        "checked_at": "2026-12-18T11:35:28.249206+00:00",
+        "checked_at": "2026-12-18T15:48:01.938303+00:00",
         "events": [],
         "news": [
           {
-            "title": "Palo Alto Networks announces plans to buy Clutch Security",
-            "url": "https://www.verdict.co.uk/palo-alto-networks-to-buy-clutch-security/",
-            "published": "2026-12-18T08:52:01Z",
+            "title": "Michael Burry Is Shorting 2 Cybersecurity Giants, and 1 of Them Just Jumped 45% in a Month",
+            "url": "https://247wallst.com/investing/2026/12/18/michael-burry-is-shorting-2-cybersecurity-giants-and-1-of-them-just-jumped-45-in-a-month/",
+            "published": "2026-12-18T14:49:36Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Ex-Cisco CEO John Chambers Sees Up to 40% Odds of a 2027 Recession",
-            "url": "https://247wallst.com/investing/2026/12/17/ex-cisco-ceo-john-chambers-sees-up-to-40-odds-of-a-2027-recession/",
-            "published": "2026-12-17T21:32:51Z",
+            "title": "Sundar Pichai Unveils Gemini Titanium, a “Frontier Cybersecurity Model.” Palo Alto Has a New Kind of Rival",
+            "url": "https://www.tikr.com/blog/gemini-titanium-cybersecurity-model-palo-alto-rival?ref=yahoofinance&tlnk=yf-261218-8ghf83w8",
+            "published": "2026-12-18T14:20:33Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Citi Raises Its Cloudflare Target to $450. Is It Still Too Low?",
-            "url": "https://www.tikr.com/blog/citi-raises-its-cloudflare-target-to-450-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261217-65jc4cfc",
-            "published": "2026-12-17T15:06:51Z",
+            "title": "Palo Alto Networks (PANW) Plans Clutch Security Acquisition For AI Identity Risks",
+            "url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-panw-plans-140757576.html",
+            "published": "2026-12-18T14:07:57Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Will Fortinet's Data Center Capex Weigh on the Stock Ahead?",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/fortinets-data-center-capex-weigh-141700670.html",
-            "published": "2026-12-17T14:17:00Z",
+            "title": "Jamie Dimon Sets Urgent July 2027 Quantum Target",
+            "url": "https://finance.yahoo.com/technology/ai/articles/jamie-dimon-sets-urgent-july-133103508.html",
+            "published": "2026-12-18T13:31:03Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "6 S&P 500 Stocks That Helped SPY ETF Stay Afloat in 2026",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/6-p-500-stocks-helped-130000823.html",
-            "published": "2026-12-17T13:00:00Z",
+            "title": "Rezolve AI Is Buying Time, But Can Its Stock Shake Off the Short Sellers?",
+            "url": "https://www.marketbeat.com/articles/rezolve-ai-is-buying-time-but-can-its-stock-shake-off-the-short-sellers/?utm_source=yahoofinance&utm_medium=yahoofinance",
+            "published": "2026-12-18T13:10:00Z",
             "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "Q",
-        "checked_at": "2026-12-18T11:35:28.278252+00:00",
+        "checked_at": "2026-12-18T15:48:01.961802+00:00",
         "events": [],
         "news": [
           {
@@ -940,7 +940,7 @@
       },
       {
         "ticker": "RTX",
-        "checked_at": "2026-12-18T11:35:28.412116+00:00",
+        "checked_at": "2026-12-18T15:48:02.022296+00:00",
         "events": [
           {
             "date": "2027-01-26",
@@ -951,40 +951,40 @@
         ],
         "news": [
           {
+            "title": "RTX (RTX) Landed A $1.9 Billion Air Defense Contract In Germany",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/rtx-rtx-landed-1-9-140643763.html",
+            "published": "2026-12-18T14:06:43Z",
+            "status": "UNVERIFIED_LEAD"
+          },
+          {
+            "title": "Can RTX's $1.9B Patriot Contract Boost Its European Defense Business?",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/rtxs-1-9b-patriot-contract-130100440.html",
+            "published": "2026-12-18T13:01:00Z",
+            "status": "UNVERIFIED_LEAD"
+          },
+          {
+            "title": "Defense Supplier ATI Poised To Hit Buy Point As Profit Growth Accelerates",
+            "url": "https://www.investors.com/research/the-new-america/ati-stock-aerospace-defense-leader/?src=A00220&yptr=yahoo",
+            "published": "2026-12-18T13:00:58Z",
+            "status": "UNVERIFIED_LEAD"
+          },
+          {
+            "title": "Can LMT's PAC-3 Edge Development Boost Its Missile Defense Business?",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/lmts-pac-3-edge-development-115900453.html",
+            "published": "2026-12-18T11:59:00Z",
+            "status": "UNVERIFIED_LEAD"
+          },
+          {
             "title": "How Much More Could You Lose In Boeing Stock?",
             "url": "https://www.trefis.com/stock/ba/articles/636247/how-much-more-could-you-lose-in-boeing-stock/2026-12-18",
             "published": "2026-12-18T11:05:07Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Can Kratos' New Production Award Expand Its Air Defense Role?",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/kratos-production-award-expand-air-153400274.html",
-            "published": "2026-12-17T15:34:00Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Can Undersea Testing Systems Contract Support Leidos' Growth?",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/undersea-testing-systems-contract-support-140100877.html",
-            "published": "2026-12-17T14:01:00Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Can Navy Ship Self-Defense Support Strengthen Lockheed Martin's Growth?",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/navy-ship-self-defense-support-135700724.html",
-            "published": "2026-12-17T13:57:00Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "RTX (RTX) Stock Slides as Market Rises: Facts to Know Before You Trade",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/rtx-rtx-stock-slides-market-215004838.html",
-            "published": "2026-12-16T21:50:04Z",
             "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "TMO",
-        "checked_at": "2026-12-18T11:35:28.493337+00:00",
+        "checked_at": "2026-12-18T15:48:02.029660+00:00",
         "events": [
           {
             "date": "2027-01-28",
@@ -994,6 +994,12 @@
           }
         ],
         "news": [
+          {
+            "title": "Life Sciences Demand Recovery and Biotech R&D Spending Optimism Lifted Thermo Fisher (TMO)",
+            "url": "https://finance.yahoo.com/healthcare/articles/life-sciences-demand-recovery-biotech-141044514.html",
+            "published": "2026-12-18T14:10:44Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "Thermo Fisher Scientific (TMO) Doubles Oregon NanoPort Capacity For Chip And Lab Research",
             "url": "https://finance.yahoo.com/technology/articles/thermo-fisher-scientific-tmo-doubles-021947207.html",
@@ -1017,20 +1023,20 @@
             "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-top-tools-sector-194324138.html",
             "published": "2026-12-11T19:43:24Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Magazine: Pharma’s AI moment",
-            "url": "https://www.pharmaceutical-technology.com/features/magazine-pharmas-ai-moment/",
-            "published": "2026-12-11T13:21:21Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "TTWO",
-        "checked_at": "2026-12-18T11:35:28.521026+00:00",
+        "checked_at": "2026-12-18T15:48:02.081371+00:00",
         "events": [],
         "news": [
+          {
+            "title": "‘Grand Theft Auto VI’ Is Killing It in the U.K.",
+            "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/-grand-theft-auto-vi-is-killing-it-in-the-u-k--DvYMpC6UO6WifiIJwPDJ?siteid=yhoof2&yptr=yahoo",
+            "published": "2026-12-18T13:03:47Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "Take Two Interactive Software (TTWO) Stock May Be Near Fair Value As BioShock Plans Expand",
             "url": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-software-ttwo-stock-090914534.html",
@@ -1054,18 +1060,12 @@
             "url": "https://www.barchart.com/story/news/9316578/ttwo-stock-has-a-gta-vi-problem-investors-cant-ignore",
             "published": "2026-12-16T19:47:58Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "The “Existential” Threat to Netflix and Disney Is Clawing Viewers Back From GTA VI, per Julia Alexander",
-            "url": "https://www.tikr.com/blog/the-existential-threat-to-netflix-and-disney-is-clawing-viewers-back-from-gta-vi-per-julia-alexander?ref=yahoofinance&tlnk=yf-261216-rqhvpjr7",
-            "published": "2026-12-16T16:32:52Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "UCG.MI",
-        "checked_at": "2026-12-18T11:35:28.535024+00:00",
+        "checked_at": "2026-12-18T15:48:02.169215+00:00",
         "events": [],
         "news": [
           {
@@ -1096,7 +1096,7 @@
       },
       {
         "ticker": "VMRK",
-        "checked_at": "2026-12-18T11:35:28.667190+00:00",
+        "checked_at": "2026-12-18T15:48:02.214689+00:00",
         "events": [],
         "news": [
           {
@@ -1133,7 +1133,7 @@
       },
       {
         "ticker": "VRSN",
-        "checked_at": "2026-12-18T11:35:28.675506+00:00",
+        "checked_at": "2026-12-18T15:48:02.313022+00:00",
         "events": [],
         "news": [
           {
@@ -1170,7 +1170,7 @@
       },
       {
         "ticker": "WELL",
-        "checked_at": "2026-12-18T11:35:28.739759+00:00",
+        "checked_at": "2026-12-18T15:48:02.366363+00:00",
         "events": [],
         "news": [
           {
@@ -1207,7 +1207,7 @@
       },
       {
         "ticker": "WRB",
-        "checked_at": "2026-12-18T11:35:28.797449+00:00",
+        "checked_at": "2026-12-18T15:48:02.441236+00:00",
         "events": [
           {
             "date": "2027-01-25",
@@ -1251,9 +1251,15 @@
       },
       {
         "ticker": "ZBH",
-        "checked_at": "2026-12-18T11:35:28.935097+00:00",
+        "checked_at": "2026-12-18T15:48:02.508740+00:00",
         "events": [],
         "news": [
+          {
+            "title": "3 Things to Know About NeuroOne's Q4",
+            "url": "https://www.fool.com/earnings/takeaways/2026/12/18/neuroone-3-key-takeaways-for-long-term-investors/",
+            "published": "2026-12-18T14:10:56Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "NeuroOne Medical Technologies Corporation Q4 2026 Earnings Call Summary",
             "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-neuroone-medical-technologies-corporation-q4-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss",
@@ -1276,12 +1282,6 @@
             "title": "Is Zimmer Biomet Stock Outperforming the Dow?",
             "url": "https://www.barchart.com/story/news/9309375/is-zimmer-biomet-stock-outperforming-the-dow",
             "published": "2026-12-16T13:25:02Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Zimmer Biomet (ZBH) Stock Looks Undervalued As Its 16% Gain Continues",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/zimmer-biomet-zbh-stock-looks-011220378.html",
-            "published": "2026-12-16T01:12:20Z",
             "status": "UNVERIFIED_LEAD"
           }
         ]
@@ -3919,5 +3919,5 @@
   "in_confirmed": 0,
   "approved_forecasts": 0,
   "source": "Frogbx/sp_500/data/latest.json + data/opportunities.json",
-  "published_at": "2026-12-18T11:36:00.334693+00:00"
+  "published_at": "2026-12-18T15:48:50.401077+00:00"
 }
