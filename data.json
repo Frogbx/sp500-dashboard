@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-12-19T10:59:50.886110+00:00",
+  "created_at": "2026-12-19T15:00:59.309762+00:00",
   "latest_bar": "2026-12-18",
   "fresh_count": 503,
   "reference_count": 503,
@@ -12,7 +12,7 @@
   },
   "europe": {
     "latest_bar": "2026-12-18",
-    "created_at": "2026-12-19T11:00:10.179258+00:00",
+    "created_at": "2026-12-19T15:01:12.959803+00:00",
     "reference_count": 43,
     "fresh_count": 43,
     "degraded": false,
@@ -289,11 +289,11 @@
     "universe": "43-stock pilot BE/NL/FR/DE/IT (not STOXX Europe 600)"
   },
   "catalyst_leads": {
-    "created_at": "2026-12-19T10:59:56.720222+00:00",
+    "created_at": "2026-12-19T15:01:03.449344+00:00",
     "results": [
       {
         "ticker": "ACA.PA",
-        "checked_at": "2026-12-19T10:59:54.687659+00:00",
+        "checked_at": "2026-12-19T15:01:02.013091+00:00",
         "events": [],
         "news": [
           {
@@ -330,7 +330,7 @@
       },
       {
         "ticker": "AMGN",
-        "checked_at": "2026-12-19T10:59:54.687970+00:00",
+        "checked_at": "2026-12-19T15:01:02.013316+00:00",
         "events": [
           {
             "date": "2027-02-02",
@@ -374,7 +374,7 @@
       },
       {
         "ticker": "BNP.PA",
-        "checked_at": "2026-12-19T10:59:54.689036+00:00",
+        "checked_at": "2026-12-19T15:01:02.013918+00:00",
         "events": [
           {
             "date": "2027-02-02",
@@ -418,7 +418,7 @@
       },
       {
         "ticker": "CDW",
-        "checked_at": "2026-12-19T10:59:54.689695+00:00",
+        "checked_at": "2026-12-19T15:01:02.014190+00:00",
         "events": [],
         "news": [
           {
@@ -455,7 +455,7 @@
       },
       {
         "ticker": "DG",
-        "checked_at": "2026-12-19T10:59:55.220755+00:00",
+        "checked_at": "2026-12-19T15:01:02.301945+00:00",
         "events": [],
         "news": [
           {
@@ -492,7 +492,7 @@
       },
       {
         "ticker": "DPZ",
-        "checked_at": "2026-12-19T10:59:55.377112+00:00",
+        "checked_at": "2026-12-19T15:01:02.347925+00:00",
         "events": [],
         "news": [
           {
@@ -529,7 +529,7 @@
       },
       {
         "ticker": "EME",
-        "checked_at": "2026-12-19T10:59:55.398980+00:00",
+        "checked_at": "2026-12-19T15:01:02.397934+00:00",
         "events": [],
         "news": [
           {
@@ -566,7 +566,7 @@
       },
       {
         "ticker": "GILD",
-        "checked_at": "2026-12-19T10:59:55.411382+00:00",
+        "checked_at": "2026-12-19T15:01:02.458998+00:00",
         "events": [],
         "news": [
           {
@@ -603,7 +603,7 @@
       },
       {
         "ticker": "GLE.PA",
-        "checked_at": "2026-12-19T10:59:55.496745+00:00",
+        "checked_at": "2026-12-19T15:01:02.539642+00:00",
         "events": [],
         "news": [
           {
@@ -640,44 +640,44 @@
       },
       {
         "ticker": "GOOGL",
-        "checked_at": "2026-12-19T10:59:55.553337+00:00",
+        "checked_at": "2026-12-19T15:01:02.573160+00:00",
         "events": [],
         "news": [
           {
-            "title": "Alphabet (GOOGL) Is Being Sued By Four States Over Advanced AI Development",
-            "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-googl-being-sued-four-011555996.html",
-            "published": "2026-12-19T01:15:55Z",
+            "title": "Can Bitcoin Get Back Above $58,000 Before Year-End? Gemini Responds to Fidelity’s Jurrien Timmer",
+            "url": "https://247wallst.com/investing/cryptocurrency/2026/12/19/can-bitcoin-get-back-above-58000-before-year-end-gemini-responds-to-fidelitys-jurrien-timmer/",
+            "published": "2026-12-19T14:01:51Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Where Will Constellation Energy Stock Be in 5 Years? These 3 Nuclear Deals Hold the Answer.",
-            "url": "https://www.fool.com/investing/2026/12/18/where-will-constellation-energy-stock-be-in-5-years-these-3-nuclear-deals-hold-the-answer/",
-            "published": "2026-12-18T23:05:01Z",
+            "title": "Tesla Earns 9X Waymo’s Profit Per Ride, Says Wells Fargo. Alphabet Has a Robotaxi Problem",
+            "url": "https://www.tikr.com/blog/tesla-earns-9x-waymos-profit-per-ride-says-wells-fargo-alphabet-has-a-robotaxi-problem?ref=yahoofinance&tlnk=yf-261219-925339r7",
+            "published": "2026-12-19T13:50:51Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Hedge Funds’ 5 Favorite Stocks Right Now",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/hedge-funds-5-favorite-stocks-223739156.html",
-            "published": "2026-12-18T22:37:39Z",
+            "title": "Alphabet and Anthropic Could Face “a Strict Liability Standard” for AI Cyberattacks Under a Senate Bill",
+            "url": "https://www.tikr.com/blog/alphabet-and-anthropic-could-face-a-strict-liability-standard-for-ai-cyberattacks-under-a-senate-bill?ref=yahoofinance&tlnk=yf-261219-x8chq263",
+            "published": "2026-12-19T13:06:39Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Berkshire Is Losing on Its Lennar Investment. What It Might Do Next.",
-            "url": "https://www.barrons.com/articles/berkshire-hathaway-stock-lennar-2d4df87b?siteid=yhoof2&yptr=yahoo",
-            "published": "2026-12-18T22:24:00Z",
+            "title": "Meta’s 2027 Plan Is to Train a Model “in the Same Class as Today’s Leaders.” Meta’s Capex Isn’t Done",
+            "url": "https://www.tikr.com/blog/metas-2027-plan-is-to-train-a-model-in-the-same-class-as-todays-leaders-metas-capex-isnt-done?ref=yahoofinance&tlnk=yf-261219-r6mj7749",
+            "published": "2026-12-19T13:06:37Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "The Bond Market Will Send You the Bill",
-            "url": "https://www.barrons.com/articles/the-bond-market-will-send-you-the-bill-3e07eb1f?siteid=yhoof2&yptr=yahoo",
-            "published": "2026-12-18T22:17:00Z",
+            "title": "Why Berkshire Still Doesn't Own Nvidia, and What CEO Greg Abel Said Instead",
+            "url": "https://www.fool.com/investing/2026/12/19/why-berkshire-still-doesn-t-own-nvidia-and-what-ceo-greg-abel-said-instead/",
+            "published": "2026-12-19T12:50:02Z",
             "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "INGA.AS",
-        "checked_at": "2026-12-19T10:59:55.571217+00:00",
+        "checked_at": "2026-12-19T15:01:02.661915+00:00",
         "events": [
           {
             "date": "2027-01-28",
@@ -715,7 +715,7 @@
       },
       {
         "ticker": "MAS",
-        "checked_at": "2026-12-19T10:59:55.729734+00:00",
+        "checked_at": "2026-12-19T15:01:02.670742+00:00",
         "events": [],
         "news": [
           {
@@ -752,7 +752,7 @@
       },
       {
         "ticker": "ON",
-        "checked_at": "2026-12-19T10:59:55.731427+00:00",
+        "checked_at": "2026-12-19T15:01:02.767202+00:00",
         "events": [],
         "news": [
           {
@@ -789,7 +789,7 @@
       },
       {
         "ticker": "REGN",
-        "checked_at": "2026-12-19T10:59:55.741795+00:00",
+        "checked_at": "2026-12-19T15:01:02.887015+00:00",
         "events": [
           {
             "date": "2027-01-29",
@@ -833,7 +833,7 @@
       },
       {
         "ticker": "TRGP",
-        "checked_at": "2026-12-19T10:59:55.833500+00:00",
+        "checked_at": "2026-12-19T15:01:02.950685+00:00",
         "events": [],
         "news": [
           {
@@ -870,7 +870,7 @@
       },
       {
         "ticker": "TSLA",
-        "checked_at": "2026-12-19T10:59:56.056360+00:00",
+        "checked_at": "2026-12-19T15:01:02.954118+00:00",
         "events": [
           {
             "date": "2027-01-27",
@@ -881,42 +881,48 @@
         ],
         "news": [
           {
-            "title": "Prediction: SpaceX Will Be the Most-Watched Stock of 2027, and Elon Musk Is Only Part of the Reason",
-            "url": "https://www.fool.com/investing/2026/12/19/prediction-spacex-will-be-the-most-watched-stock-of-2027-and-elon-musk-is-only-part-of-the-reason/",
-            "published": "2026-12-19T09:37:01Z",
+            "title": "Tesla Earns 9X Waymo’s Profit Per Ride, Says Wells Fargo. Alphabet Has a Robotaxi Problem",
+            "url": "https://www.tikr.com/blog/tesla-earns-9x-waymos-profit-per-ride-says-wells-fargo-alphabet-has-a-robotaxi-problem?ref=yahoofinance&tlnk=yf-261219-925339r7",
+            "published": "2026-12-19T13:50:51Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Elon Musk's $500 million Nvidia chip claim still hangs over Tesla",
-            "url": "https://www.thestreet.com/investing/stocks/elon-musk-500-million-nvidia-chip-claim-still-hangs-over-tesla",
-            "published": "2026-12-19T04:17:00Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Not Robotaxis. Not Energy. The Business Elon Musk Says Will Be 80% of Tesla's Revenue Doesn't Have a Single Paying Customer Yet.",
-            "url": "https://www.fool.com/investing/2026/12/18/not-robotaxis-not-energy-the-business-elon-musk-says-will-be-80-of-teslas-revenue-doesnt-have-a-single-paying-customer-yet/",
-            "published": "2026-12-19T03:35:02Z",
+            "title": "Rivian Is Catching Up to Tesla Faster Than You Might Think",
+            "url": "https://www.fool.com/investing/2026/12/19/rivian-catching-up-to-tesla-faster-than-you-might-think/",
+            "published": "2026-12-19T13:50:01Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
             "title": "Dow Jones Futures: Market Has Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
             "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-crowdstrike-tesla-spacex-stock-17-buys/?src=A00220&yptr=yahoo",
-            "published": "2026-12-19T02:49:45Z",
+            "published": "2026-12-19T13:03:42Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "‘Own SpaceX’: Jim Cramer Says SPCX Stock Is His Top 10-Year Pick, Calls It an ‘Amazing Company’ and CEO Elon Musk a ‘Visionary’",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/own-spacex-jim-cramer-says-013006262.html",
-            "published": "2026-12-19T01:30:06Z",
+            "title": "Elon Musk sends final warning to Americans before holidays amid chilling China news — will the US ‘1,000% go bankrupt’?",
+            "url": "https://finance.yahoo.com/economy/articles/elon-musk-sends-final-warning-123000906.html",
+            "published": "2026-12-19T12:30:00Z",
+            "status": "UNVERIFIED_LEAD"
+          },
+          {
+            "title": "Howard Lutnick Grilled Over Nvidia’s China Chip Sales, Jassy Warns Of NYC Exit, Musk Maps Out Grok’s Next Models: Mag 7 Voices This Week",
+            "url": "https://stocktwits.com/news-articles/markets/equity/howard-lutnick-grilled-over-nvidia-china-chip-sales-jassy-warns-of-nyc-exit-musk-maps-out-grok-s-next-models-mag-7-voices-this-week/cNdIMtaRad4",
+            "published": "2026-12-19T12:30:00Z",
             "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "TTWO",
-        "checked_at": "2026-12-19T10:59:56.071976+00:00",
+        "checked_at": "2026-12-19T15:01:03.065665+00:00",
         "events": [],
         "news": [
+          {
+            "title": "“Nobody’s Gonna Need a Game Engine Anymore,” per Emad Mostaque. So Where Does That Leave Roblox?",
+            "url": "https://www.tikr.com/blog/emad-mostaque-game-engine-ai-roblox-take-two?ref=yahoofinance&tlnk=yf-261219-4cx93wh9",
+            "published": "2026-12-19T11:03:40Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "Ramsey: ‘13% of America Took the Day Off to Play a Video Game’ as GTA 6 Sells a Record $3.79 Billion in One Day",
             "url": "https://247wallst.com/personal-finance/2026/12/19/ramsey-13-of-america-took-the-day-off-to-play-a-video-game-as-gta-6-sells-a-record-3-79-billion-in-one-day/",
@@ -940,18 +946,12 @@
             "url": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-software-ttwo-stock-090914534.html",
             "published": "2026-12-17T09:09:14Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Take-Two Interactive (TTWO) Stock Dips While Market Gains: Key Facts",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-ttwo-stock-dips-214506097.html",
-            "published": "2026-12-16T21:45:06Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "TXN",
-        "checked_at": "2026-12-19T10:59:56.087791+00:00",
+        "checked_at": "2026-12-19T15:01:03.147037+00:00",
         "events": [
           {
             "date": "2027-01-26",
@@ -995,7 +995,7 @@
       },
       {
         "ticker": "UCG.MI",
-        "checked_at": "2026-12-19T10:59:56.175107+00:00",
+        "checked_at": "2026-12-19T15:01:03.183411+00:00",
         "events": [],
         "news": [
           {
@@ -1026,7 +1026,7 @@
       },
       {
         "ticker": "VRSN",
-        "checked_at": "2026-12-19T10:59:56.233236+00:00",
+        "checked_at": "2026-12-19T15:01:03.189150+00:00",
         "events": [],
         "news": [
           {
@@ -1063,7 +1063,7 @@
       },
       {
         "ticker": "VST",
-        "checked_at": "2026-12-19T10:59:56.380382+00:00",
+        "checked_at": "2026-12-19T15:01:03.302957+00:00",
         "events": [],
         "news": [
           {
@@ -3765,5 +3765,5 @@
   "in_confirmed": 0,
   "approved_forecasts": 0,
   "source": "Frogbx/sp_500/data/latest.json + data/opportunities.json",
-  "published_at": "2026-12-19T11:00:30.535543+00:00"
+  "published_at": "2026-12-19T15:01:30.985896+00:00"
 }
