@@ -1,12 +1,12 @@
 {
   "id": 51236810948,
   "run_number": 88,
-  "status": "in_progress",
-  "conclusion": null,
+  "status": "completed",
+  "conclusion": "failure",
   "created_at": "2026-12-23T03:21:23Z",
-  "updated_at": "2026-12-23T03:21:31Z",
+  "updated_at": "2026-12-23T03:23:47Z",
   "run_started_at": "2026-12-23T03:21:23Z",
   "event": "schedule",
   "html_url": "https://github.com/Frogbx/sp_500/actions/runs/51236810948",
-  "checked_at": "2026-12-23T03:21:46.944661+00:00"
+  "checked_at": "2026-12-23T03:23:57.597310+00:00"
 }
