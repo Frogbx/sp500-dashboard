@@ -1,287 +1,148 @@
 {
-  "created_at": "2026-12-19T15:00:59.309762+00:00",
-  "latest_bar": "2026-12-18",
-  "fresh_count": 503,
+  "created_at": "2026-12-23T12:39:26.984984+00:00",
+  "latest_bar": "2026-12-22",
+  "fresh_count": 1,
   "reference_count": 503,
   "failures": {},
   "daily_distribution": {
-    "covered_count": 503,
-    "plus_2_to_4": 94,
-    "plus_4_to_10": 22,
+    "covered_count": 1,
+    "plus_2_to_4": 0,
+    "plus_4_to_10": 0,
     "above_10": 0
   },
   "europe": {
-    "latest_bar": "2026-12-18",
-    "created_at": "2026-12-19T15:01:12.959803+00:00",
+    "latest_bar": "2026-12-22",
+    "created_at": "2026-12-23T12:39:41.553144+00:00",
     "reference_count": 43,
     "fresh_count": 43,
     "degraded": false,
     "candidates": [
       {
-        "ticker": "WKL.AS",
-        "company": "Wolters Kluwer",
-        "currency": "EUR",
-        "asof": "2026-12-18",
-        "close": 95.08,
-        "score": 91.06,
-        "rs20": 0.0865,
-        "relative_volume": 2.17,
-        "compression": 2.59,
-        "proximity": 0.0179,
-        "recent_max_gain_pct": 1.516,
-        "recent_5d_return_pct": 1.278,
-        "atr14": 1.888,
-        "trigger": 96.974,
-        "stop": 94.142,
-        "target": 101.693,
-        "eligible": true
-      },
-      {
-        "ticker": "CAP.PA",
-        "company": "Capgemini",
-        "currency": "EUR",
-        "asof": "2026-12-18",
-        "close": 127.9,
-        "score": 68.54,
-        "rs20": 0.066,
-        "relative_volume": 2.24,
-        "compression": 0.79,
-        "proximity": 0.0238,
-        "recent_max_gain_pct": 3.815,
-        "recent_5d_return_pct": 2.361,
-        "atr14": 3.843,
-        "trigger": 131.212,
-        "stop": 125.448,
-        "target": 140.819,
-        "eligible": true
-      },
-      {
         "ticker": "AIR.PA",
         "company": "Airbus",
         "currency": "EUR",
-        "asof": "2026-12-18",
-        "close": 199.48,
-        "score": 63.54,
-        "rs20": 0.0295,
-        "relative_volume": 1.78,
-        "compression": 1.55,
-        "proximity": 0.0269,
-        "recent_max_gain_pct": 1.351,
-        "recent_5d_return_pct": -1.54,
-        "atr14": 5.267,
-        "trigger": 205.26,
-        "stop": 197.359,
-        "target": 218.428,
-        "eligible": true
-      },
-      {
-        "ticker": "GBLB.BR",
-        "company": "GBL",
-        "currency": "EUR",
-        "asof": "2026-12-18",
-        "close": 81.25,
-        "score": 63.03,
-        "rs20": 0.0224,
-        "relative_volume": 2.82,
-        "compression": 1.07,
-        "proximity": 0.0148,
-        "recent_max_gain_pct": 1.626,
-        "recent_5d_return_pct": 0.619,
-        "atr14": 0.989,
-        "trigger": 82.615,
-        "stop": 81.131,
-        "target": 85.088,
+        "asof": "2026-12-22",
+        "close": 207.4,
+        "score": 69.04,
+        "rs20": 0.0429,
+        "relative_volume": 0.73,
+        "compression": 1.23,
+        "proximity": -0.0005,
+        "recent_max_gain_pct": 3.895,
+        "recent_5d_return_pct": 3.648,
+        "atr14": 4.83,
+        "trigger": 207.715,
+        "stop": 200.47,
+        "target": 219.79,
         "eligible": true
       },
       {
         "ticker": "CS.PA",
         "company": "AXA",
         "currency": "EUR",
-        "asof": "2026-12-18",
-        "close": 47.01,
-        "score": 62.68,
-        "rs20": 0.0208,
-        "relative_volume": 2.25,
-        "compression": 1.29,
-        "proximity": 0.0198,
-        "recent_max_gain_pct": 1.336,
-        "recent_5d_return_pct": 1.446,
-        "atr14": 0.776,
+        "asof": "2026-12-22",
+        "close": 48.04,
+        "score": 66.86,
+        "rs20": 0.0319,
+        "relative_volume": 0.88,
+        "compression": 1.31,
+        "proximity": -0.0021,
+        "recent_max_gain_pct": 1.78,
+        "recent_5d_return_pct": 4.412,
+        "atr14": 0.754,
         "trigger": 48.036,
-        "stop": 46.871,
-        "target": 49.977,
+        "stop": 46.906,
+        "target": 49.92,
+        "eligible": true
+      },
+      {
+        "ticker": "UCG.MI",
+        "company": "UniCredit",
+        "currency": "EUR",
+        "asof": "2026-12-22",
+        "close": 80.45,
+        "score": 63.0,
+        "rs20": 0.0342,
+        "relative_volume": 0.74,
+        "compression": 1.24,
+        "proximity": 0.0075,
+        "recent_max_gain_pct": 3.0,
+        "recent_5d_return_pct": 4.291,
+        "atr14": 1.934,
+        "trigger": 81.212,
+        "stop": 78.311,
+        "target": 86.048,
+        "eligible": true
+      },
+      {
+        "ticker": "SAN.PA",
+        "company": "Sanofi",
+        "currency": "EUR",
+        "asof": "2026-12-22",
+        "close": 99.3,
+        "score": 58.93,
+        "rs20": 0.033,
+        "relative_volume": 0.54,
+        "compression": 2.04,
+        "proximity": 0.0308,
+        "recent_max_gain_pct": 1.721,
+        "recent_5d_return_pct": 0.588,
+        "atr14": 1.999,
+        "trigger": 102.565,
+        "stop": 99.567,
+        "target": 107.561,
+        "eligible": true
+      },
+      {
+        "ticker": "ALV.DE",
+        "company": "Allianz",
+        "currency": "EUR",
+        "asof": "2026-12-22",
+        "close": 475.1,
+        "score": 55.67,
+        "rs20": 0.0153,
+        "relative_volume": 0.76,
+        "compression": 0.87,
+        "proximity": -0.0015,
+        "recent_max_gain_pct": 2.004,
+        "recent_5d_return_pct": 5.531,
+        "atr14": 8.043,
+        "trigger": 475.349,
+        "stop": 463.285,
+        "target": 495.456,
         "eligible": true
       }
     ],
     "strategy_watch": {
-      "EARLY_MOMENTUM": [
-        {
-          "ticker": "UCG.MI",
-          "company": "UniCredit",
-          "currency": "EUR",
-          "strategy": "EARLY_MOMENTUM",
-          "reason": "Accélération relative émergente",
-          "close": 79.22,
-          "trigger": 79.489,
-          "stop": 77.164,
-          "target": 83.601,
-          "rr_gross": 1.77,
-          "rvol": 1.67,
-          "rs20": 0.0317,
-          "status": "RESEARCH_NOT_APPROVED"
-        },
-        {
-          "ticker": "CAP.PA",
-          "company": "Capgemini",
-          "currency": "EUR",
-          "strategy": "EARLY_MOMENTUM",
-          "reason": "Accélération relative émergente",
-          "close": 127.9,
-          "trigger": 128.478,
-          "stop": 124.057,
-          "target": 136.164,
-          "rr_gross": 1.74,
-          "rvol": 2.24,
-          "rs20": 0.066,
-          "status": "RESEARCH_NOT_APPROVED"
-        },
-        {
-          "ticker": "PHIA.AS",
-          "company": "Philips",
-          "currency": "EUR",
-          "strategy": "EARLY_MOMENTUM",
-          "reason": "Accélération relative émergente",
-          "close": 26.79,
-          "trigger": 26.937,
-          "stop": 26.299,
-          "target": 27.92,
-          "rr_gross": 1.54,
-          "rvol": 2.49,
-          "rs20": -0.0055,
-          "status": "RESEARCH_NOT_APPROVED"
-        }
-      ],
-      "PULLBACK": [
-        {
-          "ticker": "UCB.BR",
-          "company": "UCB",
-          "currency": "EUR",
-          "strategy": "PULLBACK",
-          "reason": "Repli en tendance haussière; confirmation au-dessus du dernier haut",
-          "close": 290.6,
-          "trigger": 292.792,
-          "stop": 285.688,
-          "target": 313.0,
-          "rr_gross": 2.84,
-          "rvol": 2.8,
-          "rs20": 0.0187,
-          "status": "RESEARCH_NOT_APPROVED"
-        },
-        {
-          "ticker": "SAN.PA",
-          "company": "Sanofi",
-          "currency": "EUR",
-          "strategy": "PULLBACK",
-          "reason": "Repli en tendance haussière; confirmation au-dessus du dernier haut",
-          "close": 96.92,
-          "trigger": 97.577,
-          "stop": 95.305,
-          "target": 102.36,
-          "rr_gross": 2.1,
-          "rvol": 1.27,
-          "rs20": 0.1207,
-          "status": "RESEARCH_NOT_APPROVED"
-        },
-        {
-          "ticker": "OR.PA",
-          "company": "L'Oréal",
-          "currency": "EUR",
-          "strategy": "PULLBACK",
-          "reason": "Repli en tendance haussière; confirmation au-dessus du dernier haut",
-          "close": 451.65,
-          "trigger": 453.253,
-          "stop": 442.548,
-          "target": 469.55,
-          "rr_gross": 1.52,
-          "rvol": 1.77,
-          "rs20": 0.0176,
-          "status": "RESEARCH_NOT_APPROVED"
-        }
-      ],
       "RELATIVE_STRENGTH": [
+        {
+          "ticker": "AGS.BR",
+          "company": "Ageas",
+          "currency": "EUR",
+          "strategy": "RELATIVE_STRENGTH",
+          "reason": "Surperformance récente en accélération",
+          "close": 76.05,
+          "trigger": 76.326,
+          "stop": 74.679,
+          "target": 79.069,
+          "rr_gross": 1.66,
+          "rvol": 0.47,
+          "rs20": 0.0001,
+          "status": "RESEARCH_NOT_APPROVED"
+        },
         {
           "ticker": "ALV.DE",
           "company": "Allianz",
           "currency": "EUR",
           "strategy": "RELATIVE_STRENGTH",
           "reason": "Surperformance récente en accélération",
-          "close": 463.1,
-          "trigger": 463.563,
-          "stop": 455.293,
-          "target": 479.177,
-          "rr_gross": 1.89,
-          "rvol": 2.77,
-          "rs20": 0.0044,
-          "status": "RESEARCH_NOT_APPROVED"
-        },
-        {
-          "ticker": "UCG.MI",
-          "company": "UniCredit",
-          "currency": "EUR",
-          "strategy": "RELATIVE_STRENGTH",
-          "reason": "Surperformance récente en accélération",
-          "close": 79.22,
-          "trigger": 79.489,
-          "stop": 77.164,
-          "target": 83.601,
-          "rr_gross": 1.77,
-          "rvol": 1.67,
-          "rs20": 0.0317,
-          "status": "RESEARCH_NOT_APPROVED"
-        },
-        {
-          "ticker": "CAP.PA",
-          "company": "Capgemini",
-          "currency": "EUR",
-          "strategy": "RELATIVE_STRENGTH",
-          "reason": "Surperformance récente en accélération",
-          "close": 127.9,
-          "trigger": 128.478,
-          "stop": 124.057,
-          "target": 136.164,
-          "rr_gross": 1.74,
-          "rvol": 2.24,
-          "rs20": 0.066,
-          "status": "RESEARCH_NOT_APPROVED"
-        },
-        {
-          "ticker": "GLE.PA",
-          "company": "Société Générale",
-          "currency": "EUR",
-          "strategy": "RELATIVE_STRENGTH",
-          "reason": "Surperformance récente en accélération",
-          "close": 67.37,
-          "trigger": 67.718,
-          "stop": 65.249,
-          "target": 71.96,
-          "rr_gross": 1.72,
-          "rvol": 2.0,
-          "rs20": 0.0706,
-          "status": "RESEARCH_NOT_APPROVED"
-        },
-        {
-          "ticker": "BMW.DE",
-          "company": "BMW",
-          "currency": "EUR",
-          "strategy": "RELATIVE_STRENGTH",
-          "reason": "Surperformance récente en accélération",
-          "close": 58.54,
-          "trigger": 58.839,
-          "stop": 56.993,
-          "target": 61.933,
-          "rr_gross": 1.68,
-          "rvol": 2.25,
-          "rs20": 0.0744,
+          "close": 475.1,
+          "trigger": 476.876,
+          "stop": 467.057,
+          "target": 492.962,
+          "rr_gross": 1.64,
+          "rvol": 0.76,
+          "rs20": 0.0153,
           "status": "RESEARCH_NOT_APPROVED"
         }
       ]
@@ -289,12 +150,19 @@
     "universe": "43-stock pilot BE/NL/FR/DE/IT (not STOXX Europe 600)"
   },
   "catalyst_leads": {
-    "created_at": "2026-12-19T15:01:03.449344+00:00",
+    "created_at": "2026-12-23T12:39:31.536909+00:00",
     "results": [
       {
         "ticker": "ACA.PA",
-        "checked_at": "2026-12-19T15:01:02.013091+00:00",
-        "events": [],
+        "checked_at": "2026-12-23T12:39:30.374750+00:00",
+        "events": [
+          {
+            "date": "2027-02-04",
+            "kind": "earnings",
+            "status": "UNVERIFIED_LEAD",
+            "source": "https://finance.yahoo.com/quote/ACA.PA/calendar/"
+          }
+        ],
         "news": [
           {
             "title": "3 Eurozone Bank Stocks With Rising Rate Leverage Under The ECB",
@@ -329,52 +197,8 @@
         ]
       },
       {
-        "ticker": "AMGN",
-        "checked_at": "2026-12-19T15:01:02.013316+00:00",
-        "events": [
-          {
-            "date": "2027-02-02",
-            "kind": "earnings",
-            "status": "UNVERIFIED_LEAD",
-            "source": "https://finance.yahoo.com/quote/AMGN/calendar/"
-          }
-        ],
-        "news": [
-          {
-            "title": "Amgen's Broad Pipeline, MariTide Potential Support Growth Outlook, Oppenheimer Says",
-            "url": "https://finance.yahoo.com/healthcare/articles/amgen-apos-broad-pipeline-maritide-170420578.html",
-            "published": "2026-12-18T17:04:20Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "What Could Lift Regeneron Stock?",
-            "url": "https://www.trefis.com/stock/regn/articles/636791/what-could-lift-regeneron-stock/2026-12-18",
-            "published": "2026-12-18T15:58:56Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Amgen: 3 Key Takeaways for Long-Term Investors",
-            "url": "https://www.fool.com/earnings/takeaways/2026/12/17/amgen-3-key-takeaways-for-long-term-investors/",
-            "published": "2026-12-18T01:01:10Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Amgen Just Hiked Its Dividend by Almost 5%, But AMGN Stock Isn’t a Screaming Buy Here",
-            "url": "https://www.barchart.com/story/news/9340894/amgen-just-hiked-its-dividend-by-almost-5-but-amgn-stock-isnt-a-screaming-buy-here",
-            "published": "2026-12-18T00:30:03Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "2 Weight-Loss Drug Stocks to Buy That Aren't Eli Lilly or Novo Nordisk",
-            "url": "https://www.fool.com/investing/2026/12/17/2-weight-loss-drug-stocks-to-buy-that-arent-eli-lilly-or-novo-nordisk/",
-            "published": "2026-12-17T22:03:02Z",
-            "status": "UNVERIFIED_LEAD"
-          }
-        ]
-      },
-      {
         "ticker": "BNP.PA",
-        "checked_at": "2026-12-19T15:01:02.013918+00:00",
+        "checked_at": "2026-12-23T12:39:30.375486+00:00",
         "events": [
           {
             "date": "2027-02-02",
@@ -384,6 +208,12 @@
           }
         ],
         "news": [
+          {
+            "title": "BNP Paribas agrees to sell Portugal personal finance unit to CaixaBank",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/bnp-paribas-agrees-sell-portugal-073356388.html",
+            "published": "2026-12-21T07:33:56Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "3 Eurozone Bank Stocks Facing A New ECB Rate Test",
             "url": "https://finance.yahoo.com/economy/policy/articles/3-eurozone-bank-stocks-facing-091022559.html",
@@ -407,205 +237,27 @@
             "url": "https://www.tikr.com/blog/bnp-paribas-exane-sees-23-downside-in-tesla-now-that-the-spacex-deal-is-dead?ref=yahoofinance&tlnk=yf-261212-c7cmm7hr",
             "published": "2026-12-12T13:57:46Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "‘Massive Call Options,’ Says Wells Fargo’s Ken Gawrelski of Tesla’s Robotaxi and Humanoid Robot Bets. Tesla Stock Is Down 23% This Year After the SpaceX Merger Fell Apart",
-            "url": "https://247wallst.com/investing/2026/12/11/massive-call-options-says-wells-fargos-ken-gawrelski-of-teslas-robotaxi-and-humanoid-robot-bets-tesla-stock-is-down-23-this-year-after-the-spacex-merger-fell-apart/",
-            "published": "2026-12-11T15:04:26Z",
-            "status": "UNVERIFIED_LEAD"
-          }
-        ]
-      },
-      {
-        "ticker": "CDW",
-        "checked_at": "2026-12-19T15:01:02.014190+00:00",
-        "events": [],
-        "news": [
-          {
-            "title": "Is CDW Corporation Stock Outperforming the Nasdaq?",
-            "url": "https://www.barchart.com/story/news/9276188/is-cdw-corporation-stock-outperforming-the-nasdaq",
-            "published": "2026-12-14T17:05:39Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Schools and Businesses Buy Tech Through CDW—Has It Run Too Far?",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/schools-businesses-buy-tech-cdw-085155889.html",
-            "published": "2026-12-09T08:51:55Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Why Is CDW (CDW) Up 14.4% Since Last Earnings Report?",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/why-cdw-cdw-14-4-153020882.html",
-            "published": "2026-12-04T15:30:20Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Is Buying CDW Stock At A High A Mistake?",
-            "url": "https://www.trefis.com/stock/cdw/articles/631006/is-buying-cdw-stock-at-a-high-a-mistake/2026-12-03",
-            "published": "2026-12-03T12:35:52Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Why Is CDW Stock Falling As The Market Rises?",
-            "url": "https://www.trefis.com/stock/cdw/articles/630196/why-is-cdw-stock-falling-as-the-market-rises/2026-12-01",
-            "published": "2026-12-01T18:12:09Z",
-            "status": "UNVERIFIED_LEAD"
-          }
-        ]
-      },
-      {
-        "ticker": "DG",
-        "checked_at": "2026-12-19T15:01:02.301945+00:00",
-        "events": [],
-        "news": [
-          {
-            "title": "Citi’s top broadlines & hardlines picks for 2027",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/citi-top-broadlines-hardlines-picks-172010223.html",
-            "published": "2026-12-18T17:20:10Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Citi Bets on Dollar General's Next Growth Chapter",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/citi-bets-dollar-generals-next-144508915.html",
-            "published": "2026-12-18T14:45:08Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Raised Guidance Might Change The Case For Investing In Dollar General (DG)",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/raised-guidance-might-change-case-101532733.html",
-            "published": "2026-12-18T10:15:32Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Surprise! Dollar General Is Gaining Higher-Income Customers. But Is the Stock a Buy Before the End of the Year?",
-            "url": "https://www.fool.com/investing/2026/12/18/dollar-general-is-winning-over-wealthier-shoppers-is-the-stock-a-buy-before-2027/",
-            "published": "2026-12-18T09:07:02Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Dollar General’s Next CEO Gets a Clean Slate. Citi Says Buy.",
-            "url": "https://www.barrons.com/articles/dollar-general-stock-ceo-retail-1b829a0f?siteid=yhoof2&yptr=yahoo",
-            "published": "2026-12-17T17:40:00Z",
-            "status": "UNVERIFIED_LEAD"
-          }
-        ]
-      },
-      {
-        "ticker": "DPZ",
-        "checked_at": "2026-12-19T15:01:02.347925+00:00",
-        "events": [],
-        "news": [
-          {
-            "title": "Is Domino's Pizza Stock Underperforming the S&P 500?",
-            "url": "https://www.barchart.com/story/news/9345547/is-domino-s-pizza-stock-underperforming-the-s-p-500",
-            "published": "2026-12-18T10:38:04Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "The Smartest Consumer Stocks to Buy While Tech Stocks Stumble",
-            "url": "https://www.fool.com/investing/2026/12/16/the-smartest-consumer-stocks-to-buy-while-tech-stocks-stumble/",
-            "published": "2026-12-16T21:39:01Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "He Traded His Half of a Tiny Michigan Pizza Shop to His Brother Tom for a Used Volkswagen Beetle. 37 Years Later, Tom Monaghan Sold 93% Of The Company In a Deal Worth About $1 Billion. The Name Of The Pizza Company Is Domino’s",
-            "url": "https://247wallst.com/investing/2026/12/16/he-traded-his-half-of-a-tiny-michigan-pizza-shop-to-his-brother-tom-for-a-used-volkswagen-beetle-37-years-later-tom-monaghan-sold-93-of-the-company-in-a-deal-worth-about-1-billion-the-name-of-the/",
-            "published": "2026-12-16T14:43:09Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Exclusive-Global confectionery, cola giants rally against India's near-school food curbs",
-            "url": "https://finance.yahoo.com/economy/policy/articles/exclusive-global-confectionery-cola-giants-102534022.html",
-            "published": "2026-12-16T10:25:34Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "How Far Could Starbucks Stock Fall If Profits Stall?",
-            "url": "https://www.trefis.com/stock/sbux/articles/634533/how-far-could-starbucks-stock-fall-if-profits-stall/2026-12-14",
-            "published": "2026-12-14T15:20:37Z",
-            "status": "UNVERIFIED_LEAD"
-          }
-        ]
-      },
-      {
-        "ticker": "EME",
-        "checked_at": "2026-12-19T15:01:02.397934+00:00",
-        "events": [],
-        "news": [
-          {
-            "title": "KB Home to Post Q4 Earnings: What's in the Cards for the Stock?",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/kb-home-post-q4-earnings-163800531.html",
-            "published": "2026-12-18T16:38:00Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "LEN Q4 Earnings Miss Estimates as Housing Market Weakens, Stock Down",
-            "url": "https://finance.yahoo.com/real-estate/articles/len-q4-earnings-miss-estimates-150600883.html",
-            "published": "2026-12-17T15:06:00Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "EMCOR vs. Everus: Which Data Center Contractor Stock is a Better Buy?",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/emcor-vs-everus-data-center-131200286.html",
-            "published": "2026-12-17T13:12:00Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Comfort Systems vs. MYR Group: Which Data Center Stock Is the Better Buy?",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/comfort-systems-vs-myr-group-161900686.html",
-            "published": "2026-12-16T16:19:00Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "EMCOR's Adjusted EPS Jumps 46%: A Sign of More Upside Still Ahead?",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/emcors-adjusted-eps-jumps-46-154100193.html",
-            "published": "2026-12-16T15:41:00Z",
-            "status": "UNVERIFIED_LEAD"
-          }
-        ]
-      },
-      {
-        "ticker": "GILD",
-        "checked_at": "2026-12-19T15:01:02.458998+00:00",
-        "events": [],
-        "news": [
-          {
-            "title": "The Best Defensive Stocks to Buy in an Uncertain Market",
-            "url": "https://www.kiplinger.com/investing/stocks/best-defensive-stocks-to-buy-now",
-            "published": "2026-12-18T13:19:07Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Should You Buy Gilead Stock For Its Cash Yield?",
-            "url": "https://www.trefis.com/stock/gild/articles/636260/should-you-buy-gilead-stock-for-its-cash-yield/2026-12-18",
-            "published": "2026-12-18T11:17:54Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "What Gilead Sciences Stock FDA HIV Filing Means For Shareholders",
-            "url": "https://finance.yahoo.com/healthcare/articles/gilead-sciences-stock-fda-hiv-211308085.html",
-            "published": "2026-12-17T21:13:08Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Move Over Magnificent Seven: Market Expert Says ‘Time to Go From MAG to G.L.A.M.’ – Here’s the 4 Stocks",
-            "url": "https://finance.yahoo.com/healthcare/articles/move-over-magnificent-seven-market-183011152.html",
-            "published": "2026-12-17T18:30:11Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Gilead Dumped $86 Million of Arcus Stock",
-            "url": "https://247wallst.com/investing/2026/12/17/gilead-dumped-86-million-of-arcus-stock/",
-            "published": "2026-12-17T17:28:05Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "GLE.PA",
-        "checked_at": "2026-12-19T15:01:02.539642+00:00",
-        "events": [],
+        "checked_at": "2026-12-23T12:39:30.375863+00:00",
+        "events": [
+          {
+            "date": "2027-02-04",
+            "kind": "earnings",
+            "status": "UNVERIFIED_LEAD",
+            "source": "https://finance.yahoo.com/quote/GLE.PA/calendar/"
+          }
+        ],
         "news": [
+          {
+            "title": "Societe Generale integrates EUR CoinVertible into Group treasury",
+            "url": "https://thepaypers.com/crypto-web3-and-cbdc/news/societe-generale-integrates-eur-coinvertible-into-group-treasury",
+            "published": "2026-12-21T12:57:03Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "3 Eurozone Bank Stocks Retail Investors Are Watching As ECB Policy Shifts",
             "url": "https://finance.yahoo.com/markets/stocks/articles/3-eurozone-bank-stocks-retail-171134146.html",
@@ -629,55 +281,56 @@
             "url": "https://finance.yahoo.com/markets/stocks/articles/brd-groupe-societe-generale-sa-051630009.html",
             "published": "2026-11-06T05:16:30Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "SocGen Q3 profit jumps 24%, beats expectations on trading recovery",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/socgen-q3-profit-jumps-24-063944760.html",
-            "published": "2026-10-29T06:39:44Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "GOOGL",
-        "checked_at": "2026-12-19T15:01:02.573160+00:00",
-        "events": [],
+        "checked_at": "2026-12-23T12:39:30.376366+00:00",
+        "events": [
+          {
+            "date": "2027-02-03",
+            "kind": "earnings",
+            "status": "UNVERIFIED_LEAD",
+            "source": "https://finance.yahoo.com/quote/GOOGL/calendar/"
+          }
+        ],
         "news": [
           {
-            "title": "Can Bitcoin Get Back Above $58,000 Before Year-End? Gemini Responds to Fidelity’s Jurrien Timmer",
-            "url": "https://247wallst.com/investing/cryptocurrency/2026/12/19/can-bitcoin-get-back-above-58000-before-year-end-gemini-responds-to-fidelitys-jurrien-timmer/",
-            "published": "2026-12-19T14:01:51Z",
+            "title": "Wall Street banks' bumper year is ending on a sober note",
+            "url": "https://finance.yahoo.com/markets/stocks/article/wall-street-banks-bumper-year-is-ending-on-a-sober-note-120000836.html",
+            "published": "2026-12-23T12:00:00Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Tesla Earns 9X Waymo’s Profit Per Ride, Says Wells Fargo. Alphabet Has a Robotaxi Problem",
-            "url": "https://www.tikr.com/blog/tesla-earns-9x-waymos-profit-per-ride-says-wells-fargo-alphabet-has-a-robotaxi-problem?ref=yahoofinance&tlnk=yf-261219-925339r7",
-            "published": "2026-12-19T13:50:51Z",
+            "title": "Social Buzz: Wallstreetbets Stocks Mixed Pre-Bell; Xerox, SpaceX to Open Higher",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/social-buzz-wallstreetbets-stocks-mixed-113539674.html",
+            "published": "2026-12-23T11:35:39Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Alphabet and Anthropic Could Face “a Strict Liability Standard” for AI Cyberattacks Under a Senate Bill",
-            "url": "https://www.tikr.com/blog/alphabet-and-anthropic-could-face-a-strict-liability-standard-for-ai-cyberattacks-under-a-senate-bill?ref=yahoofinance&tlnk=yf-261219-x8chq263",
-            "published": "2026-12-19T13:06:39Z",
+            "title": "AI Agents Now Use 79% of OpenRouter’s Tokens. So Where Does That Leave Alphabet and Anthropic?",
+            "url": "https://www.tikr.com/blog/ai-agents-now-use-79-of-openrouters-tokens-so-where-does-that-leave-alphabet-and-anthropic?ref=yahoofinance&tlnk=yf-261223-2jjxpm74",
+            "published": "2026-12-23T11:21:15Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Meta’s 2027 Plan Is to Train a Model “in the Same Class as Today’s Leaders.” Meta’s Capex Isn’t Done",
-            "url": "https://www.tikr.com/blog/metas-2027-plan-is-to-train-a-model-in-the-same-class-as-todays-leaders-metas-capex-isnt-done?ref=yahoofinance&tlnk=yf-261219-r6mj7749",
-            "published": "2026-12-19T13:06:37Z",
+            "title": "Oracle Targets $30 Billion in Cash Flow as Stock Trades at Discount",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-targets-30-billion-cash-112021070.html",
+            "published": "2026-12-23T11:20:21Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Why Berkshire Still Doesn't Own Nvidia, and What CEO Greg Abel Said Instead",
-            "url": "https://www.fool.com/investing/2026/12/19/why-berkshire-still-doesn-t-own-nvidia-and-what-ceo-greg-abel-said-instead/",
-            "published": "2026-12-19T12:50:02Z",
+            "title": "Alphabet's $362 Million EU Tax Bill Draws Fresh Attention",
+            "url": "https://finance.yahoo.com/economy/policy/articles/alphabets-362-million-eu-tax-111837440.html",
+            "published": "2026-12-23T11:18:37Z",
             "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "INGA.AS",
-        "checked_at": "2026-12-19T15:01:02.661915+00:00",
+        "checked_at": "2026-12-23T12:39:30.868537+00:00",
         "events": [
           {
             "date": "2027-01-28",
@@ -687,6 +340,12 @@
           }
         ],
         "news": [
+          {
+            "title": "European Equities Traded in the US as American Depositary Receipts Rise Monday",
+            "url": "https://finance.yahoo.com/markets/world-indices/articles/european-equities-traded-us-american-160938221.html",
+            "published": "2026-12-21T16:09:38Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "The Zacks Analyst Blog Highlights Barclays, UBS Group, ING Group, Banco Santander and Deutsche Bank",
             "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-barclays-092000115.html",
@@ -704,330 +363,88 @@
             "url": "https://finance.yahoo.com/markets/world-indices/articles/european-equities-traded-us-american-162708940.html",
             "published": "2026-12-16T16:27:08Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Beyond Wall Street: 5 European Bank Stocks Poised for Growth in 2027",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/beyond-wall-street-5-european-153900261.html",
-            "published": "2026-12-16T15:39:00Z",
-            "status": "UNVERIFIED_LEAD"
-          }
-        ]
-      },
-      {
-        "ticker": "MAS",
-        "checked_at": "2026-12-19T15:01:02.670742+00:00",
-        "events": [],
-        "news": [
-          {
-            "title": "Housing Looks Awful. These Housing-Related Stocks Don’t.",
-            "url": "https://www.wsj.com/finance/stocks/housing-looks-awful-these-housing-related-stocks-dont-b1e4a211?siteid=yhoof2&yptr=yahoo",
-            "published": "2026-12-18T11:43:00Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "3 Housing Dividend Stocks That Don’t Need a Housing Market Boom to Make Money",
-            "url": "https://247wallst.com/investing/2026/12/17/3-housing-dividend-stocks-that-dont-need-a-housing-market-boom-to-make-money/",
-            "published": "2026-12-17T13:47:09Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "United Rentals Trades at a Premium: Is the Stock Worth Buying in 2027?",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/united-rentals-trades-premium-stock-141800597.html",
-            "published": "2026-12-11T14:18:00Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Betting On Home Repairs: Masco Or Lennox International?",
-            "url": "https://www.trefis.com/stock/mas/articles/632320/betting-on-home-repairs-masco-or-lennox-international/2026-12-09",
-            "published": "2026-12-09T21:03:20Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Why Is Masco (MAS) Up 8.4% Since Last Earnings Report?",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/why-masco-mas-8-4-153016779.html",
-            "published": "2026-11-27T15:30:16Z",
-            "status": "UNVERIFIED_LEAD"
-          }
-        ]
-      },
-      {
-        "ticker": "ON",
-        "checked_at": "2026-12-19T15:01:02.767202+00:00",
-        "events": [],
-        "news": [
-          {
-            "title": "Semiconductor Stocks Could Keep ‘Bouncing,’ But 2028 Visibility Limited, Says Wells Fargo — NVDA, INTC, SNDK Targets Cut",
-            "url": "https://stocktwits.com/news-articles/markets/equity/semiconductor-stocks-could-keep-bouncing-but-2028-visibility-limited-says-wells-fargo-nvda-intc-sndk-targets-cut/cNdcLlDRa2a",
-            "published": "2026-12-17T12:32:27Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Can ON Semiconductor Capitalize on the Booming AI Data Center Market?",
-            "url": "https://finance.yahoo.com/technology/ai/articles/semiconductor-capitalize-booming-ai-data-145000741.html",
-            "published": "2026-12-16T14:50:00Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "3 US Chip Stocks Investors Are Watching For Export Limits And Reshoring",
-            "url": "https://finance.yahoo.com/technology/articles/3-us-chip-stocks-investors-191210025.html",
-            "published": "2026-12-15T19:12:10Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Ideal Power appoints former onsemi CEO Keith Jackson to board",
-            "url": "https://www.proactiveinvestors.com/companies/news/1103499/ideal-power-appoints-former-onsemi-ceo-keith-jackson-to-board-1103499.html",
-            "published": "2026-12-14T14:50:00Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Is ON Semiconductor Stock Outperforming the S&P 500?",
-            "url": "https://www.barchart.com/story/news/9269693/is-on-semiconductor-stock-outperforming-the-s-p-500",
-            "published": "2026-12-14T10:07:45Z",
-            "status": "UNVERIFIED_LEAD"
-          }
-        ]
-      },
-      {
-        "ticker": "REGN",
-        "checked_at": "2026-12-19T15:01:02.887015+00:00",
-        "events": [
-          {
-            "date": "2027-01-29",
-            "kind": "earnings",
-            "status": "UNVERIFIED_LEAD",
-            "source": "https://finance.yahoo.com/quote/REGN/calendar/"
-          }
-        ],
-        "news": [
-          {
-            "title": "Eisai opts for father-son succession route in new CEO appointment",
-            "url": "https://www.pharmaceutical-technology.com/news/eisai-opts-for-father-son-succession-route-in-new-ceo-appointment/",
-            "published": "2026-12-18T16:33:03Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "What Could Lift Regeneron Stock?",
-            "url": "https://www.trefis.com/stock/regn/articles/636791/what-could-lift-regeneron-stock/2026-12-18",
-            "published": "2026-12-18T15:58:56Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Regeneron could benefit as multiple myeloma treatment shifts towards tolerability, UBS says",
-            "url": "https://www.proactiveinvestors.com/companies/news/1103699/regeneron-could-benefit-as-multiple-myeloma-treatment-shifts-towards-tolerability-ubs-says-1103699.html",
-            "published": "2026-12-16T19:00:00Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Regeneron's Multiple Myeloma Treatments Could Gain Ground on Potential Safety Benefits, UBS Says",
-            "url": "https://finance.yahoo.com/healthcare/articles/regeneron-apos-multiple-myeloma-treatments-175654208.html",
-            "published": "2026-12-16T17:56:54Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Intellia Wants To Be A Major Player In Gene Editing. Why The Biotech's CEO Is Optimistic.",
-            "url": "https://www.investors.com/news/technology/intellia-therapeutics-ceo-john-leonard-intellia-stock/?src=A00220&yptr=yahoo",
-            "published": "2026-12-16T13:00:39Z",
-            "status": "UNVERIFIED_LEAD"
-          }
-        ]
-      },
-      {
-        "ticker": "TRGP",
-        "checked_at": "2026-12-19T15:01:02.950685+00:00",
-        "events": [],
-        "news": [
-          {
-            "title": "ONEOK Is Down 11% From Its High. Is Its Dividend Yield a Bargain Now?",
-            "url": "https://www.tikr.com/blog/oneok-is-down-11-from-its-high-is-its-dividend-yield-a-bargain-now?ref=yahoofinancedividend&tlnk=yf-261218-5428mprv",
-            "published": "2026-12-18T14:59:11Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Want $6,600 In Passive Income? Invest $100,000 In Each of These 2 Pipeline Stocks",
-            "url": "https://247wallst.com/investing/2026/12/16/want-6600-in-passive-income-invest-100000-in-each-of-these-2-pipeline-stocks/",
-            "published": "2026-12-16T14:17:07Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Enterprise Products Is Up 11% in 2026: Is Its Dividend Still Worth Buying?",
-            "url": "https://www.tikr.com/blog/enterprise-products-is-up-13-in-2026-is-its-dividend-still-worth-buying?ref=yahoofinancedividend&tlnk=yf-261215-mfmf5j2w",
-            "published": "2026-12-15T18:50:52Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "ONEOK Is Up 19% in 2026: Is Its Dividend Still Worth Buying?",
-            "url": "https://www.tikr.com/blog/oneok-is-up-19-in-2026-is-its-dividend-still-worth-buying?ref=yahoofinancedividend&tlnk=yf-261215-w3f939fj",
-            "published": "2026-12-15T12:41:36Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Is Targa Resources Stock Outperforming the Nasdaq?",
-            "url": "https://www.barchart.com/story/news/9286802/is-targa-resources-stock-outperforming-the-nasdaq",
-            "published": "2026-12-15T11:31:13Z",
-            "status": "UNVERIFIED_LEAD"
-          }
-        ]
-      },
-      {
-        "ticker": "TSLA",
-        "checked_at": "2026-12-19T15:01:02.954118+00:00",
-        "events": [
-          {
-            "date": "2027-01-27",
-            "kind": "earnings",
-            "status": "UNVERIFIED_LEAD",
-            "source": "https://finance.yahoo.com/quote/TSLA/calendar/"
-          }
-        ],
-        "news": [
-          {
-            "title": "Tesla Earns 9X Waymo’s Profit Per Ride, Says Wells Fargo. Alphabet Has a Robotaxi Problem",
-            "url": "https://www.tikr.com/blog/tesla-earns-9x-waymos-profit-per-ride-says-wells-fargo-alphabet-has-a-robotaxi-problem?ref=yahoofinance&tlnk=yf-261219-925339r7",
-            "published": "2026-12-19T13:50:51Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Rivian Is Catching Up to Tesla Faster Than You Might Think",
-            "url": "https://www.fool.com/investing/2026/12/19/rivian-catching-up-to-tesla-faster-than-you-might-think/",
-            "published": "2026-12-19T13:50:01Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Dow Jones Futures: Market Has Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
-            "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-crowdstrike-tesla-spacex-stock-17-buys/?src=A00220&yptr=yahoo",
-            "published": "2026-12-19T13:03:42Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Elon Musk sends final warning to Americans before holidays amid chilling China news — will the US ‘1,000% go bankrupt’?",
-            "url": "https://finance.yahoo.com/economy/articles/elon-musk-sends-final-warning-123000906.html",
-            "published": "2026-12-19T12:30:00Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Howard Lutnick Grilled Over Nvidia’s China Chip Sales, Jassy Warns Of NYC Exit, Musk Maps Out Grok’s Next Models: Mag 7 Voices This Week",
-            "url": "https://stocktwits.com/news-articles/markets/equity/howard-lutnick-grilled-over-nvidia-china-chip-sales-jassy-warns-of-nyc-exit-musk-maps-out-grok-s-next-models-mag-7-voices-this-week/cNdIMtaRad4",
-            "published": "2026-12-19T12:30:00Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "TTWO",
-        "checked_at": "2026-12-19T15:01:03.065665+00:00",
+        "checked_at": "2026-12-23T12:39:30.869908+00:00",
         "events": [],
         "news": [
           {
-            "title": "“Nobody’s Gonna Need a Game Engine Anymore,” per Emad Mostaque. So Where Does That Leave Roblox?",
-            "url": "https://www.tikr.com/blog/emad-mostaque-game-engine-ai-roblox-take-two?ref=yahoofinance&tlnk=yf-261219-4cx93wh9",
-            "published": "2026-12-19T11:03:40Z",
+            "title": "Take Two Interactive Software (TTWO) Issued Takedowns Over An Unofficial AI Built PC Build",
+            "url": "https://finance.yahoo.com/technology/ai/articles/two-interactive-software-ttwo-issued-231417329.html",
+            "published": "2026-12-22T23:14:17Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Ramsey: ‘13% of America Took the Day Off to Play a Video Game’ as GTA 6 Sells a Record $3.79 Billion in One Day",
-            "url": "https://247wallst.com/personal-finance/2026/12/19/ramsey-13-of-america-took-the-day-off-to-play-a-video-game-as-gta-6-sells-a-record-3-79-billion-in-one-day/",
-            "published": "2026-12-19T10:07:44Z",
+            "title": "Take-Two Interactive (TTWO) Rises As Market Takes a Dip: Key Facts",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-ttwo-rises-market-215004117.html",
+            "published": "2026-12-22T21:50:04Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Take-Two’s Forecast Implies “Something Like 34 Million Copies” of GTA 6, Nicole Lapin Says. Is the Guide Too Conservative?",
-            "url": "https://www.tikr.com/blog/take-twos-forecast-implies-something-like-34-million-copies-of-gta-6-nicole-lapin-says-is-the-guide-too-conservative?ref=yahoofinance&tlnk=yf-261218-84vr8hvj",
-            "published": "2026-12-18T19:08:45Z",
+            "title": "What Next For Unity Stock After The Jump?",
+            "url": "https://www.trefis.com/stock/u/articles/637677/what-next-for-unity-stock-after-the-jump/2026-12-22",
+            "published": "2026-12-22T20:49:37Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "‘Grand Theft Auto VI’ Is Killing It in the U.K.",
-            "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/-grand-theft-auto-vi-is-killing-it-in-the-u-k--DvYMpC6UO6WifiIJwPDJ?siteid=yhoof2&yptr=yahoo",
-            "published": "2026-12-18T13:03:47Z",
+            "title": "What Explains Monday's Move In Roblox Stock?",
+            "url": "https://www.trefis.com/stock/rblx/articles/637685/what-explains-monday-s-move-in-roblox-stock/2026-12-22",
+            "published": "2026-12-22T20:43:27Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Take Two Interactive Software (TTWO) Stock May Be Near Fair Value As BioShock Plans Expand",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-software-ttwo-stock-090914534.html",
-            "published": "2026-12-17T09:09:14Z",
-            "status": "UNVERIFIED_LEAD"
-          }
-        ]
-      },
-      {
-        "ticker": "TXN",
-        "checked_at": "2026-12-19T15:01:03.147037+00:00",
-        "events": [
-          {
-            "date": "2027-01-26",
-            "kind": "earnings",
-            "status": "UNVERIFIED_LEAD",
-            "source": "https://finance.yahoo.com/quote/TXN/calendar/"
-          }
-        ],
-        "news": [
-          {
-            "title": "SEALSQ Targets $50 Million in 2027 Revenue as Texas Instruments Deal Takes Shape",
-            "url": "https://www.marketbeat.com/instant-alerts/event-sealsq-targets-50-million-in-2027-revenue-as-texas-instruments-deal-takes-shape-2026-12-18/?utm_source=yahoofinance&utm_medium=yahoofinance",
-            "published": "2026-12-18T21:12:18Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "What Changed For Monolithic Power Stock, And What Didn't?",
-            "url": "https://www.trefis.com/stock/mpwr/articles/636871/what-changed-for-monolithic-power-stock-and-what-didn-t/2026-12-18",
-            "published": "2026-12-18T20:44:53Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "What Just Happened To Applied Materials Stock?",
-            "url": "https://www.trefis.com/stock/amat/articles/636797/what-just-happened-to-applied-materials-stock/2026-12-18",
-            "published": "2026-12-18T16:31:01Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Micron Q1 Earnings Beat Estimates on Higher Prices and AI Demand",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/micron-q1-earnings-beat-estimates-125800861.html",
-            "published": "2026-12-18T12:58:00Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Tech Stocks Rebound: Here Are 5 Top-Ranked Names to Watch",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/tech-stocks-rebound-5-top-214700838.html",
-            "published": "2026-12-17T21:47:00Z",
+            "title": "MSGM vs. TTWO: Which Stock Is the Better Value Option?",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/msgm-vs-ttwo-stock-better-154004606.html",
+            "published": "2026-12-22T15:40:04Z",
             "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "UCG.MI",
-        "checked_at": "2026-12-19T15:01:03.183411+00:00",
+        "checked_at": "2026-12-23T12:39:31.014733+00:00",
         "events": [],
         "news": [
           {
-            "title": "3 Eurozone Bank Stocks Facing A New ECB Rate Test",
-            "url": "https://finance.yahoo.com/economy/policy/articles/3-eurozone-bank-stocks-facing-091022559.html",
-            "published": "2026-12-17T09:10:22Z",
+            "title": "UniCredit Is Finally Getting the Commerzbank It Wants",
+            "url": "https://app.moby.co/home/news/news-unicredit-is-finally-getting-the-commerzbank-it-wants?utm_source=yahoo_finance&utm_medium=rss",
+            "published": "2026-12-22T17:01:21Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Can the UniCredit-Commerzbank deal create the first successful pan-European bank?",
-            "url": "https://finance.yahoo.com/economy/policy/articles/unicredit-commerzbank-deal-create-first-124557126.html",
-            "published": "2026-12-10T12:45:57Z",
+            "title": "Commerzbank CEO to step down amid takeover by UniCredit",
+            "url": "https://www.euronews.com/2026/12/22/commerzbank-ceo-to-step-down-amid-takeover-by-unicredit",
+            "published": "2026-12-22T16:40:20Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Dollar Falls as Dismal Payrolls Weigh on Fed Outlook",
-            "url": "https://www.wsj.com/finance/currencies/yens-danger-zone-seen-at-162-163-per-dollar-cfa0a60b?siteid=yhoof2&yptr=yahoo",
-            "published": "2026-12-04T14:14:00Z",
+            "title": "Commerzbank CEO to step down amid takeover by UniCredit",
+            "url": "https://www.euronews.com/2026/12/22/commerzbank-ceo-to-step-down-amid-takeover-by-unicredit",
+            "published": "2026-12-22T16:40:20Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "3 European Bank Stocks With The Most To Gain From Consolidation",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/3-european-bank-stocks-most-001833658.html",
-            "published": "2026-12-03T00:18:33Z",
+            "title": "Commerzbank CEO to step down amid takeover by UniCredit",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/commerzbank-ceo-step-down-amid-092801429.html",
+            "published": "2026-12-22T09:28:01Z",
             "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "VRSN",
-        "checked_at": "2026-12-19T15:01:03.189150+00:00",
-        "events": [],
+        "checked_at": "2026-12-23T12:39:31.098843+00:00",
+        "events": [
+          {
+            "date": "2027-02-04",
+            "kind": "earnings",
+            "status": "UNVERIFIED_LEAD",
+            "source": "https://finance.yahoo.com/quote/VRSN/calendar/"
+          }
+        ],
         "news": [
           {
             "title": "VeriSign Stock: Is VRSN Outperforming the Technology Sector?",
@@ -1057,43 +474,6 @@
             "title": "Warren Buffett's Successor, Greg Abel, Pared Down One Virtual Monopoly While Piling Into Another",
             "url": "https://www.fool.com/investing/2026/12/01/warren-buffett-successor-greg-abel-pared-down-one-virtual-monopoly-while-piling-into-another/",
             "published": "2026-12-01T10:26:02Z",
-            "status": "UNVERIFIED_LEAD"
-          }
-        ]
-      },
-      {
-        "ticker": "VST",
-        "checked_at": "2026-12-19T15:01:03.302957+00:00",
-        "events": [],
-        "news": [
-          {
-            "title": "What Could Go Wrong With Vistra Stock?",
-            "url": "https://www.trefis.com/stock/vst/articles/636856/what-could-go-wrong-with-vistra-stock/2026-12-18",
-            "published": "2026-12-18T17:19:11Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Will Faster Nuclear Power Sales to AWS Boost Talen Energy's FCF?",
-            "url": "https://finance.yahoo.com/energy/articles/faster-nuclear-power-sales-aws-123900939.html",
-            "published": "2026-12-18T12:39:00Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Jefferies Cut Its Vistra Target to $163. It Still Sees 20% Upside",
-            "url": "https://www.tikr.com/blog/jefferies-cut-its-vistra-target-to-163-it-still-sees-20-upside?ref=yahoofinance&tlnk=yf-261218-95969c85",
-            "published": "2026-12-18T03:31:26Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Grandma’s “Safe” Utility Stocks Became AI Rocket Ships. Now They’re Falling Like Them, Too",
-            "url": "https://247wallst.com/investing/2026/12/17/grandmas-safe-utility-stocks-became-ai-rocket-ships-now-theyre-falling-like-them-too/",
-            "published": "2026-12-17T20:03:55Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Texas Clears Chevron’s 2.7-Gigawatt Gas Plant to Power Microsoft for 20 Years. Chevron Is Becoming a Power Company",
-            "url": "https://www.tikr.com/blog/texas-clears-chevrons-2-7-gigawatt-gas-plant-to-power-microsoft-for-20-years-chevron-is-becoming-a-power-company?ref=yahoofinance&tlnk=yf-261217-86jrf5rv",
-            "published": "2026-12-17T14:30:04Z",
             "status": "UNVERIFIED_LEAD"
           }
         ]
@@ -3263,352 +2643,179 @@
         "covered_winners": 0,
         "detected": 0,
         "missed": 0
-      }
-    ]
-  },
-  "watch_top": [
-    {
-      "ticker": "CDW",
-      "company": "CDW Corporation",
-      "close": 186.1,
-      "trigger": 189.238,
-      "stop": 178.196,
-      "target": 207.641,
-      "rr_gross": 1.67,
-      "rvol": 2.24,
-      "rs20": 0.0955,
-      "score": 82.9,
-      "status": "WATCH_NOT_APPROVED",
-      "pending_checks": [
-        "intraday_price_volume",
-        "verified_event_calendar",
-        "independent_catalyst_review"
-      ]
-    },
-    {
-      "ticker": "REGN",
-      "company": "Regeneron Pharmaceuticals",
-      "close": 1029.9,
-      "trigger": 1070.136,
-      "stop": 1031.996,
-      "target": 1133.702,
-      "rr_gross": 1.67,
-      "rvol": 1.82,
-      "rs20": 0.0971,
-      "score": 79.28,
-      "status": "WATCH_NOT_APPROVED",
-      "pending_checks": [
-        "intraday_price_volume",
-        "verified_event_calendar",
-        "independent_catalyst_review"
-      ]
-    },
-    {
-      "ticker": "AMGN",
-      "company": "Amgen",
-      "close": 475.54,
-      "trigger": 489.507,
-      "stop": 472.811,
-      "target": 517.334,
-      "rr_gross": 1.67,
-      "rvol": 3.04,
-      "rs20": 0.0705,
-      "score": 78.71,
-      "status": "WATCH_NOT_APPROVED",
-      "pending_checks": [
-        "intraday_price_volume",
-        "verified_event_calendar",
-        "independent_catalyst_review"
-      ]
-    },
-    {
-      "ticker": "DG",
-      "company": "Dollar General",
-      "close": 141.21,
-      "trigger": 142.284,
-      "stop": 135.27,
-      "target": 153.973,
-      "rr_gross": 1.67,
-      "rvol": 1.73,
-      "rs20": 0.0383,
-      "score": 78.62,
-      "status": "WATCH_NOT_APPROVED",
-      "pending_checks": [
-        "intraday_price_volume",
-        "verified_event_calendar",
-        "independent_catalyst_review"
-      ]
-    },
-    {
-      "ticker": "DPZ",
-      "company": "Domino's",
-      "close": 368.28,
-      "trigger": 370.548,
-      "stop": 357.427,
-      "target": 392.417,
-      "rr_gross": 1.67,
-      "rvol": 2.73,
-      "rs20": 0.0317,
-      "score": 77.26,
-      "status": "WATCH_NOT_APPROVED",
-      "pending_checks": [
-        "intraday_price_volume",
-        "verified_event_calendar",
-        "independent_catalyst_review"
-      ]
-    }
-  ],
-  "pool_checked": 31,
-  "rejected_count": 12,
-  "rejection_summary": {
-    "trigger below close": 1,
-    "insufficient volatility compression": 11,
-    "already moved >=5% in previous 5 sessions": 2
-  },
-  "research_top": [
-    {
-      "ticker": "CPAY",
-      "company": "Corpay",
-      "close": 471.49,
-      "trigger": 474.537,
-      "stop": 454.144,
-      "target": 508.526,
-      "score": 79.44,
-      "rvol": 2.2,
-      "compression": 0.88,
-      "reasons": [
-        "insufficient volatility compression"
-      ],
-      "status": "RESEARCH_NOT_APPROVED"
-    },
-    {
-      "ticker": "DIS",
-      "company": "Walt Disney Company (The)",
-      "close": 129.12,
-      "trigger": 133.621,
-      "stop": 129.645,
-      "target": 140.247,
-      "score": 65.28,
-      "rvol": 1.82,
-      "compression": 1.08,
-      "reasons": [
-        "insufficient volatility compression"
-      ],
-      "status": "RESEARCH_NOT_APPROVED"
-    },
-    {
-      "ticker": "MSI",
-      "company": "Motorola Solutions",
-      "close": 558.38,
-      "trigger": 574.278,
-      "stop": 556.238,
-      "target": 604.345,
-      "score": 63.43,
-      "rvol": 1.95,
-      "compression": 0.84,
-      "reasons": [
-        "insufficient volatility compression"
-      ],
-      "status": "RESEARCH_NOT_APPROVED"
-    },
-    {
-      "ticker": "V",
-      "company": "Visa Inc.",
-      "close": 428.21,
-      "trigger": 442.373,
-      "stop": 430.597,
-      "target": 462.0,
-      "score": 63.42,
-      "rvol": 2.05,
-      "compression": 1.19,
-      "reasons": [
-        "insufficient volatility compression"
-      ],
-      "status": "RESEARCH_NOT_APPROVED"
-    },
-    {
-      "ticker": "DOC",
-      "company": "Healthpeak Properties",
-      "close": 20.27,
-      "trigger": 20.964,
-      "stop": 20.266,
-      "target": 22.128,
-      "score": 61.47,
-      "rvol": 2.09,
-      "compression": 1.15,
-      "reasons": [
-        "insufficient volatility compression"
-      ],
-      "status": "RESEARCH_NOT_APPROVED"
-    },
-    {
-      "ticker": "A",
-      "company": "Agilent Technologies",
-      "close": 184.58,
-      "trigger": 189.368,
-      "stop": 182.924,
-      "target": 200.107,
-      "score": 60.95,
-      "rvol": 2.03,
-      "compression": 1.0,
-      "reasons": [
-        "insufficient volatility compression"
-      ],
-      "status": "RESEARCH_NOT_APPROVED"
-    },
-    {
-      "ticker": "WAT",
-      "company": "Waters Corporation",
-      "close": 483.29,
-      "trigger": 493.154,
-      "stop": 474.649,
-      "target": 523.997,
-      "score": 60.44,
-      "rvol": 1.37,
-      "compression": 0.97,
-      "reasons": [
-        "insufficient volatility compression"
-      ],
-      "status": "RESEARCH_NOT_APPROVED"
-    },
-    {
-      "ticker": "VRSN",
-      "company": "Verisign",
-      "close": 330.67,
-      "trigger": 344.568,
-      "stop": 330.895,
-      "target": 367.355,
-      "score": 58.0,
-      "rvol": 2.34,
-      "compression": 0.75,
-      "reasons": [
-        "insufficient volatility compression"
-      ],
-      "status": "RESEARCH_NOT_APPROVED"
-    }
-  ],
-  "strategy_watch": {
-    "EARLY_MOMENTUM": [
+      },
       {
-        "ticker": "TRGP",
-        "company": "Targa Resources",
+        "asof": "2026-12-18",
+        "next_session": "2026-12-22",
+        "strategy": "BREAKOUT",
+        "band": "2-4",
+        "covered_winners": 0,
+        "detected": 0,
+        "missed": 0
+      },
+      {
+        "asof": "2026-12-18",
+        "next_session": "2026-12-22",
+        "strategy": "BREAKOUT",
+        "band": "4-10",
+        "covered_winners": 0,
+        "detected": 0,
+        "missed": 0
+      },
+      {
+        "asof": "2026-12-18",
+        "next_session": "2026-12-22",
+        "strategy": "BREAKOUT",
+        "band": "10-inf",
+        "covered_winners": 0,
+        "detected": 0,
+        "missed": 0
+      },
+      {
+        "asof": "2026-12-18",
+        "next_session": "2026-12-22",
+        "strategy": "PULLBACK",
+        "band": "2-4",
+        "covered_winners": 0,
+        "detected": 0,
+        "missed": 0
+      },
+      {
+        "asof": "2026-12-18",
+        "next_session": "2026-12-22",
+        "strategy": "PULLBACK",
+        "band": "4-10",
+        "covered_winners": 0,
+        "detected": 0,
+        "missed": 0
+      },
+      {
+        "asof": "2026-12-18",
+        "next_session": "2026-12-22",
+        "strategy": "PULLBACK",
+        "band": "10-inf",
+        "covered_winners": 0,
+        "detected": 0,
+        "missed": 0
+      },
+      {
+        "asof": "2026-12-18",
+        "next_session": "2026-12-22",
+        "strategy": "MEAN_REVERSION",
+        "band": "2-4",
+        "covered_winners": 0,
+        "detected": 0,
+        "missed": 0
+      },
+      {
+        "asof": "2026-12-18",
+        "next_session": "2026-12-22",
+        "strategy": "MEAN_REVERSION",
+        "band": "4-10",
+        "covered_winners": 0,
+        "detected": 0,
+        "missed": 0
+      },
+      {
+        "asof": "2026-12-18",
+        "next_session": "2026-12-22",
+        "strategy": "MEAN_REVERSION",
+        "band": "10-inf",
+        "covered_winners": 0,
+        "detected": 0,
+        "missed": 0
+      },
+      {
+        "asof": "2026-12-18",
+        "next_session": "2026-12-22",
         "strategy": "EARLY_MOMENTUM",
-        "reason": "Accélération relative émergente",
-        "close": 305.66,
-        "trigger": 308.468,
-        "stop": 296.549,
-        "target": 326.691,
-        "rr_gross": 1.53,
-        "rvol": 1.6,
-        "rs20": 0.0515,
-        "status": "RESEARCH_NOT_APPROVED"
-      }
-    ],
-    "MEAN_REVERSION": [
-      {
-        "ticker": "MAS",
-        "company": "Masco",
-        "strategy": "MEAN_REVERSION",
-        "reason": "Rebond après écart négatif à la moyenne 20j",
-        "close": 77.47,
-        "trigger": 78.278,
-        "stop": 75.194,
-        "target": 83.599,
-        "rr_gross": 1.72,
-        "rvol": 4.36,
-        "rs20": -0.0837,
-        "status": "RESEARCH_NOT_APPROVED"
+        "band": "2-4",
+        "covered_winners": 0,
+        "detected": 0,
+        "missed": 0
       },
       {
-        "ticker": "GILD",
-        "company": "Gilead Sciences",
-        "strategy": "MEAN_REVERSION",
-        "reason": "Rebond après écart négatif à la moyenne 20j",
-        "close": 156.56,
-        "trigger": 157.057,
-        "stop": 150.117,
-        "target": 167.897,
-        "rr_gross": 1.56,
-        "rvol": 2.73,
-        "rs20": -0.0744,
-        "status": "RESEARCH_NOT_APPROVED"
-      }
-    ],
-    "RELATIVE_STRENGTH": [
-      {
-        "ticker": "ON",
-        "company": "ON Semiconductor",
-        "strategy": "RELATIVE_STRENGTH",
-        "reason": "Surperformance récente en accélération",
-        "close": 71.8,
-        "trigger": 71.982,
-        "stop": 68.09,
-        "target": 79.402,
-        "rr_gross": 1.91,
-        "rvol": 1.35,
-        "rs20": 0.0731,
-        "status": "RESEARCH_NOT_APPROVED"
+        "asof": "2026-12-18",
+        "next_session": "2026-12-22",
+        "strategy": "EARLY_MOMENTUM",
+        "band": "4-10",
+        "covered_winners": 0,
+        "detected": 0,
+        "missed": 0
       },
       {
-        "ticker": "TSLA",
-        "company": "Tesla, Inc.",
-        "strategy": "RELATIVE_STRENGTH",
-        "reason": "Surperformance récente en accélération",
-        "close": 393.33,
-        "trigger": 394.214,
-        "stop": 375.258,
-        "target": 430.358,
-        "rr_gross": 1.91,
-        "rvol": 1.59,
-        "rs20": 0.0311,
-        "status": "RESEARCH_NOT_APPROVED"
+        "asof": "2026-12-18",
+        "next_session": "2026-12-22",
+        "strategy": "EARLY_MOMENTUM",
+        "band": "10-inf",
+        "covered_winners": 0,
+        "detected": 0,
+        "missed": 0
       },
       {
-        "ticker": "TXN",
-        "company": "Texas Instruments",
+        "asof": "2026-12-18",
+        "next_session": "2026-12-22",
         "strategy": "RELATIVE_STRENGTH",
-        "reason": "Surperformance récente en accélération",
-        "close": 299.9,
-        "trigger": 300.64,
-        "stop": 287.318,
-        "target": 325.805,
-        "rr_gross": 1.89,
-        "rvol": 3.55,
-        "rs20": 0.0301,
-        "status": "RESEARCH_NOT_APPROVED"
+        "band": "2-4",
+        "covered_winners": 0,
+        "detected": 0,
+        "missed": 0
       },
       {
-        "ticker": "VST",
-        "company": "Vistra Corp.",
+        "asof": "2026-12-18",
+        "next_session": "2026-12-22",
         "strategy": "RELATIVE_STRENGTH",
-        "reason": "Surperformance récente en accélération",
-        "close": 139.86,
-        "trigger": 140.21,
-        "stop": 134.165,
-        "target": 151.599,
-        "rr_gross": 1.88,
-        "rvol": 1.53,
-        "rs20": 0.1071,
-        "status": "RESEARCH_NOT_APPROVED"
+        "band": "4-10",
+        "covered_winners": 0,
+        "detected": 0,
+        "missed": 0
       },
       {
-        "ticker": "EME",
-        "company": "Emcor",
+        "asof": "2026-12-18",
+        "next_session": "2026-12-22",
         "strategy": "RELATIVE_STRENGTH",
-        "reason": "Surperformance récente en accélération",
-        "close": 687.22,
-        "trigger": 689.008,
-        "stop": 665.066,
-        "target": 733.317,
-        "rr_gross": 1.85,
-        "rvol": 1.94,
-        "rs20": 0.061,
-        "status": "RESEARCH_NOT_APPROVED"
+        "band": "10-inf",
+        "covered_winners": 0,
+        "detected": 0,
+        "missed": 0
+      },
+      {
+        "asof": "2026-12-18",
+        "next_session": "2026-12-22",
+        "strategy": "EVENT_DRIVEN",
+        "band": "2-4",
+        "covered_winners": 0,
+        "detected": 0,
+        "missed": 0
+      },
+      {
+        "asof": "2026-12-18",
+        "next_session": "2026-12-22",
+        "strategy": "EVENT_DRIVEN",
+        "band": "4-10",
+        "covered_winners": 0,
+        "detected": 0,
+        "missed": 0
+      },
+      {
+        "asof": "2026-12-18",
+        "next_session": "2026-12-22",
+        "strategy": "EVENT_DRIVEN",
+        "band": "10-inf",
+        "covered_winners": 0,
+        "detected": 0,
+        "missed": 0
       }
     ]
   },
+  "watch_top": [],
+  "pool_checked": 0,
+  "rejected_count": 0,
+  "rejection_summary": {},
+  "research_top": [],
+  "strategy_watch": {},
   "screening_audit": {
-    "snapshot_count": 22,
+    "snapshot_count": 23,
     "minimum_sample_for_decision": 30,
     "results": [
       {
@@ -3765,5 +2972,5 @@
   "in_confirmed": 0,
   "approved_forecasts": 0,
   "source": "Frogbx/sp_500/data/latest.json + data/opportunities.json",
-  "published_at": "2026-12-22T12:37:09.361571+00:00"
+  "published_at": "2026-12-23T12:40:03.595823+00:00"
 }
