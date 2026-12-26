@@ -1,12 +1,12 @@
 {
-  "id": 51887892772,
-  "run_number": 97,
-  "status": "completed",
-  "conclusion": "failure",
-  "created_at": "2026-12-26T03:04:40Z",
-  "updated_at": "2026-12-26T03:06:39Z",
-  "run_started_at": "2026-12-26T03:04:40Z",
+  "id": 51943892288,
+  "run_number": 98,
+  "status": "in_progress",
+  "conclusion": null,
+  "created_at": "2026-12-26T11:53:34Z",
+  "updated_at": "2026-12-26T11:53:41Z",
+  "run_started_at": "2026-12-26T11:53:34Z",
   "event": "schedule",
-  "html_url": "https://github.com/Frogbx/sp_500/actions/runs/51887892772",
-  "checked_at": "2026-12-26T11:37:42.624915+00:00"
+  "html_url": "https://github.com/Frogbx/sp_500/actions/runs/51943892288",
+  "checked_at": "2026-12-26T11:53:43.984803+00:00"
 }
