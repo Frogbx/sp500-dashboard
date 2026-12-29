@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-12-29T13:54:34.193525+00:00",
+  "created_at": "2026-12-29T17:17:58.561033+00:00",
   "latest_bar": "2026-12-28",
   "fresh_count": 503,
   "reference_count": 503,
@@ -12,7 +12,7 @@
   },
   "europe": {
     "latest_bar": "2026-12-28",
-    "created_at": "2026-12-29T13:54:48.261550+00:00",
+    "created_at": "2026-12-29T17:18:12.167973+00:00",
     "reference_count": 43,
     "fresh_count": 43,
     "degraded": false,
@@ -117,11 +117,11 @@
     "universe": "43-stock pilot BE/NL/FR/DE/IT (not STOXX Europe 600)"
   },
   "catalyst_leads": {
-    "created_at": "2026-12-29T13:54:38.484713+00:00",
+    "created_at": "2026-12-29T17:18:02.537310+00:00",
     "results": [
       {
         "ticker": "A",
-        "checked_at": "2026-12-29T13:54:37.010857+00:00",
+        "checked_at": "2026-12-29T17:18:01.653935+00:00",
         "events": [],
         "news": [
           {
@@ -158,7 +158,7 @@
       },
       {
         "ticker": "ACA.PA",
-        "checked_at": "2026-12-29T13:54:37.011137+00:00",
+        "checked_at": "2026-12-29T17:18:01.654231+00:00",
         "events": [
           {
             "date": "2027-02-04",
@@ -202,7 +202,7 @@
       },
       {
         "ticker": "APH",
-        "checked_at": "2026-12-29T13:54:37.011849+00:00",
+        "checked_at": "2026-12-29T17:18:01.655068+00:00",
         "events": [
           {
             "date": "2027-01-27",
@@ -212,6 +212,12 @@
           }
         ],
         "news": [
+          {
+            "title": "Want $1,000 In Passive Income? Invest $50,000 In Each of These 2 AI Infrastructure Dividend Stocks",
+            "url": "https://247wallst.com/investing/2026/12/29/want-1000-in-passive-income-invest-50000-in-each-of-these-2-ai-infrastructure-dividend-stocks/",
+            "published": "2026-12-29T14:17:46Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "Which corners of tech sector look best positioned to outperform in 2027?",
             "url": "https://finance.yahoo.com/technology/articles/corners-tech-sector-look-best-131737512.html",
@@ -235,18 +241,12 @@
             "url": "https://finance.yahoo.com/technology/ai/articles/corning-rides-ai-infrastructure-strength-112100532.html",
             "published": "2026-12-24T11:21:00Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "How Much Upside is Left in Amphenol (APH)? Wall Street Analysts Think 37.06%",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/much-upside-left-amphenol-aph-135503645.html",
-            "published": "2026-12-23T13:55:03Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "BNP.PA",
-        "checked_at": "2026-12-29T13:54:37.013847+00:00",
+        "checked_at": "2026-12-29T17:18:01.656339+00:00",
         "events": [
           {
             "date": "2027-02-02",
@@ -290,7 +290,7 @@
       },
       {
         "ticker": "BSX",
-        "checked_at": "2026-12-29T13:54:37.373000+00:00",
+        "checked_at": "2026-12-29T17:18:01.983809+00:00",
         "events": [
           {
             "date": "2027-02-10",
@@ -300,6 +300,12 @@
           }
         ],
         "news": [
+          {
+            "title": "The 5 Worst Hedge Fund Bets of 2026",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/5-worst-hedge-fund-bets-164253707.html",
+            "published": "2026-12-29T16:42:53Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "Boston Scientific, medtech valuations and Farapulse market share outlook",
             "url": "https://finance.yahoo.com/healthcare/articles/boston-scientific-medtech-valuations-farapulse-182827442.html",
@@ -323,24 +329,24 @@
             "url": "https://finance.yahoo.com/healthcare/articles/isrg-faces-asc-competition-ecosystem-131200522.html",
             "published": "2026-12-28T13:12:00Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Can SYK Stock Bounce 50% After Its Latest Drop?",
-            "url": "https://www.trefis.com/stock/syk/articles/638230/can-syk-stock-bounce-50-after-its-latest-drop/2026-12-24",
-            "published": "2026-12-24T17:06:07Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "DLTR",
-        "checked_at": "2026-12-29T13:54:37.412357+00:00",
+        "checked_at": "2026-12-29T17:18:02.027525+00:00",
         "events": [],
         "news": [
           {
             "title": "The One Thing To Settle Before Buying Dollar Tree Stock",
             "url": "https://www.trefis.com/stock/dltr/articles/639812/the-one-thing-to-settle-before-buying-dollar-tree-stock/2026-12-29",
             "published": "2026-12-29T13:20:21Z",
+            "status": "UNVERIFIED_LEAD"
+          },
+          {
+            "title": "Can Dollar Tree's Brand Revamp Attract Higher-Income Shoppers?",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/dollar-trees-brand-revamp-attract-131600274.html",
+            "published": "2026-12-29T13:16:00Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
@@ -360,18 +366,12 @@
             "url": "https://www.kiplinger.com/investing/stocks/stocks-end-lower-after-us-attacks-cuba-stock-market-today",
             "published": "2026-12-28T21:11:20Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "How One Firm Is Using AI to Help Retailers Source Shoe Inventory",
-            "url": "https://wwd.com/footwear-news/shoe-industry-news/ai-platform-diva-wholesale-volume-inventory-brett-rose-1239466613/",
-            "published": "2026-12-28T20:34:12Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "GLE.PA",
-        "checked_at": "2026-12-29T13:54:37.472091+00:00",
+        "checked_at": "2026-12-29T17:18:02.029178+00:00",
         "events": [
           {
             "date": "2027-02-04",
@@ -415,7 +415,7 @@
       },
       {
         "ticker": "GOOGL",
-        "checked_at": "2026-12-29T13:54:37.485745+00:00",
+        "checked_at": "2026-12-29T17:18:02.090095+00:00",
         "events": [
           {
             "date": "2027-02-03",
@@ -426,40 +426,40 @@
         ],
         "news": [
           {
-            "title": "1 Quantum Computing Stock to Buy in 2027, and 1 to Sell",
-            "url": "https://www.fool.com/investing/2026/12/29/1-quantum-computing-stock-to-buy-in-2027-and-1-to-sell/",
-            "published": "2026-12-29T13:20:02Z",
+            "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+            "url": "https://finance.yahoo.com/technology/ai/articles/nvidias-grip-ai-market-loosens-170325560.html",
+            "published": "2026-12-29T17:08:12Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "TeraWulf Is Worth $5.4 Billion and Just Borrowed $5.25 Billion to Build for Anthropic",
-            "url": "https://247wallst.com/investing/2026/12/29/terawulf-is-worth-5-4-billion-and-just-borrowed-5-25-billion-to-build-for-anthropic/",
-            "published": "2026-12-29T13:03:46Z",
+            "title": "Is Reddit Stock's Next Big Thing Already Here?",
+            "url": "https://www.trefis.com/stock/rddt/articles/639747/is-reddit-stock-s-next-big-thing-already-here/2026-12-29",
+            "published": "2026-12-29T16:53:26Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Sheryl Sandberg nearly took Facebook's first offer — until her husband stepped in. Why asking for more can pay off big",
-            "url": "https://finance.yahoo.com/small-business/articles/sheryl-sandberg-nearly-took-facebooks-130000628.html",
-            "published": "2026-12-29T13:00:00Z",
+            "title": "Google AI code stolen in Christmas Day hack",
+            "url": "https://uk.finance.yahoo.com/news/google-ai-code-stolen-christmas-164045021.html",
+            "published": "2026-12-29T16:40:45Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Cloud AI Today - Oman Boosts AI Adoption With Omantel-Dyna Partnership",
-            "url": "https://finance.yahoo.com/technology/ai/articles/cloud-ai-today-oman-boosts-123724458.html",
-            "published": "2026-12-29T12:37:24Z",
+            "title": "Top Midday Stories: CEOs of AI Giants to Testify Feb. 9 Before House Panel; Google Says Cyber Attacker Breached Gemini Cloud Testing Environment",
+            "url": "https://finance.yahoo.com/technology/ai/articles/top-midday-stories-ceos-ai-163840035.html",
+            "published": "2026-12-29T16:38:40Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Netflix’s Missing TV Hits Are “Champagne Challenges.” Its Next Price Hike Matters More",
-            "url": "https://www.tikr.com/blog/netflixs-missing-tv-hits-are-champagne-challenges-its-next-price-hike-matters-more?ref=yahoofinance&tlnk=yf-261229-gpq25pgp",
-            "published": "2026-12-29T12:32:04Z",
+            "title": "Update: Market Chatter: CEOs of AI Giants to Testify Feb. 9 Before House Panel",
+            "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-ceos-ai-giants-163551258.html",
+            "published": "2026-12-29T16:35:51Z",
             "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "INGA.AS",
-        "checked_at": "2026-12-29T13:54:37.587452+00:00",
+        "checked_at": "2026-12-29T17:18:02.108482+00:00",
         "events": [
           {
             "date": "2027-01-28",
@@ -491,7 +491,7 @@
       },
       {
         "ticker": "MLM",
-        "checked_at": "2026-12-29T13:54:37.625518+00:00",
+        "checked_at": "2026-12-29T17:18:02.204642+00:00",
         "events": [
           {
             "date": "2027-02-10",
@@ -535,7 +535,7 @@
       },
       {
         "ticker": "NSC",
-        "checked_at": "2026-12-29T13:54:37.641168+00:00",
+        "checked_at": "2026-12-29T17:18:02.255028+00:00",
         "events": [
           {
             "date": "2027-01-28",
@@ -545,6 +545,18 @@
           }
         ],
         "news": [
+          {
+            "title": "Why CSX's Per-Share Profit Flatters The Railroad",
+            "url": "https://www.trefis.com/stock/csx/articles/639864/why-csx-s-per-share-profit-flatters-the-railroad/2026-12-29",
+            "published": "2026-12-29T15:45:03Z",
+            "status": "UNVERIFIED_LEAD"
+          },
+          {
+            "title": "Year in Review: Five Logistics M&As Shaking Up Apparel Supply Chains",
+            "url": "https://wwd.com/sourcing-journal/logistics/year-in-review-five-logistics-deals-apparel-supply-chain-2026-mergers-acquisitions-1239514231/",
+            "published": "2026-12-29T15:30:00Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "At 65, He Sues the Boss Who Asked Why He Hadn’t Retired and Wins $1.6 Million. Now Social Security Wants Back the Checks He Lived On While He Fought",
             "url": "https://247wallst.com/personal-finance/social-security/2026/12/27/at-65-he-sues-the-boss-who-asked-why-he-hadnt-retired-and-wins-1-6-million-now-social-security-wants-back-the-checks-he-lived-on-while-he-fought/",
@@ -562,24 +574,12 @@
             "url": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-cummins-vs-union-pacific?ref=yahoofinancedividend&tlnk=yf-261224-4322h9m4",
             "published": "2026-12-24T11:06:58Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Union Pacific fumbles latest STB directives for Norfolk Southern merger",
-            "url": "https://www.supplychaindive.com/news/union-pacific-fumbles-latest-stb-directives-for-norfolk-southern-merger/886639/",
-            "published": "2026-12-23T18:02:00Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "3 Railroad Stocks That Keep Paying Dividends Through Economic Booms and Busts",
-            "url": "https://247wallst.com/investing/2026/12/23/3-railroad-stocks-that-keep-paying-dividends-through-economic-booms-and-busts/",
-            "published": "2026-12-23T16:47:11Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "PODD",
-        "checked_at": "2026-12-29T13:54:37.722357+00:00",
+        "checked_at": "2026-12-29T17:18:02.304663+00:00",
         "events": [],
         "news": [
           {
@@ -616,7 +616,7 @@
       },
       {
         "ticker": "TTWO",
-        "checked_at": "2026-12-29T13:54:37.777688+00:00",
+        "checked_at": "2026-12-29T17:18:02.311974+00:00",
         "events": [
           {
             "date": "2027-02-09",
@@ -626,6 +626,18 @@
           }
         ],
         "news": [
+          {
+            "title": "GTA VI Hype vs. Real Cash Flow: Own Take-Two Interactive or Hide in Visa’s Tollbooth?",
+            "url": "https://247wallst.com/investing/2026/12/29/gta-vi-hype-vs-real-cash-flow-own-take-two-interactive-or-hide-in-visas-tollbooth/",
+            "published": "2026-12-29T13:43:42Z",
+            "status": "UNVERIFIED_LEAD"
+          },
+          {
+            "title": "Take-Two's GTA VI Bet: Can It Drive Sustainable Revenue Growth?",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/twos-gta-vi-bet-drive-132400973.html",
+            "published": "2026-12-29T13:24:00Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "Roblox Stock's Run Was Hiding In Plain Sight",
             "url": "https://www.trefis.com/stock/rblx/articles/639135/roblox-stock-s-run-was-hiding-in-plain-sight/2026-12-28",
@@ -643,24 +655,12 @@
             "url": "https://www.fool.com/investing/2026/12/28/the-4-best-entertainment-stocks-to-own-for-2027-after-a-season-of-record-breaking-hits/",
             "published": "2026-12-28T11:43:02Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "AI has created a golden age of piracy",
-            "url": "https://uk.finance.yahoo.com/news/ai-created-golden-age-piracy-100000181.html",
-            "published": "2026-12-26T10:00:00Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Take-Two Stock Is Lower Than the Day Before GTA 6 Launch Despite It Making $3.79 Billion on Day One",
-            "url": "https://247wallst.com/investing/2026/12/25/take-two-stock-is-lower-than-the-day-before-gta-6-launch-despite-it-making-3-79-billion-on-day-one/",
-            "published": "2026-12-25T16:57:44Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "UCG.MI",
-        "checked_at": "2026-12-29T13:54:37.778863+00:00",
+        "checked_at": "2026-12-29T17:18:02.323888+00:00",
         "events": [
           {
             "date": "2027-02-09",
@@ -704,7 +704,7 @@
       },
       {
         "ticker": "UPS",
-        "checked_at": "2026-12-29T13:54:37.789599+00:00",
+        "checked_at": "2026-12-29T17:18:02.380416+00:00",
         "events": [
           {
             "date": "2027-01-26",
@@ -714,6 +714,12 @@
           }
         ],
         "news": [
+          {
+            "title": "UPS seeks court order to recover 170K stranded parcels from UniUni",
+            "url": "https://finance.yahoo.com/small-business/articles/ups-seeks-court-order-recover-155720070.html",
+            "published": "2026-12-29T15:57:20Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "A $400,000 Portfolio in UPS, Altria and Edison International Pays $22,844 a Year in Dividends. Here’s What Happens if One Cuts",
             "url": "https://www.tikr.com/blog/a-400000-portfolio-in-ups-altria-and-edison-international-pays-23380-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261228-p9fx5225",
@@ -737,18 +743,12 @@
             "url": "https://www.fool.com/investing/2026/12/27/fedex-stock-has-gained-about-twice-as-much-as-ups-stock-in-2026-here-s-the-one-i-think-looks-better-for-2027/",
             "published": "2026-12-28T03:32:02Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "UPS Pays $5.4 Billion in Dividends and Just Ordered 20 Boeing 777s. Can Its Cash Cover Both?",
-            "url": "https://www.tikr.com/blog/ups-pays-5-4-billion-in-dividends-and-just-ordered-20-boeing-777s-can-its-cash-cover-both?ref=yahoofinance&tlnk=yf-261226-xcj76g5q",
-            "published": "2026-12-26T16:50:33Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "VRSN",
-        "checked_at": "2026-12-29T13:54:37.941039+00:00",
+        "checked_at": "2026-12-29T17:18:02.392674+00:00",
         "events": [
           {
             "date": "2027-02-04",
@@ -4022,5 +4022,5 @@
   "in_confirmed": 0,
   "approved_forecasts": 0,
   "source": "Frogbx/sp_500/data/latest.json + data/opportunities.json",
-  "published_at": "2026-12-29T13:55:09.938039+00:00"
+  "published_at": "2026-12-29T17:18:33.577613+00:00"
 }
