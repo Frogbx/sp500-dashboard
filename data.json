@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-12-30T03:34:14.774439+00:00",
+  "created_at": "2026-12-30T13:06:39.516440+00:00",
   "latest_bar": "2026-12-29",
   "fresh_count": 503,
   "reference_count": 503,
@@ -11,8 +11,8 @@
     "above_10": 0
   },
   "europe": {
-    "latest_bar": "2026-12-28",
-    "created_at": "2026-12-30T03:34:26.414508+00:00",
+    "latest_bar": "2026-12-29",
+    "created_at": "2026-12-30T13:06:53.509660+00:00",
     "reference_count": 43,
     "fresh_count": 43,
     "degraded": false,
@@ -21,95 +21,95 @@
         "ticker": "WKL.AS",
         "company": "Wolters Kluwer",
         "currency": "EUR",
-        "asof": "2026-12-28",
-        "close": 97.14,
-        "score": 76.65,
-        "rs20": 0.064,
-        "relative_volume": 0.56,
+        "asof": "2026-12-29",
+        "close": 97.74,
+        "score": 83.56,
+        "rs20": 0.0803,
+        "relative_volume": 0.39,
         "compression": 2.11,
-        "proximity": 0.015,
+        "proximity": 0.0088,
         "recent_max_gain_pct": 2.01,
-        "recent_5d_return_pct": 2.167,
-        "atr14": 1.699,
+        "recent_5d_return_pct": 2.346,
+        "atr14": 1.677,
         "trigger": 98.797,
-        "stop": 96.249,
-        "target": 103.044,
-        "eligible": true
-      },
-      {
-        "ticker": "UCG.MI",
-        "company": "UniCredit",
-        "currency": "EUR",
-        "asof": "2026-12-28",
-        "close": 81.94,
-        "score": 74.66,
-        "rs20": 0.0652,
-        "relative_volume": 0.33,
-        "compression": 1.43,
-        "proximity": 0.0022,
-        "recent_max_gain_pct": 1.641,
-        "recent_5d_return_pct": 4.689,
-        "atr14": 1.8,
-        "trigger": 82.284,
-        "stop": 79.584,
-        "target": 86.784,
+        "stop": 96.281,
+        "target": 102.99,
         "eligible": true
       },
       {
         "ticker": "CS.PA",
         "company": "AXA",
         "currency": "EUR",
-        "asof": "2026-12-28",
-        "close": 48.9,
-        "score": 70.6,
-        "rs20": 0.0346,
-        "relative_volume": 0.38,
-        "compression": 1.88,
-        "proximity": -0.0031,
+        "asof": "2026-12-29",
+        "close": 48.96,
+        "score": 73.54,
+        "rs20": 0.0393,
+        "relative_volume": 0.46,
+        "compression": 1.86,
+        "proximity": -0.0008,
         "recent_max_gain_pct": 1.78,
-        "recent_5d_return_pct": 4.02,
-        "atr14": 0.63,
-        "trigger": 48.847,
-        "stop": 47.903,
-        "target": 50.422,
+        "recent_5d_return_pct": 3.729,
+        "atr14": 0.59,
+        "trigger": 49.018,
+        "stop": 48.133,
+        "target": 50.493,
         "eligible": true
       },
       {
-        "ticker": "AIR.PA",
-        "company": "Airbus",
+        "ticker": "CAP.PA",
+        "company": "Capgemini",
         "currency": "EUR",
-        "asof": "2026-12-28",
-        "close": 209.4,
-        "score": 62.47,
-        "rs20": 0.0382,
-        "relative_volume": 0.5,
-        "compression": 1.28,
-        "proximity": 0.0086,
-        "recent_max_gain_pct": 3.895,
-        "recent_5d_return_pct": 4.973,
-        "atr14": 4.401,
-        "trigger": 211.622,
-        "stop": 205.021,
-        "target": 222.624,
+        "asof": "2026-12-29",
+        "close": 130.8,
+        "score": 70.85,
+        "rs20": 0.0634,
+        "relative_volume": 0.55,
+        "compression": 1.0,
+        "proximity": 0.0011,
+        "recent_max_gain_pct": 1.177,
+        "recent_5d_return_pct": 2.468,
+        "atr14": 2.957,
+        "trigger": 131.212,
+        "stop": 126.776,
+        "target": 138.605,
         "eligible": true
       },
       {
         "ticker": "RWE.DE",
         "company": "RWE",
         "currency": "EUR",
-        "asof": "2026-12-28",
-        "close": 61.0,
-        "score": 59.71,
-        "rs20": 0.0303,
-        "relative_volume": 0.45,
-        "compression": 1.3,
-        "proximity": 0.0089,
+        "asof": "2026-12-29",
+        "close": 60.8,
+        "score": 66.92,
+        "rs20": 0.029,
+        "relative_volume": 0.52,
+        "compression": 2.03,
+        "proximity": 0.0122,
         "recent_max_gain_pct": 1.012,
-        "recent_5d_return_pct": 3.741,
-        "atr14": 1.044,
+        "recent_5d_return_pct": 2.981,
+        "atr14": 1.016,
         "trigger": 61.663,
-        "stop": 60.097,
-        "target": 64.274,
+        "stop": 60.14,
+        "target": 64.202,
+        "eligible": true
+      },
+      {
+        "ticker": "AIR.PA",
+        "company": "Airbus",
+        "currency": "EUR",
+        "asof": "2026-12-29",
+        "close": 208.95,
+        "score": 64.89,
+        "rs20": 0.0485,
+        "relative_volume": 0.49,
+        "compression": 1.31,
+        "proximity": 0.0108,
+        "recent_max_gain_pct": 1.422,
+        "recent_5d_return_pct": 0.82,
+        "atr14": 4.169,
+        "trigger": 211.622,
+        "stop": 205.37,
+        "target": 222.044,
         "eligible": true
       }
     ],
@@ -117,11 +117,11 @@
     "universe": "43-stock pilot BE/NL/FR/DE/IT (not STOXX Europe 600)"
   },
   "catalyst_leads": {
-    "created_at": "2026-12-30T03:34:19.291628+00:00",
+    "created_at": "2026-12-30T13:06:44.031064+00:00",
     "results": [
       {
         "ticker": "ABNB",
-        "checked_at": "2026-12-30T03:34:17.966718+00:00",
+        "checked_at": "2026-12-30T13:06:42.698895+00:00",
         "events": [
           {
             "date": "2027-02-11",
@@ -131,6 +131,12 @@
           }
         ],
         "news": [
+          {
+            "title": "3 Unstoppable Consumer Stocks to Hold Through 2030",
+            "url": "https://www.fool.com/investing/2026/12/30/3-unstoppable-consumer-stocks-to-hold-through-2030/",
+            "published": "2026-12-30T11:24:02Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "Is Booking Stock About To Rebound Again?",
             "url": "https://www.trefis.com/stock/bkng/articles/638942/is-booking-stock-about-to-rebound-again/2026-12-28",
@@ -154,18 +160,12 @@
             "url": "https://www.tikr.com/blog/opinion-bookings-selloff-is-mostly-over-ai-fears-which-are-unfounded-time-to-buy?ref=yahoofinance&tlnk=yf-261224-4wp6q77r",
             "published": "2026-12-24T13:38:29Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Breakfast News: 4 Stocks That Surprised Us in 2026",
-            "url": "https://www.fool.com/investing/breakfast-news/2026/12/24/breakfast-news/",
-            "published": "2026-12-24T11:35:02Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "ACA.PA",
-        "checked_at": "2026-12-30T03:34:17.967009+00:00",
+        "checked_at": "2026-12-30T13:06:42.699176+00:00",
         "events": [
           {
             "date": "2027-02-04",
@@ -209,7 +209,7 @@
       },
       {
         "ticker": "ADP",
-        "checked_at": "2026-12-30T03:34:17.967878+00:00",
+        "checked_at": "2026-12-30T13:06:42.699837+00:00",
         "events": [
           {
             "date": "2027-01-27",
@@ -219,6 +219,12 @@
           }
         ],
         "news": [
+          {
+            "title": "Buying Intuit Cheap Only Works If QuickBooks Keeps Growing",
+            "url": "https://www.trefis.com/stock/intu/articles/640205/buying-intuit-cheap-only-works-if-quickbooks-keeps-growing/2026-12-30",
+            "published": "2026-12-30T12:30:27Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "Paychex Stock Rises 14.7% in Three Months: How Should Investors Play?",
             "url": "https://finance.yahoo.com/markets/stocks/articles/paychex-stock-rises-14-7-141700870.html",
@@ -242,20 +248,26 @@
             "url": "https://finance.yahoo.com/markets/stocks/articles/buy-3-women-led-companies-140000501.html",
             "published": "2026-12-28T14:00:00Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Beat the Market the Zacks Way: LSCC, BR, ZIM in Focus",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/beat-market-zacks-way-lscc-130000664.html",
-            "published": "2026-12-28T13:00:00Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "AWK",
-        "checked_at": "2026-12-30T03:34:17.968158+00:00",
+        "checked_at": "2026-12-30T13:06:42.702138+00:00",
         "events": [],
         "news": [
+          {
+            "title": "American Water Works (AWK) Stock Could Be 38% Above Fair Value After Merger Approval",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/american-water-works-awk-stock-080856813.html",
+            "published": "2026-12-30T08:08:56Z",
+            "status": "UNVERIFIED_LEAD"
+          },
+          {
+            "title": "Zacks.com featured highlights include Ameren, Duke Energy, American Water and Altria",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-ameren-074100305.html",
+            "published": "2026-12-30T07:41:00Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "Is American Water Works (AWK) Outperforming Other Utilities Stocks This Year?",
             "url": "https://finance.yahoo.com/markets/stocks/articles/american-water-works-awk-outperforming-134004126.html",
@@ -273,24 +285,12 @@
             "url": "https://www.marketbeat.com/articles/aging-pipes-rising-demand-3-water-stocks-worth-watching-in-2027/?utm_source=yahoofinance&utm_medium=yahoofinance",
             "published": "2026-12-27T14:35:00Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "How Many Shares of Watermark Utilities, American Water Works or American States Water Pay $1,000 a Month in Dividends?",
-            "url": "https://www.tikr.com/blog/how-many-shares-of-watermark-utilities-american-water-works-or-american-states-water-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261226-pc8vj486",
-            "published": "2026-12-26T19:32:30Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "1 ‘Picks-and-Shovels’ Play on AI Data Centers That Yields 2.3%",
-            "url": "https://www.barchart.com/story/news/9299101/1-picks-and-shovels-play-on-ai-data-centers-that-yields-2-3",
-            "published": "2026-12-15T21:45:03Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "BNP.PA",
-        "checked_at": "2026-12-30T03:34:18.267259+00:00",
+        "checked_at": "2026-12-30T13:06:43.177397+00:00",
         "events": [
           {
             "date": "2027-02-02",
@@ -300,6 +300,12 @@
           }
         ],
         "news": [
+          {
+            "title": "ETF Central: iCapital Managing Director Nick Parcharidis",
+            "url": "https://finance.yahoo.com/video/etf-central-icapital-managing-director-030157203.html",
+            "published": "2026-12-30T03:01:57Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "SanDisk Has $10.5B Left in Buybacks—Here’s the Contrarian Math",
             "url": "https://247wallst.com/investing/2026/12/29/sandisk-has-10-5b-left-in-buybacks-heres-the-contrarian-math/",
@@ -323,20 +329,20 @@
             "url": "https://finance.yahoo.com/markets/stocks/articles/bnp-paribas-agrees-sell-portugal-073356388.html",
             "published": "2026-12-21T07:33:56Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "3 Eurozone Bank Stocks Facing A New ECB Rate Test",
-            "url": "https://finance.yahoo.com/economy/policy/articles/3-eurozone-bank-stocks-facing-091022559.html",
-            "published": "2026-12-17T09:10:22Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "CCL",
-        "checked_at": "2026-12-30T03:34:18.323942+00:00",
+        "checked_at": "2026-12-30T13:06:43.264554+00:00",
         "events": [],
         "news": [
+          {
+            "title": "DAL And RCL Crushed Travel Peers In 2026 – How Delta Airlines And Royal Caribbean Outran Energy Shock",
+            "url": "https://stocktwits.com/news-articles/markets/equity/dal-rcl-crushed-travel-peers-2026-delta-airlines-royal-caribbean-outran-energy-shock/cNdyHJdRaQ4",
+            "published": "2026-12-30T09:16:58Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "Carnival Just Raised Its Dividend 33%. Trump’s Military Strikes in Cuba Could Give Income Investors a Cheaper Entry Point",
             "url": "https://247wallst.com/investing/2026/12/29/carnival-just-raised-its-dividend-33-trumps-military-strikes-in-cuba-could-give-income-investors-a-cheaper-entry-point/",
@@ -356,22 +362,16 @@
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Cuba Reopening Could Create ‘Meaningful Opportunity’ For Cruise Lines, Wells Fargo Says – RCL, CCL, NCLH In Focus",
-            "url": "https://stocktwits.com/news-articles/markets/equity/cuba-reopening-could-create-meaningful-opportunity-for-cruise-lines-wells-fargo-says-rcl-ccl-nclh-in-focus/cNdwrFuRaOk",
-            "published": "2026-12-29T12:07:19Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Investors Dumped Travel, Tourism, and Cruise Stocks Like Carnival After the Cuba Attack",
-            "url": "https://www.fool.com/investing/2026/12/29/investors-dumped-travel-tourism-and-cruise-stocks-like-carnival-after-the-cuba-attack/",
-            "published": "2026-12-29T08:50:02Z",
+            "title": "U.S. Strikes on Cuba Rattle Travel Stocks, But Cruise Lines May Have an Edge",
+            "url": "https://www.marketbeat.com/articles/us-strikes-on-cuba-rattle-travel-stocks-but-cruise-lines-may-have-an-edge/?utm_source=yahoofinance&utm_medium=yahoofinance",
+            "published": "2026-12-29T12:35:00Z",
             "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "CLX",
-        "checked_at": "2026-12-30T03:34:18.325552+00:00",
+        "checked_at": "2026-12-30T13:06:43.265915+00:00",
         "events": [
           {
             "date": "2027-02-02",
@@ -415,7 +415,7 @@
       },
       {
         "ticker": "CVNA",
-        "checked_at": "2026-12-30T03:34:18.472590+00:00",
+        "checked_at": "2026-12-30T13:06:43.268735+00:00",
         "events": [],
         "news": [
           {
@@ -452,9 +452,21 @@
       },
       {
         "ticker": "DG",
-        "checked_at": "2026-12-30T03:34:18.518736+00:00",
+        "checked_at": "2026-12-30T13:06:43.358627+00:00",
         "events": [],
         "news": [
+          {
+            "title": "Dollar General (DG), What Is Drawing Fresh Attention Now?",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/dollar-general-dg-drawing-fresh-120931900.html",
+            "published": "2026-12-30T12:09:31Z",
+            "status": "UNVERIFIED_LEAD"
+          },
+          {
+            "title": "Dollar General (DG) Stock Looks Reasonable After A 33% Five Year Slump",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/dollar-general-dg-stock-looks-110750079.html",
+            "published": "2026-12-30T11:07:50Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "Should You Worry Dollar General Stopped Talking About This?",
             "url": "https://www.trefis.com/stock/dg/articles/639798/should-you-worry-dollar-general-stopped-talking-about-this/2026-12-29",
@@ -472,24 +484,12 @@
             "url": "https://finance.yahoo.com/markets/stocks/articles/dollar-trees-brand-revamp-attract-131600274.html",
             "published": "2026-12-29T13:16:00Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Gates Foundation Trust Takes a New Stake in Dollar Tree. Is the Stock Now a Buy, Sell or Hold?",
-            "url": "https://247wallst.com/investing/2026/12/29/gates-foundation-trust-takes-a-new-stake-in-dollar-tree-is-the-stock-now-a-buy-sell-or-hold/",
-            "published": "2026-12-29T12:50:28Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "CASY Rises 29% in 3 Months: Is Hold Still the Best Option?",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/casy-rises-29-3-months-121300534.html",
-            "published": "2026-12-29T12:13:00Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "DOC",
-        "checked_at": "2026-12-30T03:34:18.527493+00:00",
+        "checked_at": "2026-12-30T13:06:43.365400+00:00",
         "events": [
           {
             "date": "2027-02-01",
@@ -499,6 +499,12 @@
           }
         ],
         "news": [
+          {
+            "title": "Healthpeak Properties (DOC) Stock Looks Below Fair Value As Shares Rose 37%",
+            "url": "https://finance.yahoo.com/real-estate/articles/healthpeak-properties-doc-stock-looks-110805401.html",
+            "published": "2026-12-30T11:08:05Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "This Monthly Dividend Stock Could Supplement Social Security With $24,000 a Year in Passive Income",
             "url": "https://247wallst.com/investing/2026/12/29/this-monthly-dividend-stock-could-supplement-social-security-with-24000-a-year-in-passive-income/",
@@ -522,18 +528,12 @@
             "url": "https://www.tikr.com/blog/a-300000-portfolio-in-clearway-energy-healthpeak-and-national-health-investors-pays-17798-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261225-wgh6hjp3",
             "published": "2026-12-25T22:24:44Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "A $1,200,000 Portfolio in National Health Investors, Enterprise Products and Healthpeak Pays $69,657 a Year in Dividends. Here’s What Happens if One Cuts",
-            "url": "https://www.tikr.com/blog/a-1200000-portfolio-in-national-health-investors-enterprise-products-and-healthpeak-pays-71799-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261224-52g248r2",
-            "published": "2026-12-24T23:50:47Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "GLE.PA",
-        "checked_at": "2026-12-30T03:34:18.542167+00:00",
+        "checked_at": "2026-12-30T13:06:43.442640+00:00",
         "events": [
           {
             "date": "2027-02-04",
@@ -577,7 +577,7 @@
       },
       {
         "ticker": "GOOGL",
-        "checked_at": "2026-12-30T03:34:18.681892+00:00",
+        "checked_at": "2026-12-30T13:06:43.512815+00:00",
         "events": [
           {
             "date": "2027-02-03",
@@ -588,40 +588,40 @@
         ],
         "news": [
           {
-            "title": "Meta Stock, Oracle, and Alphabet Offer New Ways to Play AI Beyond Nvidia",
-            "url": "https://finance.yahoo.com/technology/ai/articles/meta-stock-oracle-alphabet-offer-030848764.html",
-            "published": "2026-12-30T03:08:48Z",
+            "title": "Premarket movers: Cybersecurity stocks jump; Northrop Grumman, Roper slide",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-cybersecurity-stocks-jump-125223652.html",
+            "published": "2026-12-30T12:52:23Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Amazon Ousts Tesla As Tom Lee’s Top Mag 7 Bet Ahead Of 2027 — Ron Baron Sees $100K Annual Revenue Per Robotaxi",
-            "url": "https://stocktwits.com/news-articles/markets/equity/amazon-ousts-tesla-tom-lee-top-mag-7-bet-2027-ron-baron-100k-annual-revenue-per-robotaxi/cNdyl9qRafS",
-            "published": "2026-12-30T02:26:27Z",
+            "title": "Bloom Energy’s $4.6 Billion Revenue Target Could Change Its Stock Outlook",
+            "url": "https://247wallst.com/investing/2026/12/30/bloom-energys-4-6-billion-revenue-target-could-change-its-stock-outlook-2/",
+            "published": "2026-12-30T12:47:33Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "Asia shares stumble, dollar steady ahead of Fed minutes",
-            "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-shares-stumble-dollar-steady-013311436.html",
-            "published": "2026-12-30T01:33:11Z",
+            "title": "Nasdaq, S&P 500 futures steady as chip stocks recover; Fed minutes in focus",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-subdued-ai-111502396.html",
+            "published": "2026-12-30T12:45:52Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-muted-wall-003500305.html",
-            "published": "2026-12-30T00:35:00Z",
+            "title": "Alphabet Stock's Bigger Risk Is Spending, Not Stolen Code",
+            "url": "https://www.trefis.com/stock/googl/articles/640224/alphabet-stock-s-bigger-risk-is-spending-not-stolen-code/2026-12-30",
+            "published": "2026-12-30T12:35:34Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
-            "title": "One AI Stock to Buy in 2027 and Hold for Five Years",
-            "url": "https://www.fool.com/investing/2026/12/29/one-ai-stock-to-buy-in-2027-and-hold-for-five-years/",
-            "published": "2026-12-30T00:20:02Z",
+            "title": "Wyoming's cyberattack emergency puts cybersecurity stocks in the spotlight",
+            "url": "https://finance.yahoo.com/markets/article/wyomings-cyberattack-emergency-puts-cybersecurity-stocks-in-the-spotlight-122933664.html",
+            "published": "2026-12-30T12:29:33Z",
             "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "INGA.AS",
-        "checked_at": "2026-12-30T03:34:18.752847+00:00",
+        "checked_at": "2026-12-30T13:06:43.531305+00:00",
         "events": [
           {
             "date": "2027-01-28",
@@ -659,7 +659,7 @@
       },
       {
         "ticker": "MCD",
-        "checked_at": "2026-12-30T03:34:18.764256+00:00",
+        "checked_at": "2026-12-30T13:06:43.593300+00:00",
         "events": [
           {
             "date": "2027-02-11",
@@ -670,9 +670,9 @@
         ],
         "news": [
           {
-            "title": "McDonald's tests out new Value Meal to give consumers some price relief",
-            "url": "https://finance.yahoo.com/video/mcdonalds-tests-out-new-value-meal-to-give-consumers-some-price-relief-142831576.html",
-            "published": "2026-12-29T14:28:31Z",
+            "title": "$1 Million In Consumer Fund XLY Fell To $410,000 By 2009. It Healed Before The S&P 500",
+            "url": "https://www.trefis.com/stock/xly/articles/640042/1-million-in-consumer-fund-xly-fell-to-410-000-by-2009-it-healed-before-the-s-p-500/2026-12-30",
+            "published": "2026-12-30T12:05:12Z",
             "status": "UNVERIFIED_LEAD"
           },
           {
@@ -703,7 +703,7 @@
       },
       {
         "ticker": "MO",
-        "checked_at": "2026-12-30T03:34:18.789313+00:00",
+        "checked_at": "2026-12-30T13:06:43.623360+00:00",
         "events": [
           {
             "date": "2027-01-28",
@@ -713,6 +713,24 @@
           }
         ],
         "news": [
+          {
+            "title": "Better Dividend Stock for Retirees: Altria vs. Home Depot",
+            "url": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-altria-vs-home-depot?ref=yahoofinancedividend&tlnk=yf-261230-fxqvjv4g",
+            "published": "2026-12-30T11:07:49Z",
+            "status": "UNVERIFIED_LEAD"
+          },
+          {
+            "title": "Zacks.com featured highlights include Ameren, Duke Energy, American Water and Altria",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-ameren-074100305.html",
+            "published": "2026-12-30T07:41:00Z",
+            "status": "UNVERIFIED_LEAD"
+          },
+          {
+            "title": "Altria Group (MO) Dividend Raise And Deal Talk Put Valuation Back In Focus",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/altria-group-mo-dividend-raise-070802613.html",
+            "published": "2026-12-30T07:08:02Z",
+            "status": "UNVERIFIED_LEAD"
+          },
           {
             "title": "Is Altria Group (MO) Still Cheap Based On Future Cash Flow?",
             "url": "https://finance.yahoo.com/markets/stocks/articles/altria-group-mo-still-cheap-010805846.html",
@@ -724,30 +742,12 @@
             "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-131500236.html",
             "published": "2026-12-29T13:15:00Z",
             "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "4 Low-Beta Defensive Stocks to Buy as Consumer Confidence Shrinks",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/4-low-beta-defensive-stocks-123600137.html",
-            "published": "2026-12-29T12:36:00Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "Boring Won 2026: Coke, Altria, Smucker and Darden All Beat the Magnificent Seven",
-            "url": "https://247wallst.com/investing/2026/12/29/boring-won-2026-coke-altria-smucker-and-darden-all-beat-the-magnificent-seven/",
-            "published": "2026-12-29T12:13:35Z",
-            "status": "UNVERIFIED_LEAD"
-          },
-          {
-            "title": "A $400,000 Portfolio in UPS, Altria and Edison International Pays $22,844 a Year in Dividends. Here’s What Happens if One Cuts",
-            "url": "https://www.tikr.com/blog/a-400000-portfolio-in-ups-altria-and-edison-international-pays-23380-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261228-p9fx5225",
-            "published": "2026-12-28T20:01:25Z",
-            "status": "UNVERIFIED_LEAD"
           }
         ]
       },
       {
         "ticker": "PCAR",
-        "checked_at": "2026-12-30T03:34:18.887144+00:00",
+        "checked_at": "2026-12-30T13:06:43.702469+00:00",
         "events": [
           {
             "date": "2027-02-02",
@@ -791,7 +791,7 @@
       },
       {
         "ticker": "RSG",
-        "checked_at": "2026-12-30T03:34:18.981901+00:00",
+        "checked_at": "2026-12-30T13:06:43.764104+00:00",
         "events": [],
         "news": [
           {
@@ -828,7 +828,7 @@
       },
       {
         "ticker": "STLD",
-        "checked_at": "2026-12-30T03:34:18.987991+00:00",
+        "checked_at": "2026-12-30T13:06:43.788242+00:00",
         "events": [
           {
             "date": "2027-01-27",
@@ -872,7 +872,7 @@
       },
       {
         "ticker": "TTWO",
-        "checked_at": "2026-12-30T03:34:19.010002+00:00",
+        "checked_at": "2026-12-30T13:06:43.842171+00:00",
         "events": [
           {
             "date": "2027-02-09",
@@ -916,7 +916,7 @@
       },
       {
         "ticker": "UCG.MI",
-        "checked_at": "2026-12-30T03:34:19.060864+00:00",
+        "checked_at": "2026-12-30T13:06:43.863286+00:00",
         "events": [
           {
             "date": "2027-02-09",
@@ -960,7 +960,7 @@
       },
       {
         "ticker": "VRSN",
-        "checked_at": "2026-12-30T03:34:19.171677+00:00",
+        "checked_at": "2026-12-30T13:06:43.923039+00:00",
         "events": [
           {
             "date": "2027-02-04",
@@ -4474,5 +4474,5 @@
   "in_confirmed": 0,
   "approved_forecasts": 0,
   "source": "Frogbx/sp_500/data/latest.json + data/opportunities.json",
-  "published_at": "2026-12-30T12:45:44.515275+00:00"
+  "published_at": "2026-12-30T13:07:11.618087+00:00"
 }
